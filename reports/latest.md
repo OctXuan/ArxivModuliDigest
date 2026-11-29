@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-11-22 至 2026-11-28)
+# arXiv 代数几何模空间周报 (2026-11-23 至 2026-11-29)
 
-共找到 **8** 篇候选论文。
+共找到 **7** 篇候选论文。
 
 ## [Quot schemes on projective space](https://arxiv.org/abs/2611.34844)
 - **日期：** 2026-11-25  |  **相关度：** 2  |  **分类：** math.AG, math.AC
@@ -43,12 +43,6 @@
 - **作者：** Chuhui Gao, Chuyu Zhou
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** In this note, we confirm the first wall $c_1(d)$ of K-moduli of hypersurfaces of degree $d$ in $\mathbb P^n$ for $n\geq 3$ and $d\geq n+1$, where $c_1(d)=\frac{n+1}{nd}$ if $d$ is even; and $c_1(d)=\frac{n+1}{nd-(n+1)}$ if $d$ is odd. Before this wall, the K-moduli is identical to the GIT-moduli for degree $d$ hypersurfaces, so we also call this number the GIT-threshold.
-
-## [The generalized Franchetta conjecture for some hyper-Kähler varieties, III](https://arxiv.org/abs/2611.29599)
-- **日期：** 2026-11-22  |  **相关度：** 4  |  **分类：** math.AG
-- **作者：** Lie Fu, Robert Laterveer, Carl Mazzanti, Charles Vial
-- **匹配主题：** moduli, moduli space, moduli spaces, moduli stack
-- **概述（原摘要节选）：** The generalized Franchetta conjecture states that for a locally complete family of polarized hyper-Kähler varieties, the generically defined cycles on any fiber of the universal family over the moduli stack inject into cohomology via the cycle class map. We prove the generalized Franchetta conjecture for the family of double EPW sextics discovered by O'Grady and for the family of double EPW cubes discovered by Iliev-Kapustka-Kapustka-Ranestad.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
