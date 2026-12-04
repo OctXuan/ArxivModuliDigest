@@ -1,6 +1,12 @@
-# arXiv 代数几何模空间周报 (2026-11-27 至 2026-12-03)
+# arXiv 代数几何模空间周报 (2026-11-28 至 2026-12-04)
 
-共找到 **31** 篇候选论文。
+共找到 **29** 篇候选论文。
+
+## [Refined $b$-conjecture, Hurwitz theory and Hilbert schemes](https://arxiv.org/abs/2612.06115)
+- **日期：** 2026-12-03  |  **相关度：** 6  |  **分类：** math.AG, math.CO
+- **作者：** Sergey Mozgovoy
+- **匹配主题：** hilbert scheme, hilbert schemes
+- **概述（原摘要节选）：** We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality.
 
 ## [Two proofs of the Choi-van Garrel-Katz-Takahashi conjecture](https://arxiv.org/abs/2612.04048)
 - **日期：** 2026-12-02  |  **相关度：** 2  |  **分类：** math.AG
@@ -169,24 +175,6 @@
 - **作者：** Long Pan, Haoyu Wu
 - **匹配主题：** moduli, moduli stack, moduli stacks
 - **概述（原摘要节选）：** In this note, we prove that K-(semi/poly)stability of cubic hypersurfaces of dimension at least five coincide with the corresponding GIT stability. In particular, their K-moduli and GIT moduli stacks are isomorphic.
-
-## [Purity and Quot schemes on surfaces](https://arxiv.org/abs/2611.37716)
-- **日期：** 2026-11-27  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Shivang Jindal, Archi Kaushik, Sergej Monavari, Andrea T. Ricolfi, Sebastian Schlegel Mejia
-- **匹配主题：** hilbert scheme, hilbert schemes
-- **概述（原摘要节选）：** Let $S$ be a smooth quasiprojective surface and let ${\mathscr E}$ be a locally free sheaf on $S$. Our main result is that the pushforward of the constant mixed Hodge module on the Quot scheme of points $\mathsf{Quot}^n({\mathscr E})$ to the symmetric product $\mathsf{Sym}^{n}(S)$ is pure.
-
-## [Rational cohomology of the space of equations of GIT-stable plane quartic curves](https://arxiv.org/abs/2611.37454)
-- **日期：** 2026-11-27  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Maksym Dolgikh
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We study the space of equations of GIT-stable quartic curves in the complex projective plane, that is, of plane quartics with neither a triple point nor a tacnode. We compute the rational cohomology of this space as a graded vector space, together with its mixed Hodge structure.
-
-## [Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces](https://arxiv.org/abs/2611.37147)
-- **日期：** 2026-11-27  |  **相关度：** 3  |  **分类：** math.AG, hep-th, math-ph
-- **作者：** Masao Jinzenji
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** In this paper, we clarify the relation between the generalized hypergeometric functions used in the mirror computation of a Calabi-Yau hypersurface in $CP^{k-1}$ and gravitational Gromov-Witten invariants of a certain type. As a result, we give a proof of Givental's version of the mirror theorem for the Calabi-Yau hypersurface from the point of view of virtual structure constants.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

@@ -1,11 +1,26 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-03T15:05:37.997579+00:00",
+  "generated_at": "2026-12-04T20:52:50.045968+00:00",
   "period": {
-    "start": "2026-11-27",
-    "end": "2026-12-03"
+    "start": "2026-11-28",
+    "end": "2026-12-04"
   },
   "papers": [
+    {
+      "id": "2612.06115",
+      "url": "https://arxiv.org/abs/2612.06115",
+      "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
+      "abstract": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also realize weighted $b$-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
+      "authors": [
+        "Sergey Mozgovoy"
+      ],
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.AG",
+        "math.CO"
+      ]
+    },
     {
       "id": "2612.04048",
       "url": "https://arxiv.org/abs/2612.04048",
@@ -431,54 +446,6 @@
       "updated": "2026-11-28",
       "categories": [
         "math.AG"
-      ]
-    },
-    {
-      "id": "2611.37716",
-      "url": "https://arxiv.org/abs/2611.37716",
-      "title": "Purity and Quot schemes on surfaces",
-      "abstract": "Let $S$ be a smooth quasiprojective surface and let ${\\mathscr E}$ be a locally free sheaf on $S$. Our main result is that the pushforward of the constant mixed Hodge module on the Quot scheme of points $\\mathsf{Quot}^n({\\mathscr E})$ to the symmetric product $\\mathsf{Sym}^{n}(S)$ is pure. Furthermore, we completely determine the decomposition theorem for the Quot-to-Chow morphism, generalizing the work of Göttsche--Soergel for Hilbert schemes. We deduce several consequences: for instance, (i) we compute the Hodge--Deligne series of $\\mathsf{Quot}^n({\\mathscr E})$, generalizing Göttsche's formula for Hilbert schemes to higher ranks, (ii) we give a positive answer to an open question of Mozgovoy, by showing that the cohomology of $\\mathsf{Quot}^n({\\mathscr E})$ is pure whenever the cohomology of $S$ is pure, (iii) we prove a Kirwan surjectivity result in Borel--Moore homology for Quot schemes on surfaces, and (iv) we reprove a result of Davison, on the purity of the Borel--Moore homology of the stack of $0$-dimensional coherent sheaves on $S$.",
-      "authors": [
-        "Shivang Jindal",
-        "Archi Kaushik",
-        "Sergej Monavari",
-        "Andrea T. Ricolfi",
-        "Sebastian Schlegel Mejia"
-      ],
-      "published": "2026-11-27",
-      "updated": "2026-11-27",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.37454",
-      "url": "https://arxiv.org/abs/2611.37454",
-      "title": "Rational cohomology of the space of equations of GIT-stable plane quartic curves",
-      "abstract": "We study the space of equations of GIT-stable quartic curves in the complex projective plane, that is, of plane quartics with neither a triple point nor a tacnode. We compute the rational cohomology of this space as a graded vector space, together with its mixed Hodge structure. The computation uses the Gorinov--Vassiliev method of conical resolutions: we construct a conical resolution of the discriminant and determine the resulting spectral sequence, including all of its differentials, from which the result follows. This result is the basis of two follow-up papers, which determine the cohomology rings of this space, of the space of GIT-stable quartic curves and of their moduli space.",
-      "authors": [
-        "Maksym Dolgikh"
-      ],
-      "published": "2026-11-27",
-      "updated": "2026-11-27",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.37147",
-      "url": "https://arxiv.org/abs/2611.37147",
-      "title": "Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces",
-      "abstract": "In this paper, we clarify the relation between the generalized hypergeometric functions used in the mirror computation of a Calabi-Yau hypersurface in $CP^{k-1}$ and gravitational Gromov-Witten invariants of a certain type. As a result, we give a proof of Givental's version of the mirror theorem for the Calabi-Yau hypersurface from the point of view of virtual structure constants. Our result also includes an extension of Givental's version of the mirror theorem. Moreover, we define ``ghost Gromov-Witten invariants'' $\\langle {\\cal O}_{h^{k-2}}{\\cal O}_{h^{-1}}\\rangle_{0,d}$ and discuss their properties in the last part of this paper.",
-      "authors": [
-        "Masao Jinzenji"
-      ],
-      "published": "2026-11-27",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.AG",
-        "hep-th",
-        "math-ph"
       ]
     }
   ]
