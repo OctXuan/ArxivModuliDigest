@@ -1,9 +1,9 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-04T20:52:50.045968+00:00",
+  "generated_at": "2026-12-05T20:31:48.852215+00:00",
   "period": {
-    "start": "2026-11-28",
-    "end": "2026-12-04"
+    "start": "2026-11-29",
+    "end": "2026-12-05"
   },
   "papers": [
     {
@@ -397,53 +397,6 @@
       ],
       "published": "2026-11-29",
       "updated": "2026-11-29",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.39114",
-      "url": "https://arxiv.org/abs/2611.39114",
-      "title": "Rota--Baxter operators on algebraic groups: algebraization, cocycles, and moduli",
-      "abstract": "In this article, we study two fundamental problems for Rota--Baxter operators on algebraic groups: the algebraization problem and the moduli problem. To do this, we introduce several new concepts in this subject. We characterize when a Rota--Baxter operator on a Lie algebra comes from that on a connected algebraic group based on the classical Hopf-theoretic reconstruction of algebraic groups. We introduce gauge actions on the set of Rota--Baxter operators on a given algebraic group, the restriction of which to the invertible locus intertwines the coboundary action on the set of invertible 1-cocycles. Such actions have simple descriptions in terms of graph realizations of Rota--Baxter operators. Together with a description in terms of difference-endomorphisms, we describe the moduli of invertible Rota--Baxter operators. For connected reductive groups, based on techniques developed by Brion, we show that the corresponding good moduli space for the invertible locus is discrete, which has various applications to post-algebraic groups and factorization methods.",
-      "authors": [
-        "Chengming Bai",
-        "Li Guo",
-        "Chuijia Wang"
-      ],
-      "published": "2026-11-28",
-      "updated": "2026-11-28",
-      "categories": [
-        "math.AG",
-        "math.GR",
-        "math.RA"
-      ]
-    },
-    {
-      "id": "2611.39075",
-      "url": "https://arxiv.org/abs/2611.39075",
-      "title": "Residue formulas for equivariant Euler characteristics on parabolic $\\mathrm{SL}_2$- and $\\mathrm{SL}_3$-Higgs moduli spaces",
-      "abstract": "We obtain explicit residue formulas for the equivariant Euler characteristics of line bundles and their twists by tautological $K$-theory classes on moduli spaces of stable strongly parabolic $\\mathrm{SL}_2$- and $\\mathrm{SL}_3$-Higgs bundles on a curve. For line bundles, these formulas provide an alternative to the equivariant Verlinde formula, which takes the form of a finite sum over the solutions of Bethe-type equations. Our approach is geometric and relies on equivariant localization, which reduces the computation to contributions from the components of the fixed-point locus. These are evaluated using residue formulas on moduli spaces of stable parabolic bundles, the intersection theory of symmetric products of the curve, and, in rank $3$, a study of moduli spaces of stable parabolic triples through variation of stability and wall-crossing.",
-      "authors": [
-        "Olga Trapeznikova"
-      ],
-      "published": "2026-11-28",
-      "updated": "2026-11-28",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.38756",
-      "url": "https://arxiv.org/abs/2611.38756",
-      "title": "K-stability and GIT for cubic hypersurfaces",
-      "abstract": "In this note, we prove that K-(semi/poly)stability of cubic hypersurfaces of dimension at least five coincide with the corresponding GIT stability. In particular, their K-moduli and GIT moduli stacks are isomorphic. The main step is to show that every K-semistable $\\mathbb{Q}$-Gorenstein limit of smooth cubic hypersurfaces is again a cubic hypersurface. We establish Cartierness of the limiting hyperplane divisor using local log canonical thresholds and mixed intersections.",
-      "authors": [
-        "Long Pan",
-        "Haoyu Wu"
-      ],
-      "published": "2026-11-28",
-      "updated": "2026-11-28",
       "categories": [
         "math.AG"
       ]

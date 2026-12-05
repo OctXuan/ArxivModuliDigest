@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-11-28 至 2026-12-04)
+# arXiv 代数几何模空间周报 (2026-11-29 至 2026-12-05)
 
-共找到 **29** 篇候选论文。
+共找到 **26** 篇候选论文。
 
 ## [Refined $b$-conjecture, Hurwitz theory and Hilbert schemes](https://arxiv.org/abs/2612.06115)
 - **日期：** 2026-12-03  |  **相关度：** 6  |  **分类：** math.AG, math.CO
@@ -157,24 +157,6 @@
 - **作者：** Qi Sun
 - **匹配主题：** moduli, moduli space
 - **概述（原摘要节选）：** We study deformations of stable rank-two reflexive sheaves on $\mathbf{P}^1$-bundles over K3 surfaces obtained by the Hartshorne-Serre construction. The cokernel of a natural restriction map measures the excess tangent dimension of the resulting extension family and gives a criterion for its closure to be a generically smooth component of the moduli space; enlarging the curve quotients via a relative Quot scheme produces further generically smooth components, including…
-
-## [Rota--Baxter operators on algebraic groups: algebraization, cocycles, and moduli](https://arxiv.org/abs/2611.39114)
-- **日期：** 2026-11-28  |  **相关度：** 7  |  **分类：** math.AG, math.GR, math.RA
-- **作者：** Chengming Bai, Li Guo, Chuijia Wang
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** In this article, we study two fundamental problems for Rota--Baxter operators on algebraic groups: the algebraization problem and the moduli problem. To do this, we introduce several new concepts in this subject.
-
-## [Residue formulas for equivariant Euler characteristics on parabolic $\mathrm{SL}_2$- and $\mathrm{SL}_3$-Higgs moduli spaces](https://arxiv.org/abs/2611.39075)
-- **日期：** 2026-11-28  |  **相关度：** 12  |  **分类：** math.AG
-- **作者：** Olga Trapeznikova
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We obtain explicit residue formulas for the equivariant Euler characteristics of line bundles and their twists by tautological $K$-theory classes on moduli spaces of stable strongly parabolic $\mathrm{SL}_2$- and $\mathrm{SL}_3$-Higgs bundles on a curve. For line bundles, these formulas provide an alternative to the equivariant Verlinde formula, which takes the form of a finite sum over the solutions of Bethe-type equations.
-
-## [K-stability and GIT for cubic hypersurfaces](https://arxiv.org/abs/2611.38756)
-- **日期：** 2026-11-28  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Long Pan, Haoyu Wu
-- **匹配主题：** moduli, moduli stack, moduli stacks
-- **概述（原摘要节选）：** In this note, we prove that K-(semi/poly)stability of cubic hypersurfaces of dimension at least five coincide with the corresponding GIT stability. In particular, their K-moduli and GIT moduli stacks are isomorphic.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
