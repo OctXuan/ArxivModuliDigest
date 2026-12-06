@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-11-29 至 2026-12-05)
+# arXiv 代数几何模空间周报 (2026-11-30 至 2026-12-06)
 
-共找到 **26** 篇候选论文。
+共找到 **21** 篇候选论文。
 
 ## [Refined $b$-conjecture, Hurwitz theory and Hilbert schemes](https://arxiv.org/abs/2612.06115)
 - **日期：** 2026-12-03  |  **相关度：** 6  |  **分类：** math.AG, math.CO
@@ -127,36 +127,6 @@
 - **作者：** Yu Wang, Fenglong You
 - **匹配主题：** gromov-witten
 - **概述（原摘要节选）：** We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \(P=\mathbb P_X(\mathcal O_X(-D)\oplus\mathcal O_X)\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \cite{WY} without a nefness assumption on $D$.
-
-## [Some rational cubic fourfolds containing a plane and their associated K3 surfaces](https://arxiv.org/abs/2611.40083)
-- **日期：** 2026-11-29  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Francesco Russo, Giovanni Staglianò
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We give geometric descriptions of general members of the irreducible divisors $\mathcal S_δ\subset\mathcal C_8$ for $δ=21,29,37,45,53,61,69$, where $\mathcal C_8$ is the divisor in the moduli space $\mathcal C$ of cubic fourfolds parametrizing those containing a plane, and we prove that these divisors are unirational. Sections of the quadric fibration induced by projection from the plane give rise to birational maps from these cubic fourfolds to projective models of…
-
-## [A Linear Bound for the Second Betti Number of Hyperkähler Manifolds](https://arxiv.org/abs/2611.39840)
-- **日期：** 2026-11-29  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Jie Fu, Shihao Wang, Zhiwei Zheng
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Assuming the correctness of Proposition~7.6 of OpenAI's \emph{Projective-space bases of Lagrangian fibrations}, we establish the linear bound $b_2(X)\le 8n+13$ for every smooth compact irreducible hyperkähler manifold $X$ of complex dimension $2n\ge 10$. We restrict a Lagrangian fibration to a general line in its base and bound the ramification of its first cohomology local system from below using transcendental cohomology and from above using intersection theory on a…
-
-## [Maximal destabilization of direct image sheaves, Arakelov equality and Kobayashi geodesics](https://arxiv.org/abs/2611.39609)
-- **日期：** 2026-11-29  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Tianzhi Hu, Xin Lü, Kang Zuo
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** Let $f:X\to B$ be a projective semistable family of $n$-folds over a smooth projective complex curve with connected fibres. Put $E_ν=f_*ω_{X/B}^{\otimesν}$ and $d=\degω_B(D)>0$, where $D$ is the reduced divisor of singular values.
-
-## [The P=W conjecture for reductive groups](https://arxiv.org/abs/2611.39492)
-- **日期：** 2026-11-29  |  **相关度：** 3  |  **分类：** math.AG, math.RT, math.SG
-- **作者：** Tao Su
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** Let $G$ be a connected complex reductive group and let $C$ be a compact Riemann surface with a nonempty finite set $D$ of punctures. Tame nonabelian Hodge theory gives a homeomorphism $Ψ$ from a moduli space of parabolic $G$-Higgs bundles on $(C,D)$ to a $G$-character variety of $C\setminus D$ with prescribed local monodromy.
-
-## [Families of rank-two reflexive sheaves on $\mathbf{P}^1$-bundles over K3 surfaces](https://arxiv.org/abs/2611.39482)
-- **日期：** 2026-11-29  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Qi Sun
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We study deformations of stable rank-two reflexive sheaves on $\mathbf{P}^1$-bundles over K3 surfaces obtained by the Hartshorne-Serre construction. The cokernel of a natural restriction map measures the excess tangent dimension of the resulting extension family and gives a criterion for its closure to be a generically smooth component of the moduli space; enlarging the curve quotients via a relative Quot scheme produces further generically smooth components, including…
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

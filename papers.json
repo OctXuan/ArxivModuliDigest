@@ -1,9 +1,9 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-05T20:31:48.852215+00:00",
+  "generated_at": "2026-12-06T20:33:48.376133+00:00",
   "period": {
-    "start": "2026-11-29",
-    "end": "2026-12-05"
+    "start": "2026-11-30",
+    "end": "2026-12-06"
   },
   "papers": [
     {
@@ -320,83 +320,6 @@
       ],
       "published": "2026-11-30",
       "updated": "2026-11-30",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.40083",
-      "url": "https://arxiv.org/abs/2611.40083",
-      "title": "Some rational cubic fourfolds containing a plane and their associated K3 surfaces",
-      "abstract": "We give geometric descriptions of general members of the irreducible divisors $\\mathcal S_δ\\subset\\mathcal C_8$ for $δ=21,29,37,45,53,61,69$, where $\\mathcal C_8$ is the divisor in the moduli space $\\mathcal C$ of cubic fourfolds parametrizing those containing a plane, and we prove that these divisors are unirational. Sections of the quadric fibration induced by projection from the plane give rise to birational maps from these cubic fourfolds to projective models of $\\mathbb P^2\\times\\mathbb P^2$. The same maps yield explicit projective models of the K3 surfaces in the corresponding divisors $\\mathcal K_δ$ of the moduli space $\\mathcal K$ of polarized K3 surfaces of degree $2$; a very general member of $\\mathcal K_δ$ has Picard rank $2$ and Picard lattice of discriminant $-δ$.",
-      "authors": [
-        "Francesco Russo",
-        "Giovanni Staglianò"
-      ],
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.39840",
-      "url": "https://arxiv.org/abs/2611.39840",
-      "title": "A Linear Bound for the Second Betti Number of Hyperkähler Manifolds",
-      "abstract": "Assuming the correctness of Proposition~7.6 of OpenAI's \\emph{Projective-space bases of Lagrangian fibrations}, we establish the linear bound $b_2(X)\\le 8n+13$ for every smooth compact irreducible hyperkähler manifold $X$ of complex dimension $2n\\ge 10$. We restrict a Lagrangian fibration to a general line in its base and bound the ramification of its first cohomology local system from below using transcendental cohomology and from above using intersection theory on a compactified moduli space of abelian varieties.",
-      "authors": [
-        "Jie Fu",
-        "Shihao Wang",
-        "Zhiwei Zheng"
-      ],
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.39609",
-      "url": "https://arxiv.org/abs/2611.39609",
-      "title": "Maximal destabilization of direct image sheaves, Arakelov equality and Kobayashi geodesics",
-      "abstract": "Let $f:X\\to B$ be a projective semistable family of $n$-folds over a smooth projective complex curve with connected fibres. Put $E_ν=f_*ω_{X/B}^{\\otimesν}$ and $d=\\degω_B(D)>0$, where $D$ is the reduced divisor of singular values. We prove the strict Arakelov inequality $μ(W)<nνd/2$ for every subsheaf $W\\subseteq E_ν$ of $\\rank W\\ge2$. For families of curves of genus at least two, the Arakelov equality for a line bundle $L_ν\\subset E_ν$ makes $B\\setminus D$ a finite orbifold cover of a Teichmüller curve. The line $L_ν$ is a power of a line in $E_1$ for odd $ν$ and of a line in $E_2$ for even $ν$. In higher dimension, the Arakelov equality for a line in $E_1$ shows that the classifying map $\\varphi:B\\setminus D\\to\\mathcal M$ is a Kobayashi totally geodesic curve where $\\mathcal M$ is the moduli of the fibers of the smooth family $X^\\circ:=f^{-1}(B\\setminus D)\\overset{f}{\\to} B\\setminus D$. For non-isotrivial fibrations of such curves over $\\mathbb{P}^1$, we deduce that $κ(X)\\ge1$ requires at least seven singular fibres and determine the graded canonical ring when there are six.",
-      "authors": [
-        "Tianzhi Hu",
-        "Xin Lü",
-        "Kang Zuo"
-      ],
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.39492",
-      "url": "https://arxiv.org/abs/2611.39492",
-      "title": "The P=W conjecture for reductive groups",
-      "abstract": "Let $G$ be a connected complex reductive group and let $C$ be a compact Riemann surface with a nonempty finite set $D$ of punctures. Tame nonabelian Hodge theory gives a homeomorphism $Ψ$ from a moduli space of parabolic $G$-Higgs bundles on $(C,D)$ to a $G$-character variety of $C\\setminus D$ with prescribed local monodromy. The $P=W$ conjecture of de~Cataldo, Hausel and Migliorini predicts that $Ψ$ identifies the perverse filtration of the Hitchin map with the weight filtration of the character variety, after doubling the index. For every $G$ and every genus, we prove this identity in rational intersection cohomology for nonempty character varieties whose local monodromies are constrained to prescribed conjugacy-class closures, assuming that the prescribed semisimple parts form an intrinsically generic tuple. Repeated eigenvalues are allowed. When the moduli spaces are rationally smooth, for instance when every prescribed class is semisimple, or when only the semisimple part of the local monodromy is prescribed, or for any mixture of these two conditions, the identity holds in ordinary rational cohomology. The proof constructs a degree-two operator $E$ (cup product with the Goldman symplectic class) and a degree $-2$ operator $F$ (obtained by adding a flag at a moving point of the curve, winding its eigenvalues, and removing the flag again). We show that the leading actions of $E$ satisfy relative hard Lefschetz for the perverse filtration and curious hard Lefschetz for the weight filtration, that $F$ lowers the perverse index by two and the weight index by four, and that $[[F,E],E]=-2E$. An elementary lemma on $\\mathfrak{sl}_2$-triples then forces both filtrations to coincide with the eigenspace filtration of $[E,F]$.",
-      "authors": [
-        "Tao Su"
-      ],
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "categories": [
-        "math.AG",
-        "math.RT",
-        "math.SG"
-      ]
-    },
-    {
-      "id": "2611.39482",
-      "url": "https://arxiv.org/abs/2611.39482",
-      "title": "Families of rank-two reflexive sheaves on $\\mathbf{P}^1$-bundles over K3 surfaces",
-      "abstract": "We study deformations of stable rank-two reflexive sheaves on $\\mathbf{P}^1$-bundles over K3 surfaces obtained by the Hartshorne-Serre construction. The cokernel of a natural restriction map measures the excess tangent dimension of the resulting extension family and gives a criterion for its closure to be a generically smooth component of the moduli space; enlarging the curve quotients via a relative Quot scheme produces further generically smooth components, including nonsplit examples. For split bundles $\\mathcal{O}_S \\oplus \\mathcal{O}_S(eH)$ with $\\mathrm{Pic}(S) = \\mathbf{Z} H$, $H^2 = 2h$, $e \\ge 2$ and $b \\ge e+1$, we construct a boundary divisor whose general point is stable and reflexive, with unchanged $h^0$ but jumping tangent dimension. There the local Brill-Noether ideal is nonzero and nilpotent, so the moduli space is nonreduced although the number of sections does not jump. The divisor also lies on a second component of dimension $(4b+2e+2)h$, formed by extensions along torsion quotients, and the local dimension of the moduli space at a general closed point of the divisor is exactly $(4b+2e+2)h$.",
-      "authors": [
-        "Qi Sun"
-      ],
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
       "categories": [
         "math.AG"
       ]
