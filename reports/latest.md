@@ -1,6 +1,60 @@
-# arXiv 代数几何模空间周报 (2026-11-30 至 2026-12-06)
+# arXiv 代数几何模空间周报 (2026-12-02 至 2026-12-08)
 
-共找到 **21** 篇候选论文。
+共找到 **13** 篇候选论文。
+
+## [The covering genus of the moduli space of curves](https://arxiv.org/abs/2612.11623)
+- **日期：** 2026-12-07  |  **相关度：** 9  |  **分类：** math.AG
+- **作者：** Gavril Farkas
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive.
+
+## [Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity](https://arxiv.org/abs/2612.11202)
+- **日期：** 2026-12-07  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Artan Sheshmani
+- **匹配主题：** moduli, moduli space, donaldson-thomas
+- **概述（原摘要节选）：** Gaiotto, Strominger and Yin predicted that the generating series $h^{\mathrm{DT}}_1$ of Donaldson-Thomas invariants of sheaves supported on hyperplane sections of the quintic threefold is an explicit vector-valued modular form $Z^{\mathrm{GSY}}$. By Parts I and II of this series, $h^{\mathrm{DT}}_1$ is modular if and only if it equals $Z^{\mathrm{GSY}}$.
+
+## [Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold II: Theta Constants and Periods](https://arxiv.org/abs/2612.10128)
+- **日期：** 2026-12-06  |  **相关度：** 2  |  **分类：** math.AG, math.NT
+- **作者：** Ryunosuke Nakano
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We continue the study of smooth cyclic triple covers of a complex elliptic curve that are branched at four points, where both the elliptic curve and the four branch points vary. It is shown in Part I that the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold.
+
+## [Motivic polynomiality and elliptic Hall operators for plane branches](https://arxiv.org/abs/2612.10126)
+- **日期：** 2026-12-06  |  **相关度：** 1  |  **分类：** math.AG, math.RT
+- **作者：** Alexei Oblomkov
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** Let $A\subseteq O=k[[t]]$ be a split plane branch over a field. We prove that the Grothendieck classes of generating $A$-submodules of $O^r$, their invariant chains, and their admissible flags are integral polynomials in the affine-line class, determined by the multiplicity sequence and the discrete moduli data.
+
+## [Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold I: The Prym Map](https://arxiv.org/abs/2612.10122)
+- **日期：** 2026-12-06  |  **相关度：** 2  |  **分类：** math.AG, math.NT
+- **作者：** Ryunosuke Nakano
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We study smooth cyclic triple covers of a complex elliptic curve that are branched at four points. Both the elliptic curve and the four branch points vary.
+
+## [Positivity of Hodge bundles and rigidity of modular morphisms in positive characteristic](https://arxiv.org/abs/2612.10067)
+- **日期：** 2026-12-06  |  **相关度：** 2  |  **分类：** math.AG, math.NT
+- **作者：** Haochen Cheng
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** Let $\varphi:C\rightarrow \mathcal{A}_{g,n}$ be a quasi-finite morphism from a smooth connected curve in characteristic $p>0$ to the moduli space of principally polarized abelian varieties with level-$n$ structure, where $n\geqslant 3$ and $p\nmid n$. We study both local and infinitesimal deformations of the moduli morphism $\varphi$, as well as the positivity of the induced Hodge bundle.
+
+## [The space of GIT-stable plane quartic curves: cohomology ring, natural maps and comparison with nodal quartics](https://arxiv.org/abs/2612.08882)
+- **日期：** 2026-12-05  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Maksym Dolgikh
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We consider three spaces associated with GIT-stable quartic curves in the complex projective plane, that is, with plane quartics that have at most nodes and cusps: the space of their equations, the space of the curves themselves, and their moduli space. We compute the rational cohomology ring of the space of curves, together with its mixed Hodge structure.
+
+## [Special Double Coverings of Hyperelliptic Curves](https://arxiv.org/abs/2612.08870)
+- **日期：** 2026-12-05  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Dishant Saikia
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We study double covers $C\to H$ of hyperelliptic curves for which the composite $C\to H\to\mathbb{P}^1$ is a Klein four Galois cover. We describe partitions of the branch locus on $\mathbb{P}^1$, normalized fibre products and Weierstrass-point expressions for the defining line bundles.
+
+## [Machine Learning and Toric Calabi-Yau 3-folds: Volumes, Coamoeba and Brane Tilings](https://arxiv.org/abs/2612.07886)
+- **日期：** 2026-12-04  |  **相关度：** 1  |  **分类：** hep-th, math-ph, math.AG
+- **作者：** Rak-Kyeong Seong
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We review applications of machine learning techniques to the study of toric Calabi-Yau 3-folds and their associated 4d N=1 supersymmetric quiver gauge theories given by brane tilings. We discuss regression and convolutional neural networks (CNNs) for predicting the minimum volumes of Sasaki-Einstein base manifolds and the corresponding central charges.
 
 ## [Refined $b$-conjecture, Hurwitz theory and Hilbert schemes](https://arxiv.org/abs/2612.06115)
 - **日期：** 2026-12-03  |  **相关度：** 6  |  **分类：** math.AG, math.CO
@@ -25,108 +79,6 @@
 - **作者：** Zhiwen Liu, Stephen S. -T. Yau, Hao Zuo
 - **匹配主题：** moduli
 - **概述（原摘要节选）：** We give a criterion for a finite-dimensional local commutative complex algebra to admit a positive integer grading with no negative derivations. It uses the adjoint spectrum of a derivation and its action by multiplication outside the socle.
-
-## [Semisimple orbifold quantum cohomology and blow-ups at smooth points](https://arxiv.org/abs/2612.02662)
-- **日期：** 2026-12-01  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Alex Junior Gomez Saltachin
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** We prove that generic semisimplicity of the $(p,p)$-part of orbifold quantum cohomology is preserved under blow-ups at smooth points of normal projective surfaces with quotient singularities, extending a theorem of Bayer. The proof uses degeneration to the normal cone to compare Gromov-Witten invariants, including those with twisted insertions.
-
-## [Pushing the boundaries: new MSW invariants for compact Calabi-Yau threefolds](https://arxiv.org/abs/2612.02600)
-- **日期：** 2026-12-01  |  **相关度：** 1  |  **分类：** hep-th, math.AG
-- **作者：** Sergei Alexandrov, Soheyla Feyzbakhsh, Albrecht Klemm, Boris Pioline, Thorsten Schimannek et al.
-- **匹配主题：** donaldson-thomas
-- **概述（原摘要节选）：** We announce a series of new explicit results on enumerative invariants of compact Calabi--Yau threefolds, including Gopakumar-Vafa, Pandharipande-Thomas and Donaldson-Thomas invariants. Our main target are rank 0 Donaldson-Thomas invariants, also called D4-D2-D0 indices or MSW invariants, which are expected to have precise mock modular properties, as a consequence of S-duality in string theory.
-
-## [The asymptotic slopes of $\bar{M}_g$ and $\bar{A}_g$](https://arxiv.org/abs/2612.02343)
-- **日期：** 2026-12-01  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Benjamin Bakker, Samuel Grushevsky
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We prove that the slope of the cone of effective divisors on $\bar{M}_g$ has order $(\log g)^{-2}$, and in particular goes to zero, as $g\to \infty$. For the upper bound, we bound the volumes of divisors $sλ-δ$ using Mirzakhani's asymptotics of Weil--Petersson volumes.
-
-## [Finite generation of Cox rings of Kontsevich spaces of rational quartics](https://arxiv.org/abs/2612.02266)
-- **日期：** 2026-12-01  |  **相关度：** 2  |  **分类：** math.AG, math.AC, math.RA
-- **作者：** Alex Massarenti
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We prove that the Cox ring of the Kontsevich moduli space $\overline M_{0,0}(\mathbb{P}^r,4)$ is finitely generated for every $r\ge1$. More precisely, these spaces are of Fano type; that is, they are Mori dream spaces and their total coordinate spaces have log terminal singularities.
-
-## [On the geometry of K-semistable manifolds](https://arxiv.org/abs/2612.01921)
-- **日期：** 2026-12-01  |  **相关度：** 2  |  **分类：** math.DG, math.AG
-- **作者：** Gang Tian, Kewei Zhang
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** The geometry of K-semistable objects plays a decisive role in constructing the moduli space of canonical metrics for algebraic manifolds. In the Fano setting, the picture is now almost complete: any K-semistable Fano manifold admits an optimal degeneration into a K-polystable $\mathbb Q$-Fano variety that admits a Kähler--Einstein metric.
-
-## [Riemann-Hilbert problems for flopping contractions](https://arxiv.org/abs/2612.01447)
-- **日期：** 2026-12-01  |  **相关度：** 1  |  **分类：** math.AG, hep-th
-- **作者：** Naoki Koseki
-- **匹配主题：** donaldson-thomas
-- **概述（原摘要节选）：** We solve the Riemann-Hilbert problem associated to the Donaldson-Thomas theory for an arbitrary flopping contraction. Using the solution, we construct a tau function on the space of Bridgeland stability conditions.
-
-## [Orbifold modular invariants of fibrations of genus three ---Castelnuovo index and Hyperelliptic degree ---](https://arxiv.org/abs/2612.00897)
-- **日期：** 2026-12-01  |  **相关度：** 1  |  **分类：** math.AG, math.CV, math.GT
-- **作者：** Tadashi Ashikaga
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We study geographical contributions of fiber germs, saying Castelnuovo-Horikawa indices, of non-hyperelliptic fibrations of genus three from the Castelnuovo line. For this purpose, the study of degree of the pull back of the hyperelliptic divisor on Deligne-Mumford compactification of genus 3 via the orbifold moduli map, saying Hyperelliptic degree, is essential.
-
-## [Higher-genus motivic height zeta functions for weighted projective stacks](https://arxiv.org/abs/2612.00856)
-- **日期：** 2026-12-01  |  **相关度：** 1  |  **分类：** math.AG, math.NT
-- **作者：** Bilal Aytekin
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We obtain an explicit rational expression for the motivic height zeta function of a weighted projective stack over the function field of a smooth projective curve with a rational point. For sufficiently large weights, the numerator can be expressed in terms of the Jacobian and its torsion subgroup schemes.
-
-## [The categorical Hilbert square and the two double EPW sextics of a Gushel-Mukai fourfold](https://arxiv.org/abs/2612.00526)
-- **日期：** 2026-11-30  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Lucas Li Bassi
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** A smooth ordinary complex Gushel-Mukai fourfold X determines two double EPW sextics. We show that the derived category of each smooth cover is equivalent to the categorical Hilbert square of the Kuznetsov component of X.
-
-## [Surfaces with canonical hyperplane sections and their moduli spaces](https://arxiv.org/abs/2611.41615)
-- **日期：** 2026-11-30  |  **相关度：** 12  |  **分类：** math.AG
-- **作者：** Phan Quoc Bao Tran
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We construct stable log Calabi-Yau surfaces from anticanonical pairs and marked clusters on rational and elliptic ruled surfaces. First, we blow up the cluster.
-
-## [Convergence of Gromov-Witten potentials by localization](https://arxiv.org/abs/2611.41362)
-- **日期：** 2026-11-30  |  **相关度：** 3  |  **分类：** math.AG, math.SG
-- **作者：** Hiroshi Iritani
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** We prove that the equivariant genus-g descendant Gromov-Witten potential of a smooth projective variety X is a convergent power series in infinitely many variables for each g, provided that X is equipped with a torus action with only isolated fixed points and isolated 1-dimensional orbits.
-
-## [Counterexamples to Haiman's conjectures in every dimension greater than two](https://arxiv.org/abs/2611.41207)
-- **日期：** 2026-11-30  |  **相关度：** 2  |  **分类：** math.CO, math.AC, math.AG
-- **作者：** Eren Ercan
-- **匹配主题：** hilbert scheme, hilbert schemes
-- **概述（原摘要节选）：** We disprove Haiman's polygraph freeness conjecture and the normality assertion for principal isospectral Hilbert schemes in every ambient dimension greater than two. Punctual divisors at $(n,d)=(96,3)$, $(20,4)$ and $(10,5)$ give counterexamples at all greater lengths and dimensions.
-
-## [The rational cohomology ring of the moduli space of GIT-stable plane quartic curves, and of the space of their equations](https://arxiv.org/abs/2611.41202)
-- **日期：** 2026-11-30  |  **相关度：** 9  |  **分类：** math.AG
-- **作者：** Maksym Dolgikh, Alexey Gorinov
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We study GIT-stable quartic curves in the complex projective plane, that is, plane quartics with at most nodes and cusps. We determine the rational cohomology rings of two spaces: the moduli space of such quartics and the space of their equations.
-
-## [The moduli space of stable rational curves with seven marked points is not a Mori Dream Space](https://arxiv.org/abs/2611.41144)
-- **日期：** 2026-11-30  |  **相关度：** 9  |  **分类：** math.AG
-- **作者：** Lukas Braun
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We construct infinitely many rigid extremal prime divisors $D_n$ on $\overline M_{0,7}$. Our construction uses a triple cover of $\overline M_{0,7}$, ramifying over certain boundary divisors, and shows that it is birational to the Hilbert square of Vinberg's K3-surface of discriminant three.
-
-## [Derived Deformation Theory of Gerbes and Twisted Derived Categories](https://arxiv.org/abs/2611.40478)
-- **日期：** 2026-11-30  |  **相关度：** 1  |  **分类：** math.AG, math.CT
-- **作者：** Riku Kurama
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** As we infinitesimally deform principal $\mathbb{G}_m$-bundles of scalloped derived stacks, the associated twisted derived category also deforms. By formalizing this idea, we define what we call the twisted-to-noncommutative map and use it to answer a special case of Lieblich's question on derived invariance of liftability.
-
-## [Rank-Two Bundles on Ruled Threefolds over Abelian Surfaces](https://arxiv.org/abs/2611.40338)
-- **日期：** 2026-11-30  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Qi Sun
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** Let $X=\mathbb{P}_A(\mathcal{V})$ be a ruled threefold over a complex abelian surface $A$ with $\mathcal{V}$ nef. We construct smooth projective connected components of moduli spaces of rank-two bundles on $X$ with fiber degree one via line-bundle extensions.
-
-## [Gromov--Witten Theory of Smooth Pairs via Projective Bundles](https://arxiv.org/abs/2611.40305)
-- **日期：** 2026-11-30  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Yu Wang, Fenglong You
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \(P=\mathbb P_X(\mathcal O_X(-D)\oplus\mathcal O_X)\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \cite{WY} without a nefness assumption on $D$.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

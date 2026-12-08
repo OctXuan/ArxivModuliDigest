@@ -1,11 +1,143 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-06T20:33:48.376133+00:00",
+  "generated_at": "2026-12-08T23:35:33.399119+00:00",
   "period": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-02",
+    "end": "2026-12-08"
   },
   "papers": [
+    {
+      "id": "2612.11623",
+      "url": "https://arxiv.org/abs/2612.11623",
+      "title": "The covering genus of the moduli space of curves",
+      "abstract": "Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive. We prove a quantitative strengthening of this result and show that the minimal genus of a curve passing through a general point of M_g tends asymptotically to g. Viewed in terms of variations of Hodge structures, our result is complementary to the results of Landesman and Litt on geometric local systems on very general curves.",
+      "authors": [
+        "Gavril Farkas"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.11202",
+      "url": "https://arxiv.org/abs/2612.11202",
+      "title": "Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity",
+      "abstract": "Gaiotto, Strominger and Yin predicted that the generating series $h^{\\mathrm{DT}}_1$ of Donaldson-Thomas invariants of sheaves supported on hyperplane sections of the quintic threefold is an explicit vector-valued modular form $Z^{\\mathrm{GSY}}$. By Parts I and II of this series, $h^{\\mathrm{DT}}_1$ is modular if and only if it equals $Z^{\\mathrm{GSY}}$. We prove that the period series of the hyperplane sections is $η^{55}Z^{\\mathrm{GSY}}$, so the prediction is equivalent to the period identity $η^{55}h^{\\mathrm{DT}}_1=\\mathcal{N}_X$, and we reduce this identity to a Behrend-weighted McKay correspondence at the singular points of the sections. For a very general quintic we prove the correspondence at every section. At points of type $A_n$ a Calabi-Yau torus identifies the Behrend function with that of an explicit critical locus. At points of type $D_4$, where no such torus exists, the moduli space near a sheaf is, up to a smooth factor, the critical locus of an explicit potential on matrix lines on the semi-universal $D_4$ surface. This proves the period identity and the prediction $h^{\\mathrm{DT}}_1=Z^{\\mathrm{GSY}}$. The constructions in the Parts I, II, III are applicable to all Calabi Yau threefolds, however in order to match precise numerical results with conjecture of physicists, especially in current article, we implement our result for Quintic Calabi-Yau threefold.",
+      "authors": [
+        "Artan Sheshmani"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.10128",
+      "url": "https://arxiv.org/abs/2612.10128",
+      "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold II: Theta Constants and Periods",
+      "abstract": "We continue the study of smooth cyclic triple covers of a complex elliptic curve that are branched at four points, where both the elliptic curve and the four branch points vary. It is shown in Part I that the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. Five Hermitian theta constants give the $j$-invariant of the elliptic curve and a modular form of weight $108$. The locus where this form is nonzero is the image of the Prym map. With the marking specified in this paper, we express the square of one of these theta constants in terms of the determinant of the $B$-period matrix of four specified differentials on the cover. The formula also involves the odd Jacobi theta function of the elliptic curve and the theta series of the root lattice $A_2$.",
+      "authors": [
+        "Ryunosuke Nakano"
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "categories": [
+        "math.AG",
+        "math.NT"
+      ]
+    },
+    {
+      "id": "2612.10126",
+      "url": "https://arxiv.org/abs/2612.10126",
+      "title": "Motivic polynomiality and elliptic Hall operators for plane branches",
+      "abstract": "Let $A\\subseteq O=k[[t]]$ be a split plane branch over a field. We prove that the Grothendieck classes of generating $A$-submodules of $O^r$, their invariant chains, and their admissible flags are integral polynomials in the affine-line class, determined by the multiplicity sequence and the discrete moduli data. An explicit formula in elliptic Hall slope operators computes these polynomials from the Gaussian flag characteristic of the smooth branch. It retains colength and flag length and holds in the ordinary Grothendieck ring without localization.",
+      "authors": [
+        "Alexei Oblomkov"
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "categories": [
+        "math.AG",
+        "math.RT"
+      ]
+    },
+    {
+      "id": "2612.10122",
+      "url": "https://arxiv.org/abs/2612.10122",
+      "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold I: The Prym Map",
+      "abstract": "We study smooth cyclic triple covers of a complex elliptic curve that are branched at four points. Both the elliptic curve and the four branch points vary. We show that the polarized Prym variety with its induced automorphism determines the cover with its chosen deck generator. Moreover, the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. On a dense open subset of the moduli space, we recover the elliptic curve in Hesse form from three lines whose coefficients are values of theta functions on the Prym variety. These lines also recover the branch divisors and the cube root that defines the cover.",
+      "authors": [
+        "Ryunosuke Nakano"
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "categories": [
+        "math.AG",
+        "math.NT"
+      ]
+    },
+    {
+      "id": "2612.10067",
+      "url": "https://arxiv.org/abs/2612.10067",
+      "title": "Positivity of Hodge bundles and rigidity of modular morphisms in positive characteristic",
+      "abstract": "Let $\\varphi:C\\rightarrow \\mathcal{A}_{g,n}$ be a quasi-finite morphism from a smooth connected curve in characteristic $p>0$ to the moduli space of principally polarized abelian varieties with level-$n$ structure, where $n\\geqslant 3$ and $p\\nmid n$. We study both local and infinitesimal deformations of the moduli morphism $\\varphi$, as well as the positivity of the induced Hodge bundle. We show that large $\\ell$-adic monodromy does not guarantee the ampleness of the Hodge bundle or the infinitesimal rigidity of the associated moduli morphism. Building on a recent result of Bakker--Shankar--Tsimerman, we also prove that, given a smooth curve $C$ over $\\overline{\\mathbb{F}}_p$, there are only finitely many isomorphism classes of generically ordinary or almost ordinary principally polarized abelian schemes of dimension $g$ over $C$ with geometric generic endomorphism ring $\\mathbb{Z}$ and semistable reduction, up to Frobenius twists. As an application, we prove that the Torelli morphism is infinitesimally rigid in positive characteristic when $g\\geqslant 3$.",
+      "authors": [
+        "Haochen Cheng"
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "categories": [
+        "math.AG",
+        "math.NT"
+      ]
+    },
+    {
+      "id": "2612.08882",
+      "url": "https://arxiv.org/abs/2612.08882",
+      "title": "The space of GIT-stable plane quartic curves: cohomology ring, natural maps and comparison with nodal quartics",
+      "abstract": "We consider three spaces associated with GIT-stable quartic curves in the complex projective plane, that is, with plane quartics that have at most nodes and cusps: the space of their equations, the space of the curves themselves, and their moduli space. We compute the rational cohomology ring of the space of curves, together with its mixed Hodge structure. We then determine explicitly the ring homomorphisms induced by the quotient maps between the three spaces, by the orbit maps of the general linear and the projective linear group, and by the inclusion of nodal quartics, whose cohomology was computed by Berdnikov, Gorinov and Konovalov. In contrast with smooth and nodal quartics, the orbit map reaches only one of the three generators of the cohomology of the general linear group, the one of degree five, and no division theorem holds. The cohomology ring of the moduli space of nodal quartics turns out to be the quotient of that of GIT-stable quartics by a single class of degree four.",
+      "authors": [
+        "Maksym Dolgikh"
+      ],
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.08870",
+      "url": "https://arxiv.org/abs/2612.08870",
+      "title": "Special Double Coverings of Hyperelliptic Curves",
+      "abstract": "We study double covers $C\\to H$ of hyperelliptic curves for which the composite $C\\to H\\to\\mathbb{P}^1$ is a Klein four Galois cover. We describe partitions of the branch locus on $\\mathbb{P}^1$, normalized fibre products and Weierstrass-point expressions for the defining line bundles. We use this description to study compatible bielliptic involutions and the coarse moduli of towers with a specified intermediate quotient. When all three maps to the intermediate quotients are ramified and the distinguished map has at least six branch points, we give a direct proof of the injectivity of the Prym map in the range of the Naranjo-Ortega theorem. We also compute the dimensions of the fibres of the Prym map on fixed Klein components when the distinguished double cover is étale or has two or four branch points.",
+      "authors": [
+        "Dishant Saikia"
+      ],
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.07886",
+      "url": "https://arxiv.org/abs/2612.07886",
+      "title": "Machine Learning and Toric Calabi-Yau 3-folds: Volumes, Coamoeba and Brane Tilings",
+      "abstract": "We review applications of machine learning techniques to the study of toric Calabi-Yau 3-folds and their associated 4d N=1 supersymmetric quiver gauge theories given by brane tilings. We discuss regression and convolutional neural networks (CNNs) for predicting the minimum volumes of Sasaki-Einstein base manifolds and the corresponding central charges. The use of regularization techniques yields interpretable approximate expressions for the minimum volume in terms of a small number of features of the toric diagram associated with the toric Calabi-Yau 3-fold. For the cone over the zeroth Hirzebruch surface F0, unsupervised machine learning organizes coamoeba of the Calabi-Yau mirror curve into phase diagrams whose clusters are associated with known toric phases of 4d N=1 theories. A conditional variational autoencoder (CVAE) extends this analysis by generating coamoeba as the complex structure moduli vary, which allows for the construction of near-continuous phase diagrams and the tracing of phase paths across phase transitions associated with Seiberg duality.",
+      "authors": [
+        "Rak-Kyeong Seong"
+      ],
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "categories": [
+        "hep-th",
+        "math-ph",
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.06115",
       "url": "https://arxiv.org/abs/2612.06115",
@@ -61,265 +193,6 @@
       ],
       "published": "2026-12-02",
       "updated": "2026-12-02",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.02662",
-      "url": "https://arxiv.org/abs/2612.02662",
-      "title": "Semisimple orbifold quantum cohomology and blow-ups at smooth points",
-      "abstract": "We prove that generic semisimplicity of the $(p,p)$-part of orbifold quantum cohomology is preserved under blow-ups at smooth points of normal projective surfaces with quotient singularities, extending a theorem of Bayer. The proof uses degeneration to the normal cone to compare Gromov-Witten invariants, including those with twisted insertions. As an application, we establish generic semisimplicity for smooth-point blow-ups of projective toric surfaces with quotient singularities. This includes three cascades of log del Pezzo surfaces with $\\frac13(1,1)$ singularities, among them the degree-ten hypersurfaces $X_{10}\\subset\\mathbb{P}(1,2,3,5)$.",
-      "authors": [
-        "Alex Junior Gomez Saltachin"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.02600",
-      "url": "https://arxiv.org/abs/2612.02600",
-      "title": "Pushing the boundaries: new MSW invariants for compact Calabi-Yau threefolds",
-      "abstract": "We announce a series of new explicit results on enumerative invariants of compact Calabi--Yau threefolds, including Gopakumar-Vafa, Pandharipande-Thomas and Donaldson-Thomas invariants. Our main target are rank 0 Donaldson-Thomas invariants, also called D4-D2-D0 indices or MSW invariants, which are expected to have precise mock modular properties, as a consequence of S-duality in string theory. We confirm these predictions on several examples of one-parameter CY threefolds at an unprecedented level of detail. Our method exploits an intricate set of rigorous wall-crossing relations between these invariants, as in previous works by the authors, with a number of significant extensions made possible by combining human expertise with publicly available AI models. In view of the strain induced by powerful AI models on the standard workflow in theoretical and mathematical physics, we adopt an unconventional way of communicating research by providing a condensed preview of some of our results in the present paper, referring to several companion drafts available in a Git repository, along with accompanying data and code. Although these drafts are not ready for publication yet, we have cross-checked all the claims. Along with this preview, we are setting up a new collaboration of physicists and mathematicians, called CYCLOPS, centered on the enumerative invariants of compact Calabi--Yau threefolds. Further results from the collaboration will be available on the same repository and released as standard scientific publications in due time.",
-      "authors": [
-        "Sergei Alexandrov",
-        "Soheyla Feyzbakhsh",
-        "Albrecht Klemm",
-        "Boris Pioline",
-        "Thorsten Schimannek",
-        "for the CYCLOPS collaboration"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "hep-th",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.02343",
-      "url": "https://arxiv.org/abs/2612.02343",
-      "title": "The asymptotic slopes of $\\bar{M}_g$ and $\\bar{A}_g$",
-      "abstract": "We prove that the slope of the cone of effective divisors on $\\bar{M}_g$ has order $(\\log g)^{-2}$, and in particular goes to zero, as $g\\to \\infty$. For the upper bound, we bound the volumes of divisors $sλ-δ$ using Mirzakhani's asymptotics of Weil--Petersson volumes. For the lower bound, we use asymptotic bounds on the moduli of embedded annuli in Riemann surfaces due to Buser--Sarnak to produce analytic test curves via plumbing, and use them to test the pseudo-effectivity of $sλ-δ$. We also improve the known lower bounds for the effective slope of $\\bar{A}_g$ stemming from the works of Siegel, Freitag, and Eichler. This shows that the effective slope of $\\bar{A}_g$ goes to zero as $g^{-1}$, as $g\\to\\infty$.",
-      "authors": [
-        "Benjamin Bakker",
-        "Samuel Grushevsky"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.02266",
-      "url": "https://arxiv.org/abs/2612.02266",
-      "title": "Finite generation of Cox rings of Kontsevich spaces of rational quartics",
-      "abstract": "We prove that the Cox ring of the Kontsevich moduli space $\\overline M_{0,0}(\\mathbb{P}^r,4)$ is finitely generated for every $r\\ge1$. More precisely, these spaces are of Fano type; that is, they are Mori dream spaces and their total coordinate spaces have log terminal singularities.",
-      "authors": [
-        "Alex Massarenti"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.AG",
-        "math.AC",
-        "math.RA"
-      ]
-    },
-    {
-      "id": "2612.01921",
-      "url": "https://arxiv.org/abs/2612.01921",
-      "title": "On the geometry of K-semistable manifolds",
-      "abstract": "The geometry of K-semistable objects plays a decisive role in constructing the moduli space of canonical metrics for algebraic manifolds. In the Fano setting, the picture is now almost complete: any K-semistable Fano manifold admits an optimal degeneration into a K-polystable $\\mathbb Q$-Fano variety that admits a Kähler--Einstein metric. However, much less is known for a general polarized K-semistable manifold. In this largely expository paper, we will investigate some bizarre phenomena for K-semistable objects that cannot show up in the Fano setting and propose some open problems for future research. For instance, we show that the recent example proposed by J. Liu is a K-semistable manifold whose optimal degeneration is an irrationally polarized non-irreducible variety that admits a cscK metric with Poincaré type singularities along some divisor. This suggests that one should take irrational polarizations into account when considering test configurations in the cscK problem. Another interesting phenomenon lies in the behavior of Mabuchi's K-energy. For any K-semistable Fano manifold, C. Li proved that its K-energy must be bounded from below. Unfortunately, this fails in general. We present a K-semistable toric surface whose K-energy does not have a lower bound. This implies that the optimal destabilizing geodesic ray for the K-energy is not always induced from a test configuration. Finally, we present a common feature that is shared by all K-semistable manifolds. For a reductive group $G$ acting on $(X,L)$, we show that the notion of $G$-equivariant K-semistability is equivalent to K-semistability, extending the Fano results of Datar--Székelyhidi and Z. Zhuang.",
-      "authors": [
-        "Gang Tian",
-        "Kewei Zhang"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.DG",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.01447",
-      "url": "https://arxiv.org/abs/2612.01447",
-      "title": "Riemann-Hilbert problems for flopping contractions",
-      "abstract": "We solve the Riemann-Hilbert problem associated to the Donaldson-Thomas theory for an arbitrary flopping contraction. Using the solution, we construct a tau function on the space of Bridgeland stability conditions.",
-      "authors": [
-        "Naoki Koseki"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.AG",
-        "hep-th"
-      ]
-    },
-    {
-      "id": "2612.00897",
-      "url": "https://arxiv.org/abs/2612.00897",
-      "title": "Orbifold modular invariants of fibrations of genus three ---Castelnuovo index and Hyperelliptic degree ---",
-      "abstract": "We study geographical contributions of fiber germs, saying Castelnuovo-Horikawa indices, of non-hyperelliptic fibrations of genus three from the Castelnuovo line. For this purpose, the study of degree of the pull back of the hyperelliptic divisor on Deligne-Mumford compactification of genus 3 via the orbifold moduli map, saying Hyperelliptic degree, is essential. By analyzing the representations of of automorphisms of stable curves of genus 3 to differential forms arising form the Kuranishi space and also localization of the signature of the intersection form via the monodromy data, we determine these two invariants.",
-      "authors": [
-        "Tadashi Ashikaga"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.AG",
-        "math.CV",
-        "math.GT"
-      ]
-    },
-    {
-      "id": "2612.00856",
-      "url": "https://arxiv.org/abs/2612.00856",
-      "title": "Higher-genus motivic height zeta functions for weighted projective stacks",
-      "abstract": "We obtain an explicit rational expression for the motivic height zeta function of a weighted projective stack over the function field of a smooth projective curve with a rational point. For sufficiently large weights, the numerator can be expressed in terms of the Jacobian and its torsion subgroup schemes. Over finite fields, we get exact counts of rational points of fixed height where the leading and secondary terms are determined by the weights, while the tertiary terms depend on the cohomology of the curve. We prove motivic stabilization for the height moduli, with limiting density equal to a reciprocal zeta value.",
-      "authors": [
-        "Bilal Aytekin"
-      ],
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "categories": [
-        "math.AG",
-        "math.NT"
-      ]
-    },
-    {
-      "id": "2612.00526",
-      "url": "https://arxiv.org/abs/2612.00526",
-      "title": "The categorical Hilbert square and the two double EPW sextics of a Gushel-Mukai fourfold",
-      "abstract": "A smooth ordinary complex Gushel-Mukai fourfold X determines two double EPW sextics. We show that the derived category of each smooth cover is equivalent to the categorical Hilbert square of the Kuznetsov component of X. When both covers are smooth, they arise as polarized moduli spaces for a single stability condition. The construction gives an untwisted Fourier-Mukai equivalence for every primitive algebraic Mukai class v of square two and every v-generic stability condition in the distinguished component. At discriminant twenty, we give examples where suitable choices of stability condition and phase lifts yield an equivalence between the covers distinct from the known rank-eight transform.",
-      "authors": [
-        "Lucas Li Bassi"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-12-02",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.41615",
-      "url": "https://arxiv.org/abs/2611.41615",
-      "title": "Surfaces with canonical hyperplane sections and their moduli spaces",
-      "abstract": "We construct stable log Calabi-Yau surfaces from anticanonical pairs and marked clusters on rational and elliptic ruled surfaces. First, we blow up the cluster. Then we contract by the polarization. Sometimes the cluster resolves the whole intersection of the polarization with the boundary. In this case, the boundary is contracted, and we get a log canonical surface with canonical hyperplane sections. The surfaces of a fixed construction type form locally closed strata in families. Each stratum has a quasi-projective coarse moduli space. With this description, we prove that these moduli spaces are unirational when the boundary is nodal. Under a transversality condition, we get the same result when the boundary consists of smooth elliptic curves. We also study the Hacking--Keel--Yu moduli space of smooth polarized anticanonical pairs. Next, we study Birkar's moduli spaces of these models with fibre volume $e$. For them, we give sharp lower bounds for the self-intersection $α$ of the polarization. Every integer $α\\ge-3e$ occurs.",
-      "authors": [
-        "Phan Quoc Bao Tran"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.41362",
-      "url": "https://arxiv.org/abs/2611.41362",
-      "title": "Convergence of Gromov-Witten potentials by localization",
-      "abstract": "We prove that the equivariant genus-g descendant Gromov-Witten potential of a smooth projective variety X is a convergent power series in infinitely many variables for each g, provided that X is equipped with a torus action with only isolated fixed points and isolated 1-dimensional orbits.",
-      "authors": [
-        "Hiroshi Iritani"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
-      "categories": [
-        "math.AG",
-        "math.SG"
-      ]
-    },
-    {
-      "id": "2611.41207",
-      "url": "https://arxiv.org/abs/2611.41207",
-      "title": "Counterexamples to Haiman's conjectures in every dimension greater than two",
-      "abstract": "We disprove Haiman's polygraph freeness conjecture and the normality assertion for principal isospectral Hilbert schemes in every ambient dimension greater than two. Punctual divisors at $(n,d)=(96,3)$, $(20,4)$ and $(10,5)$ give counterexamples at all greater lengths and dimensions. The ordered covers fail $R_1$, seminormality and the Du Bois property along these divisors. An invariant Koszul complex transfers this obstruction to marked polygraphs, whose eventual projective dimensions at the three lengths are $94$, $18$ and $8$. The alternating pairing has the same ambient boundary. Every minimum-degree determinant in the plane has apolar dimension $n!$. In each fixed dimension $d\\geq3$, the derivative span of all minimum-degree alternants has exponentially vanishing dimension relative to $n!$, and is stable under every positive-order generalized polarization. This conclusion extends to a growing degree band; in dimension three, a band reaching $101/100$ of the minimum degree has exponential rate below $49/50$. We describe transverse orbit rings and canonical modules, and determine the conductors when the principal component is regular at the divisor. At any homogeneous punctual divisor of length $n\\geq3$, the normalization defect satisfies $δ\\geqμn!h/2$, where $μ$ is the least alternating degree and $h$ is the unordered reconstruction degree. At length ten the tangent cone has $10!$ reduced lines, embedding dimension $46$ and conductor exponent $13$. We also compute invariant Tor algebras and prove that their exterior products persist in marked polygraphs.",
-      "authors": [
-        "Eren Ercan"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
-      "categories": [
-        "math.CO",
-        "math.AC",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.41202",
-      "url": "https://arxiv.org/abs/2611.41202",
-      "title": "The rational cohomology ring of the moduli space of GIT-stable plane quartic curves, and of the space of their equations",
-      "abstract": "We study GIT-stable quartic curves in the complex projective plane, that is, plane quartics with at most nodes and cusps. We determine the rational cohomology rings of two spaces: the moduli space of such quartics and the space of their equations. The cohomology ring of the moduli space, which we compute together with its mixed Hodge structure, is generated by three classes that come from the classifying space of the general linear group, and we give an explicit ideal of relations. The relations are obtained from a single equivariant Euler class by integration along the fibre. In the cohomology ring of the space of equations, every non-trivial product involves the generator of degree five, and in particular this ring is not an exterior algebra, in contrast with the case of nodal quartics.",
-      "authors": [
-        "Maksym Dolgikh",
-        "Alexey Gorinov"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.41144",
-      "url": "https://arxiv.org/abs/2611.41144",
-      "title": "The moduli space of stable rational curves with seven marked points is not a Mori Dream Space",
-      "abstract": "We construct infinitely many rigid extremal prime divisors $D_n$ on $\\overline M_{0,7}$. Our construction uses a triple cover of $\\overline M_{0,7}$, ramifying over certain boundary divisors, and shows that it is birational to the Hilbert square of Vinberg's K3-surface of discriminant three. Utsumi's elliptic fibration provides us with infinitely many curves on the K3-surface, yielding divisors on the Hilbert square that finally descend to $\\overline M_{0,7}$. Our construction works in characteristic $0$ and with adaptations in every prime characteristic. Over $\\mathbb{C}$ we also exhibit a plane section of the pseudoeffective cone whose boundary meets an inscribed conic in a Cantor set of accumulation points of extremal divisor rays.",
-      "authors": [
-        "Lukas Braun"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.40478",
-      "url": "https://arxiv.org/abs/2611.40478",
-      "title": "Derived Deformation Theory of Gerbes and Twisted Derived Categories",
-      "abstract": "As we infinitesimally deform principal $\\mathbb{G}_m$-bundles of scalloped derived stacks, the associated twisted derived category also deforms. By formalizing this idea, we define what we call the twisted-to-noncommutative map and use it to answer a special case of Lieblich's question on derived invariance of liftability. Along the way, we also develop the derived deformation theory of principal $\\mathbf{B} G$-bundles and $G$-gerbes, as well as the theory of Atiyah classes for derived stacks and its twisted analogue. Other results of their own interests include: (1) derived deformations of scalloped derived stacks form formal moduli problems, and (2) for a smooth proper variety $X$ with $\\mathrm{H}^0(X,\\bigwedge^2\\mathrm{T}_X)=0$, the compactly generated deformations of $\\mathrm{D_{qc}}(X)$ over classical thickenings define a deformation functor.",
-      "authors": [
-        "Riku Kurama"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
-      "categories": [
-        "math.AG",
-        "math.CT"
-      ]
-    },
-    {
-      "id": "2611.40338",
-      "url": "https://arxiv.org/abs/2611.40338",
-      "title": "Rank-Two Bundles on Ruled Threefolds over Abelian Surfaces",
-      "abstract": "Let $X=\\mathbb{P}_A(\\mathcal{V})$ be a ruled threefold over a complex abelian surface $A$ with $\\mathcal{V}$ nef. We construct smooth projective connected components of moduli spaces of rank-two bundles on $X$ with fiber degree one via line-bundle extensions. These components are projective bundles over $\\widehat{A}\\times\\widehat{A}$, and their Brill--Noether schemes are pulled back from cohomology jump schemes on $A$. On an abelian variety of arbitrary dimension, we determine the scheme structure of the degree-zero cohomology jump loci ($h^0$-jump schemes) for any nef semihomogeneous bundle, showing that they are cylinders over finite subschemes. When $-K_X$ is nef, this yields a trichotomy governed by $c_1(\\mathcal{V})$: the jump schemes are finite of four types, effective Cartier divisors of four types having codimension one whereas the expected codimension is $k^2$, or either empty or all of $\\widehat{A}$.",
-      "authors": [
-        "Qi Sun"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2611.40305",
-      "url": "https://arxiv.org/abs/2611.40305",
-      "title": "Gromov--Witten Theory of Smooth Pairs via Projective Bundles",
-      "abstract": "We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \\(P=\\mathbb P_X(\\mathcal O_X(-D)\\oplus\\mathcal O_X)\\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \\cite{WY} without a nefness assumption on $D$. As a corollary, we also have a log--orbifold correspondence for these invariants of the projective bundle \\(P\\) when $D$ is nef.",
-      "authors": [
-        "Yu Wang",
-        "Fenglong You"
-      ],
-      "published": "2026-11-30",
-      "updated": "2026-11-30",
       "categories": [
         "math.AG"
       ]
