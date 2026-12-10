@@ -1,11 +1,133 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-08T23:35:33.399119+00:00",
+  "generated_at": "2026-12-10T03:05:00.244791+00:00",
   "period": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-04",
+    "end": "2026-12-10"
   },
   "papers": [
+    {
+      "id": "2612.14318",
+      "url": "https://arxiv.org/abs/2612.14318",
+      "title": "On the Chow ring of the moduli space $\\mathcal{M}_{5,10}$",
+      "abstract": "In this paper, we prove that the rational Chow ring $A^*(\\mathcal{M}_{5,10})$ is tautological.",
+      "authors": [
+        "Yuhan Liu"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.14163",
+      "url": "https://arxiv.org/abs/2612.14163",
+      "title": "The moduli space of admissible $A_r$-stable curves",
+      "abstract": "In this paper we construct new modular compactifications of the moduli space of smooth pointed curves. These arise as proper good moduli spaces of the stacks of admissible \\(A_r\\)-stable curves we introduced in a previous paper. We use a beyond GIT approach for the construction, showing the existence of a separated good moduli space for $r \\leq 5$, via valuative criteria introduced by Alper, Halpern-Leistner and Heinloth. The constructed moduli spaces are proper but not projective for $r=5$. Furthermore, we show that for big genera and no marked points, these moduli spaces are not schemes.",
+      "authors": [
+        "Davide Gori",
+        "Ludvig Modin",
+        "Michele Pernice"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.14024",
+      "url": "https://arxiv.org/abs/2612.14024",
+      "title": "The Hitchin fibration for twisted Higgs bundles over the projective line",
+      "abstract": "We describe the Hitchin fibration for $\\mathcal{O}(t)$-twisted Higgs bundles on the complex projective line in any rank $r$, degree $d$, and twist $t\\geq 0$. For $t>0$, the Hitchin map is projective and flat, with connected Cohen--Macaulay fibres. In rank two and odd degree, we identify the relative Hilbert scheme of $t-1$ points on the spectral curves with the blow-up of the moduli space along a determinantal splitting locus. At $t=3$ the centre is a section, and the blow-up commutes with base change on the Hitchin base. In coprime degree we construct a birational Grassmannian model in all ranks. For positive twist and coprime degree, we identify the irreducible components of the nilpotent cone as closures of repelling strata of stable line-bundle chains. We count them by their kernel degrees and, in rank two, determine their generic multiplicities. From the point count of Mozgovoy and O'Gorman we derive the ordinary Poincaré polynomial and its independence of the coprime degree. At $t=0$ the space is $\\mathbb{A}^r$ if $r\\mid d$ and empty otherwise. Finally, we link the results and perspectives here to closely related problems in algebraic geometry, number theory, and physics. For $n=t+2\\geq 3$ punctures, we compare fixed-residue Hitchin maps with relative character varieties. We identify smooth rank-two hyperpolygon fibres with theta complements for suitable weights. The Hitchin coefficients are scalar modular forms, their fixed-residue variations are cusp forms, and Higgs forms are Dolbeault counterparts of vector-valued modular forms. For simple ramification away from the punctures, we compute period variations along the cusp-form directions by twisted topological recursion. At five punctures with weights $1/4$ and $3/4$, evaluation of weight-two Higgs forms detects the Abel blow-up centre on the smooth strongly parabolic locus.",
+      "authors": [
+        "Steven Rayan"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "categories": [
+        "math.AG",
+        "hep-th",
+        "math.DG",
+        "math.RT",
+        "math.SG"
+      ]
+    },
+    {
+      "id": "2612.13950",
+      "url": "https://arxiv.org/abs/2612.13950",
+      "title": "Reducibility of Brill-Noether loci on $\\mathbb{P}^2$",
+      "abstract": "Brill-Noether theory plays a significant role in the study of curves and their moduli. In contrast, it is more difficult to study the cohomological behavior of vector bundles on surfaces. Coskun, Huizenga and Raha recently obtained a sharp upper bound on the number of sections of a $μ$-semistable sheaf on $\\mathbb{P}^2$ and proved that the Brill-Noether locus with deficiency at most $α:=\\lfloorμ\\rfloor+1$ is irreducible when nonempty. In this paper, we give a sufficient criterion for an extension of two sheaves on $\\mathbb{P}^2$ to be $μ$-semistable. Under numerical hypotheses on the rank and slope, we classify the possible images of the canonical evaluation map for semistable sheaves with deficiency at most $2α$ and use this classification to study the components of Brill-Noether loci. For $χ\\ll0$ and suitable ranks and slopes, we show that every nonempty Brill-Noether locus with deficiency $α\\leqδ<2α$ is irreducible. When the deficiency is exactly $2α$, we show that the Brill-Noether locus is reducible for a wide range of $(r,μ,χ)$ with either two or three components, depending on the slope.",
+      "authors": [
+        "Xingkai Wang"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.13909",
+      "url": "https://arxiv.org/abs/2612.13909",
+      "title": "Spinor-Valued Measure on Punctured Supermoduli",
+      "abstract": "We construct a geometric measure for smooth super Riemann surfaces with Ramond and Neveu-Schwarz punctures, whenever the underlying bosonic marked curve is stable. It is holomorphic on the moduli of pairs of super Riemann surfaces with a symplectic matching of their integral homologies. The spin structures and the assignment of NS or Ramond type to each label on the two sides are independent. Ramond punctures carry spacetime spinor coefficients. Undecorated NS markings contribute inverse insertion lines, to be paired with external data. Ramond derivative constraints define perfect matter complexes. Pairing their reduced- constant parts through ordinary topological cohomology produces a shifted cone. For equal total quotient charges, this cone has a local presentation by purely odd bundles of equal rank; its determinant defines a section that is holomorphic everywhere, including at fermion-cohomology jump loci. Matching ordinary periods on the good locus produces a maximal isotropic subbundle of the combined Ramond residue space. A comparison of complexes identifies quotient determinants with the complementary minors of the top exterior tensor. The equal-charge completion is Spin(10)-invariant: it satisfies the full spacetime spin Ward identities, including odd moduli directions. The Ward identities preserve each choice of puncture chiralities. Restricting the construction to the separately balanced sector is insufficient: in a genus-two counterexample we find a nonzero quartic Ward obstruction. We also treat unequal Ramond counts by matching charges relative to their chiral zero-mode values. The coefficients remain regular on the full cover, and the Ward identities hold on components with dense joint good locus.",
+      "authors": [
+        "Ron Donagi"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "categories": [
+        "hep-th",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.13807",
+      "url": "https://arxiv.org/abs/2612.13807",
+      "title": "Algebraic magnetism: on the poset of pure magnets of some diagonalizable actions",
+      "abstract": "Algebraic magnetism attaches to an action of a diagonalizable group scheme D(M)_S on an algebraic space X, and to every submonoid N of M, called a magnet, an attractor X^N. The pure magnets, those smallest among the magnets with a given attractor, form a poset under inclusion. We compute this poset in many cases: flag varieties, Schubert varieties, reductive groups and monoids, symmetric spaces, wonderful varieties, twisted actions over finite fields, Hilbert schemes of points of the plane, cotangent bundles of Grassmannians, toric varieties, Plucker cones, deformation spaces and the Cremona group; for the rook monoid it contains the Bruhat-Chevalley order. Along the way, we study related questions, such as the closure order on the components of an attractor. This leads us to develop general tools for computing the poset: tangent weights at fixed points, closed orbits with their slice weights, and a functorial characterization of attractors.",
+      "authors": [
+        "Arnaud Mayeux"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.13191",
+      "url": "https://arxiv.org/abs/2612.13191",
+      "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
+      "abstract": "We determine the ring of scalar-valued modular forms on the moduli space of hyperelliptic curves of genus three. We give 26 generators and show that this ring is a Cohen-Macaulay ring. It can be used to determine the ring of Siegel modular forms of degree three.",
+      "authors": [
+        "Fabien Cléry",
+        "Gerard van der Geer"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "categories": [
+        "math.AG",
+        "math.NT"
+      ]
+    },
+    {
+      "id": "2612.12348",
+      "url": "https://arxiv.org/abs/2612.12348",
+      "title": "Hyperbolicity thresholds for hypersurfaces in rational homogeneous spaces of Picard number one",
+      "abstract": "Let $X$ be a rational homogeneous space of Picard number one with $\\dim X \\ge 5$. Denote by $F_{1}(X)$ the Hilbert scheme of lines on $X$ in the minimal embedding. We prove that very general hypersurfaces of degree $d$ in $X$ are Demailly hyperbolic if and only if $d \\ge \\dim F_{1}(X)$, provided that $X = \\operatorname{Aut}^{0}(X)/P$ where $P$ is a maximal parabolic subgroup associated to a long simple root. The same result holds for the Lang hyperbolicity. This applies to all $X$ but $\\operatorname{Sp}_{2r}/P_{i}$ ($2 \\le i \\le r-1$) and $F_{4}/P_{i}$ ($i=3,\\,4$).",
+      "authors": [
+        "Minseong Kwon",
+        "Haesong Seo"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "categories": [
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.11623",
       "url": "https://arxiv.org/abs/2612.11623",
@@ -43,7 +165,7 @@
         "Ryunosuke Nakano"
       ],
       "published": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "categories": [
         "math.AG",
         "math.NT"
@@ -73,7 +195,7 @@
         "Ryunosuke Nakano"
       ],
       "published": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "categories": [
         "math.AG",
         "math.NT"
@@ -135,65 +257,6 @@
       "categories": [
         "hep-th",
         "math-ph",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.06115",
-      "url": "https://arxiv.org/abs/2612.06115",
-      "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
-      "abstract": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also realize weighted $b$-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
-      "authors": [
-        "Sergey Mozgovoy"
-      ],
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "math.AG",
-        "math.CO"
-      ]
-    },
-    {
-      "id": "2612.04048",
-      "url": "https://arxiv.org/abs/2612.04048",
-      "title": "Two proofs of the Choi-van Garrel-Katz-Takahashi conjecture",
-      "abstract": "Let $β$ be a nonzero effective divisor class on a smooth complex del Pezzo surface $S$, and put $w=(-K_S)\\cdotβ$. We give two sheaf-theoretic proofs that the Poincaré polynomial of the moduli space $M_{β,1}$ of stable pure one-dimensional sheaves of class $β$ and Euler characteristic one is divisible by $1+q+\\cdots+q^{w-1}$. When $M_{β,1}$ is nonempty, the quotient is palindromic of degree $2p_a(β)$ and has nonnegative coefficients. The first proof uses Bridgeland wall-crossing on $S$ from an empty chamber and induction on the discriminant, yielding divisibility for every Euler characteristic coprime to $w$. The second proof uses a relative Fourier--Mukai transform on a rational elliptic surface. Cyclic permutation in the blowup formula forces vanishing at every nontrivial $w$-th root of unity and wall-crossing preserves these zeros as the polarization varies.",
-      "authors": [
-        "Lutian Zhao"
-      ],
-      "published": "2026-12-02",
-      "updated": "2026-12-02",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.03537",
-      "url": "https://arxiv.org/abs/2612.03537",
-      "title": "Degree-two Gopakumar--Vafa invariants of local curves in arbitrary genus",
-      "abstract": "Building on the work of Davison and Koseki, we compute the full degree-two Gopakumar-Vafa polynomial in the sense of Maulik and Toda for the total space of a general rank-two bundle with canonical determinant over any smooth projective complex curve of genus at least two. The formula agrees with the local Gromov-Witten prediction of Bryan and Pandharipande. We also exhibit a special extension for which the coefficient indexed by the base genus changes sign.",
-      "authors": [
-        "Yexu Xing"
-      ],
-      "published": "2026-12-02",
-      "updated": "2026-12-02",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.03016",
-      "url": "https://arxiv.org/abs/2612.03016",
-      "title": "Positive gradings of local algebras and solvability of new Yau algebras",
-      "abstract": "We give a criterion for a finite-dimensional local commutative complex algebra to admit a positive integer grading with no negative derivations. It uses the adjoint spectrum of a derivation and its action by multiplication outside the socle. For new moduli algebras of isolated hypersurface singularities, we prove that the derivation Lie algebra is solvable exactly when the singularity is not stably of type $D_4$. We also classify positive gradings without negative derivations on extensions by socle directions and compute the resulting semisimple quotient. Applied to $A(f)\\ltimes\\mathbb{C}^r$, where $A(f)$ is a Tjurina algebra and $f$ has multiplicity at least four, this determines the existence of positive gradings and preserves the analytic classification of $f$. An explicit family has constant semisimple quotient $\\mathfrak{sl}_r(\\mathbb{C})$ but admits a positive grading at only one parameter value. Finally, the absence of negative derivations for every weighted homogeneous new moduli algebra has also been given.",
-      "authors": [
-        "Zhiwen Liu",
-        "Stephen S. -T. Yau",
-        "Hao Zuo"
-      ],
-      "published": "2026-12-02",
-      "updated": "2026-12-02",
-      "categories": [
         "math.AG"
       ]
     }

@@ -1,6 +1,54 @@
-# arXiv 代数几何模空间周报 (2026-12-02 至 2026-12-08)
+# arXiv 代数几何模空间周报 (2026-12-04 至 2026-12-10)
 
-共找到 **13** 篇候选论文。
+共找到 **17** 篇候选论文。
+
+## [On the Chow ring of the moduli space $\mathcal{M}_{5,10}$](https://arxiv.org/abs/2612.14318)
+- **日期：** 2026-12-09  |  **相关度：** 9  |  **分类：** math.AG
+- **作者：** Yuhan Liu
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** In this paper, we prove that the rational Chow ring $A^*(\mathcal{M}_{5,10})$ is tautological.
+
+## [The moduli space of admissible $A_r$-stable curves](https://arxiv.org/abs/2612.14163)
+- **日期：** 2026-12-09  |  **相关度：** 10  |  **分类：** math.AG
+- **作者：** Davide Gori, Ludvig Modin, Michele Pernice
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** In this paper we construct new modular compactifications of the moduli space of smooth pointed curves. These arise as proper good moduli spaces of the stacks of admissible \(A_r\)-stable curves we introduced in a previous paper.
+
+## [The Hitchin fibration for twisted Higgs bundles over the projective line](https://arxiv.org/abs/2612.14024)
+- **日期：** 2026-12-08  |  **相关度：** 3  |  **分类：** math.AG, hep-th, math.DG, math.RT, math.SG
+- **作者：** Steven Rayan
+- **匹配主题：** moduli, moduli space, hilbert scheme
+- **概述（原摘要节选）：** We describe the Hitchin fibration for $\mathcal{O}(t)$-twisted Higgs bundles on the complex projective line in any rank $r$, degree $d$, and twist $t\geq 0$. For $t>0$, the Hitchin map is projective and flat, with connected Cohen--Macaulay fibres.
+
+## [Reducibility of Brill-Noether loci on $\mathbb{P}^2$](https://arxiv.org/abs/2612.13950)
+- **日期：** 2026-12-08  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Xingkai Wang
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** Brill-Noether theory plays a significant role in the study of curves and their moduli. In contrast, it is more difficult to study the cohomological behavior of vector bundles on surfaces.
+
+## [Spinor-Valued Measure on Punctured Supermoduli](https://arxiv.org/abs/2612.13909)
+- **日期：** 2026-12-08  |  **相关度：** 6  |  **分类：** hep-th, math.AG
+- **作者：** Ron Donagi
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We construct a geometric measure for smooth super Riemann surfaces with Ramond and Neveu-Schwarz punctures, whenever the underlying bosonic marked curve is stable. It is holomorphic on the moduli of pairs of super Riemann surfaces with a symplectic matching of their integral homologies.
+
+## [Algebraic magnetism: on the poset of pure magnets of some diagonalizable actions](https://arxiv.org/abs/2612.13807)
+- **日期：** 2026-12-08  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Arnaud Mayeux
+- **匹配主题：** hilbert scheme, hilbert schemes
+- **概述（原摘要节选）：** Algebraic magnetism attaches to an action of a diagonalizable group scheme D(M)_S on an algebraic space X, and to every submonoid N of M, called a magnet, an attractor X^N. The pure magnets, those smallest among the magnets with a given attractor, form a poset under inclusion.
+
+## [Rings of hyperelliptic and Siegel modular forms of genus three](https://arxiv.org/abs/2612.13191)
+- **日期：** 2026-12-08  |  **相关度：** 2  |  **分类：** math.AG, math.NT
+- **作者：** Fabien Cléry, Gerard van der Geer
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We determine the ring of scalar-valued modular forms on the moduli space of hyperelliptic curves of genus three. We give 26 generators and show that this ring is a Cohen-Macaulay ring.
+
+## [Hyperbolicity thresholds for hypersurfaces in rational homogeneous spaces of Picard number one](https://arxiv.org/abs/2612.12348)
+- **日期：** 2026-12-08  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Minseong Kwon, Haesong Seo
+- **匹配主题：** hilbert scheme
+- **概述（原摘要节选）：** Let $X$ be a rational homogeneous space of Picard number one with $\dim X \ge 5$. Denote by $F_{1}(X)$ the Hilbert scheme of lines on $X$ in the minimal embedding.
 
 ## [The covering genus of the moduli space of curves](https://arxiv.org/abs/2612.11623)
 - **日期：** 2026-12-07  |  **相关度：** 9  |  **分类：** math.AG
@@ -55,30 +103,6 @@
 - **作者：** Rak-Kyeong Seong
 - **匹配主题：** moduli
 - **概述（原摘要节选）：** We review applications of machine learning techniques to the study of toric Calabi-Yau 3-folds and their associated 4d N=1 supersymmetric quiver gauge theories given by brane tilings. We discuss regression and convolutional neural networks (CNNs) for predicting the minimum volumes of Sasaki-Einstein base manifolds and the corresponding central charges.
-
-## [Refined $b$-conjecture, Hurwitz theory and Hilbert schemes](https://arxiv.org/abs/2612.06115)
-- **日期：** 2026-12-03  |  **相关度：** 6  |  **分类：** math.AG, math.CO
-- **作者：** Sergey Mozgovoy
-- **匹配主题：** hilbert scheme, hilbert schemes
-- **概述（原摘要节选）：** We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality.
-
-## [Two proofs of the Choi-van Garrel-Katz-Takahashi conjecture](https://arxiv.org/abs/2612.04048)
-- **日期：** 2026-12-02  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Lutian Zhao
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Let $β$ be a nonzero effective divisor class on a smooth complex del Pezzo surface $S$, and put $w=(-K_S)\cdotβ$. We give two sheaf-theoretic proofs that the Poincaré polynomial of the moduli space $M_{β,1}$ of stable pure one-dimensional sheaves of class $β$ and Euler characteristic one is divisible by $1+q+\cdots+q^{w-1}$.
-
-## [Degree-two Gopakumar--Vafa invariants of local curves in arbitrary genus](https://arxiv.org/abs/2612.03537)
-- **日期：** 2026-12-02  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Yexu Xing
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** Building on the work of Davison and Koseki, we compute the full degree-two Gopakumar-Vafa polynomial in the sense of Maulik and Toda for the total space of a general rank-two bundle with canonical determinant over any smooth projective complex curve of genus at least two. The formula agrees with the local Gromov-Witten prediction of Bryan and Pandharipande.
-
-## [Positive gradings of local algebras and solvability of new Yau algebras](https://arxiv.org/abs/2612.03016)
-- **日期：** 2026-12-02  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Zhiwen Liu, Stephen S. -T. Yau, Hao Zuo
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We give a criterion for a finite-dimensional local commutative complex algebra to admit a positive integer grading with no negative derivations. It uses the adjoint spectrum of a derivation and its action by multiplication outside the socle.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
