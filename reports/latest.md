@@ -1,6 +1,42 @@
-# arXiv 代数几何模空间周报 (2026-12-04 至 2026-12-10)
+# arXiv 代数几何模空间周报 (2026-12-05 至 2026-12-11)
 
-共找到 **17** 篇候选论文。
+共找到 **22** 篇候选论文。
+
+## [Eisenstein sheaves, Hall categories, and Canonical bases](https://arxiv.org/abs/2612.17021)
+- **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.AG, math.RT
+- **作者：** Jiangfan Yuan
+- **匹配主题：** donaldson-thomas
+- **概述（原摘要节选）：** For a smooth projective curve X, we study the stacks of coherent sheaves on X, automorphic forms induced by Eisenstein series, and quantum algebraic structures that are encoded by Hall products. We give a construction of Hall categories of curves, and construct a categorification of spherical Hall algebras of curves.
+
+## [Hooley's hypothesis R*: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates](https://arxiv.org/abs/2612.16798)
+- **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.NT, math.AG
+- **作者：** Hamed Ebadi
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We introduce a unified analytic, spectral, and $\ell$-adic framework for incomplete linearly twisted reciprocal exponential sums $S_{a,b}(I;q)=\sum_{n\in I,\,\gcd(n,q)=1}e_q(an+b\bar n)$, establishing both unconditional barrier-breaking estimates across multiple regimes and a complete conditional resolution of the uniform Pólya--Vinogradov barrier and Hooley's hypothesis $R^*$. Unconditionally, we prove lossless frequency reductions (SC-RED and SC-RED-CHAR), exact…
+
+## [Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories](https://arxiv.org/abs/2612.16486)
+- **日期：** 2026-12-10  |  **相关度：** 3  |  **分类：** math.SG, math.AG, math.DG
+- **作者：** Kenji Fukaya
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** In this paper we study the $\mathbb{Q}$-structure of the Fukaya category of a compact symplectic manifold constructed by Lagrangian Floer theory. Roughly speaking, our main theorem asserts that the absolute Galois group of $\mathbb{Q}$ acts on the Fukaya category, preserving all the structures and symmetries (for example the cyclic symmetry), and that the open-closed and closed-open maps are invariant under this Galois action.
+
+## [Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms](https://arxiv.org/abs/2612.16413)
+- **日期：** 2026-12-10  |  **相关度：** 6  |  **分类：** math.AG
+- **作者：** Zhi-Lan Wang, Jian Zhou
+- **匹配主题：** hilbert scheme, hilbert schemes
+- **概述（原摘要节选）：** We study partition functions involving intersection numbers of a multiplicative class $Θ$ and Chern characters of the tautological bundles and the tangent bundle on Hilbert schemes of points on surfaces. On $\mathbb{C}^2$, the complete partition function and its even and odd specializations determine one another by explicit invertible changes of variables involving Bernoulli and Genocchi numbers.
+
+## [A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations](https://arxiv.org/abs/2612.15810)
+- **日期：** 2026-12-09  |  **相关度：** 4  |  **分类：** math.AG, math.DG
+- **作者：** Martijn Kool, Jan Manschot, Richard P. Thomas
+- **匹配主题：** moduli, moduli space, hilbert scheme, hilbert schemes
+- **概述（原摘要节选）：** We define a new enumerative sheaf theory on algebraic surfaces using nonabelian Seiberg-Witten equations and $(-2)$-shifted symplectic structures. The compact moduli space admits a $\mathbb C^*$ action with two fixed loci: the instanton locus (the moduli space of stable sheaves) and the monopole locus parametrising lower rank objects.
+
+## [Equivariant TMF-Hochschild Homology](https://arxiv.org/abs/2612.15074)
+- **日期：** 2026-12-09  |  **相关度：** 2  |  **分类：** math.AG, math.AT
+- **作者：** Christian Forero-Pulido, Paolo Tomasini
+- **匹配主题：** moduli, moduli stack
+- **概述（原摘要节选）：** We develop a theory of Hochschild homology and periodic cyclic homology depending on a family of Weierstrass cubics. Over the complex numbers for the moduli stack of elliptic curves and for a quotient stack, this recovers complexified equivariant elliptic cohomology and TMF of the analytification.
 
 ## [On the Chow ring of the moduli space $\mathcal{M}_{5,10}$](https://arxiv.org/abs/2612.14318)
 - **日期：** 2026-12-09  |  **相关度：** 9  |  **分类：** math.AG
@@ -97,12 +133,6 @@
 - **作者：** Dishant Saikia
 - **匹配主题：** moduli
 - **概述（原摘要节选）：** We study double covers $C\to H$ of hyperelliptic curves for which the composite $C\to H\to\mathbb{P}^1$ is a Klein four Galois cover. We describe partitions of the branch locus on $\mathbb{P}^1$, normalized fibre products and Weierstrass-point expressions for the defining line bundles.
-
-## [Machine Learning and Toric Calabi-Yau 3-folds: Volumes, Coamoeba and Brane Tilings](https://arxiv.org/abs/2612.07886)
-- **日期：** 2026-12-04  |  **相关度：** 1  |  **分类：** hep-th, math-ph, math.AG
-- **作者：** Rak-Kyeong Seong
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We review applications of machine learning techniques to the study of toric Calabi-Yau 3-folds and their associated 4d N=1 supersymmetric quiver gauge theories given by brane tilings. We discuss regression and convolutional neural networks (CNNs) for predicting the minimum volumes of Sasaki-Einstein base manifolds and the corresponding central charges.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

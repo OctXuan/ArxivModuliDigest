@@ -1,11 +1,105 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-10T03:05:00.244791+00:00",
+  "generated_at": "2026-12-11T05:53:55.463625+00:00",
   "period": {
-    "start": "2026-12-04",
-    "end": "2026-12-10"
+    "start": "2026-12-05",
+    "end": "2026-12-11"
   },
   "papers": [
+    {
+      "id": "2612.17021",
+      "url": "https://arxiv.org/abs/2612.17021",
+      "title": "Eisenstein sheaves, Hall categories, and Canonical bases",
+      "abstract": "For a smooth projective curve X, we study the stacks of coherent sheaves on X, automorphic forms induced by Eisenstein series, and quantum algebraic structures that are encoded by Hall products. We give a construction of Hall categories of curves, and construct a categorification of spherical Hall algebras of curves. We show that Lusztig sheaves, which are simple constituents of Laumon's Eisenstein sheaves, form a canonical basis of spherical Hall algebra. We study the microlocal behavior of Lusztig sheaves via Donaldson-Thomas theory. We prove the miraculousity of stacks of coherent sheaves, as byproducts, we describe an Alvis-Curtis-type duality and categorical trace of Frobenius of character sheaves for Lie algebras.",
+      "authors": [
+        "Jiangfan Yuan"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "math.AG",
+        "math.RT"
+      ]
+    },
+    {
+      "id": "2612.16798",
+      "url": "https://arxiv.org/abs/2612.16798",
+      "title": "Hooley's hypothesis R*: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates",
+      "abstract": "We introduce a unified analytic, spectral, and $\\ell$-adic framework for incomplete linearly twisted reciprocal exponential sums $S_{a,b}(I;q)=\\sum_{n\\in I,\\,\\gcd(n,q)=1}e_q(an+b\\bar n)$, establishing both unconditional barrier-breaking estimates across multiple regimes and a complete conditional resolution of the uniform Pólya--Vinogradov barrier and Hooley's hypothesis $R^*$. Unconditionally, we prove lossless frequency reductions (SC-RED and SC-RED-CHAR), exact self-duality and four-Kloosterman decompositions breaking the Weil barrier pointwise on long shells $|k|_p\\ge p^{1/2+δ}$, full $\\mathrm{SL}_4$ and $\\prod\\mathrm{SL}_4$ monodromy for midpoint dipole sheaves alongside rank-$6$ $S_4$-monodromy for four-pole correlations, Gabor Berezin--Toeplitz identities, cubic Schatten bounds for pairwise Gram matrices, and ray-Kloosterman decompositions via $\\mathcal{W}_{2k}$ with exact cancellation of lower-weight ballot terms. Consequently, we obtain unconditional $b$-averaged barrier breaks ($p^{7/4}(\\log 2p)^3$ for dipole correlations and $p^{7/8}$ log-free for Type II short shells), all-order $2r$-th joint moments $O_{r,\\varepsilon}(q^\\varepsilon H^r)$ up to $H=\\lfloor q^{1/2}\\rfloor$ for all $q\\ge1$, weighted fourth- and sixth-order hyperbolic--linear large sieves, short-window and cube-free breaks, and $O_\\varepsilon(q^{5/12+\\varepsilon})$ for balanced composite moduli via CRT. Finally, we isolate three pointwise inputs---critical short-shift cancellation (H--1), fixed-pair higher moments (H--2), and critical prime-power and short-CRT bounds (H--3)---showing that (H--1)--(H--2) yield $|S_{a,b}(I;p)|\\ll_\\varepsilon p^\\varepsilon|I|^{1/2}$, while adding (H--3) completes Hooley's hypothesis $R^*$ for all $q\\ge1$.",
+      "authors": [
+        "Hamed Ebadi"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "math.NT",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.16486",
+      "url": "https://arxiv.org/abs/2612.16486",
+      "title": "Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories",
+      "abstract": "In this paper we study the $\\mathbb{Q}$-structure of the Fukaya category of a compact symplectic manifold constructed by Lagrangian Floer theory. Roughly speaking, our main theorem asserts that the absolute Galois group of $\\mathbb{Q}$ acts on the Fukaya category, preserving all the structures and symmetries (for example the cyclic symmetry), and that the open-closed and closed-open maps are invariant under this Galois action. More precisely, we work with finitely many objects defined over a finite extension of $\\mathbb{Q}$. This is related to the $\\mathbb{Q}$-structures in mirror symmetry: if homological mirror symmetry holds over $\\mathbb{Q}$, then the mirror map sends the transcendental $\\mathbb{Q}$-structure of the cohomology on one side to the algebraic $\\mathbb{Q}$-structure of the Hodge cohomology on the mirror side. The key notion is the field of definition of a bounding cochain, which is the mirror counterpart of the field of definition of an algebraic subvariety. For toric manifolds the Galois action can be computed, and we obtain many nontrivial examples. As an application we show, for example, that a Lagrangian torus in the complex projective space with nonvanishing Floer cohomology is automatically monotone. For the proof of our main theorem we need to carry out the construction of our previous joint work with Abouzaid, Oh, Ohta and Ono using smooth simplicial cycles instead of de Rham cohomology, and for this purpose we have to overcome various technical difficulties. The AI system Claude (Anthropic) was used in the completion of this paper.",
+      "authors": [
+        "Kenji Fukaya"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "math.SG",
+        "math.AG",
+        "math.DG"
+      ]
+    },
+    {
+      "id": "2612.16413",
+      "url": "https://arxiv.org/abs/2612.16413",
+      "title": "Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms",
+      "abstract": "We study partition functions involving intersection numbers of a multiplicative class $Θ$ and Chern characters of the tautological bundles and the tangent bundle on Hilbert schemes of points on surfaces. On $\\mathbb{C}^2$, the complete partition function and its even and odd specializations determine one another by explicit invertible changes of variables involving Bernoulli and Genocchi numbers. For $Θ=1$, the free energy of the odd partition function is an explicit quadratic form. For $Θ=c$ or $c_x$, we propose a generalization of Okounkov's conjecture, predicting that correlators involving both tautological and tangent Chern characters are multiple $q$-zeta values. We prove this conjecture for surfaces with numerically trivial canonical divisor and thereby prove Qin's conjecture. For arbitrary surfaces, we prove that the connected correlators are quasimodular when exactly one or two of the tangent Chern characters are odd, while they vanish when three or more are odd.",
+      "authors": [
+        "Zhi-Lan Wang",
+        "Jian Zhou"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.15810",
+      "url": "https://arxiv.org/abs/2612.15810",
+      "title": "A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations",
+      "abstract": "We define a new enumerative sheaf theory on algebraic surfaces using nonabelian Seiberg-Witten equations and $(-2)$-shifted symplectic structures. The compact moduli space admits a $\\mathbb C^*$ action with two fixed loci: the instanton locus (the moduli space of stable sheaves) and the monopole locus parametrising lower rank objects. This ultimately reduces all instanton invariants to known integrals over Hilbert schemes. It gives a much simpler proof of Mochizuki's formula and proves two generalisations. It has applications to the universality of Segre invariants, the equivalence of Donaldson and Seiberg-Witten invariants, and it extends known Vafa-Witten calculations. We argue the invariants provide a mathematical definition of the partition function of topologically twisted $\\mathcal N=2$ supersymmetric Yang-Mills theory with gauge group $SU(r)$ and a hypermultiplet in the fundamental representation (SQCD), formulated on an algebraic surface.",
+      "authors": [
+        "Martijn Kool",
+        "Jan Manschot",
+        "Richard P. Thomas"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "categories": [
+        "math.AG",
+        "math.DG"
+      ]
+    },
+    {
+      "id": "2612.15074",
+      "url": "https://arxiv.org/abs/2612.15074",
+      "title": "Equivariant TMF-Hochschild Homology",
+      "abstract": "We develop a theory of Hochschild homology and periodic cyclic homology depending on a family of Weierstrass cubics. Over the complex numbers for the moduli stack of elliptic curves and for a quotient stack, this recovers complexified equivariant elliptic cohomology and TMF of the analytification. Over the moduli stack of Weierstrass curves, it degenerates equivariant elliptic cohomology to equivariant K-theory at the nodal cubic and to 2-periodic equivariant cohomology at the cuspidal cubic. We also reinterpret the filtered Hochschild homology of Moulinos--Robalo--Toën and Raksit as the Hochschild homology associated to a family degenerating the nodal curve to the cusp. This yields a model of the filtered circle with a commutative group structure. To handle singular cubics and their families, we define strongly cohesive stacks, which may be of independent interest, and we give a classification of families of singular Weierstrass cubics.",
+      "authors": [
+        "Christian Forero-Pulido",
+        "Paolo Tomasini"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "categories": [
+        "math.AG",
+        "math.AT"
+      ]
+    },
     {
       "id": "2612.14318",
       "url": "https://arxiv.org/abs/2612.14318",
@@ -241,22 +335,6 @@
       "published": "2026-12-05",
       "updated": "2026-12-05",
       "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.07886",
-      "url": "https://arxiv.org/abs/2612.07886",
-      "title": "Machine Learning and Toric Calabi-Yau 3-folds: Volumes, Coamoeba and Brane Tilings",
-      "abstract": "We review applications of machine learning techniques to the study of toric Calabi-Yau 3-folds and their associated 4d N=1 supersymmetric quiver gauge theories given by brane tilings. We discuss regression and convolutional neural networks (CNNs) for predicting the minimum volumes of Sasaki-Einstein base manifolds and the corresponding central charges. The use of regularization techniques yields interpretable approximate expressions for the minimum volume in terms of a small number of features of the toric diagram associated with the toric Calabi-Yau 3-fold. For the cone over the zeroth Hirzebruch surface F0, unsupervised machine learning organizes coamoeba of the Calabi-Yau mirror curve into phase diagrams whose clusters are associated with known toric phases of 4d N=1 theories. A conditional variational autoencoder (CVAE) extends this analysis by generating coamoeba as the complex structure moduli vary, which allows for the construction of near-continuous phase diagrams and the tracing of phase paths across phase transitions associated with Seiberg duality.",
-      "authors": [
-        "Rak-Kyeong Seong"
-      ],
-      "published": "2026-12-04",
-      "updated": "2026-12-04",
-      "categories": [
-        "hep-th",
-        "math-ph",
         "math.AG"
       ]
     }
