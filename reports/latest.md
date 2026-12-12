@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-12-05 至 2026-12-11)
+# arXiv 代数几何模空间周报 (2026-12-06 至 2026-12-12)
 
-共找到 **22** 篇候选论文。
+共找到 **20** 篇候选论文。
 
 ## [Eisenstein sheaves, Hall categories, and Canonical bases](https://arxiv.org/abs/2612.17021)
 - **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.AG, math.RT
@@ -8,7 +8,7 @@
 - **匹配主题：** donaldson-thomas
 - **概述（原摘要节选）：** For a smooth projective curve X, we study the stacks of coherent sheaves on X, automorphic forms induced by Eisenstein series, and quantum algebraic structures that are encoded by Hall products. We give a construction of Hall categories of curves, and construct a categorification of spherical Hall algebras of curves.
 
-## [Hooley's hypothesis R*: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates](https://arxiv.org/abs/2612.16798)
+## [Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates](https://arxiv.org/abs/2612.16798)
 - **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.NT, math.AG
 - **作者：** Hamed Ebadi
 - **匹配主题：** moduli
@@ -121,18 +121,6 @@
 - **作者：** Haochen Cheng
 - **匹配主题：** moduli, moduli space
 - **概述（原摘要节选）：** Let $\varphi:C\rightarrow \mathcal{A}_{g,n}$ be a quasi-finite morphism from a smooth connected curve in characteristic $p>0$ to the moduli space of principally polarized abelian varieties with level-$n$ structure, where $n\geqslant 3$ and $p\nmid n$. We study both local and infinitesimal deformations of the moduli morphism $\varphi$, as well as the positivity of the induced Hodge bundle.
-
-## [The space of GIT-stable plane quartic curves: cohomology ring, natural maps and comparison with nodal quartics](https://arxiv.org/abs/2612.08882)
-- **日期：** 2026-12-05  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Maksym Dolgikh
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We consider three spaces associated with GIT-stable quartic curves in the complex projective plane, that is, with plane quartics that have at most nodes and cusps: the space of their equations, the space of the curves themselves, and their moduli space. We compute the rational cohomology ring of the space of curves, together with its mixed Hodge structure.
-
-## [Special Double Coverings of Hyperelliptic Curves](https://arxiv.org/abs/2612.08870)
-- **日期：** 2026-12-05  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Dishant Saikia
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We study double covers $C\to H$ of hyperelliptic curves for which the composite $C\to H\to\mathbb{P}^1$ is a Klein four Galois cover. We describe partitions of the branch locus on $\mathbb{P}^1$, normalized fibre products and Weierstrass-point expressions for the defining line bundles.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
