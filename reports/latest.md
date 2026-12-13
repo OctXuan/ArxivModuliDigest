@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-12-06 至 2026-12-12)
+# arXiv 代数几何模空间周报 (2026-12-07 至 2026-12-13)
 
-共找到 **20** 篇候选论文。
+共找到 **16** 篇候选论文。
 
 ## [Eisenstein sheaves, Hall categories, and Canonical bases](https://arxiv.org/abs/2612.17021)
 - **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.AG, math.RT
@@ -97,30 +97,6 @@
 - **作者：** Artan Sheshmani
 - **匹配主题：** moduli, moduli space, donaldson-thomas
 - **概述（原摘要节选）：** Gaiotto, Strominger and Yin predicted that the generating series $h^{\mathrm{DT}}_1$ of Donaldson-Thomas invariants of sheaves supported on hyperplane sections of the quintic threefold is an explicit vector-valued modular form $Z^{\mathrm{GSY}}$. By Parts I and II of this series, $h^{\mathrm{DT}}_1$ is modular if and only if it equals $Z^{\mathrm{GSY}}$.
-
-## [Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold II: Theta Constants and Periods](https://arxiv.org/abs/2612.10128)
-- **日期：** 2026-12-06  |  **相关度：** 2  |  **分类：** math.AG, math.NT
-- **作者：** Ryunosuke Nakano
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We continue the study of smooth cyclic triple covers of a complex elliptic curve that are branched at four points, where both the elliptic curve and the four branch points vary. It is shown in Part I that the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold.
-
-## [Motivic polynomiality and elliptic Hall operators for plane branches](https://arxiv.org/abs/2612.10126)
-- **日期：** 2026-12-06  |  **相关度：** 1  |  **分类：** math.AG, math.RT
-- **作者：** Alexei Oblomkov
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** Let $A\subseteq O=k[[t]]$ be a split plane branch over a field. We prove that the Grothendieck classes of generating $A$-submodules of $O^r$, their invariant chains, and their admissible flags are integral polynomials in the affine-line class, determined by the multiplicity sequence and the discrete moduli data.
-
-## [Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold I: The Prym Map](https://arxiv.org/abs/2612.10122)
-- **日期：** 2026-12-06  |  **相关度：** 2  |  **分类：** math.AG, math.NT
-- **作者：** Ryunosuke Nakano
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We study smooth cyclic triple covers of a complex elliptic curve that are branched at four points. Both the elliptic curve and the four branch points vary.
-
-## [Positivity of Hodge bundles and rigidity of modular morphisms in positive characteristic](https://arxiv.org/abs/2612.10067)
-- **日期：** 2026-12-06  |  **相关度：** 2  |  **分类：** math.AG, math.NT
-- **作者：** Haochen Cheng
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Let $\varphi:C\rightarrow \mathcal{A}_{g,n}$ be a quasi-finite morphism from a smooth connected curve in characteristic $p>0$ to the moduli space of principally polarized abelian varieties with level-$n$ structure, where $n\geqslant 3$ and $p\nmid n$. We study both local and infinitesimal deformations of the moduli morphism $\varphi$, as well as the positivity of the induced Hodge bundle.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

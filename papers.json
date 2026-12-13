@@ -1,9 +1,9 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-12T05:53:54.075478+00:00",
+  "generated_at": "2026-12-13T04:29:13.931431+00:00",
   "period": {
-    "start": "2026-12-06",
-    "end": "2026-12-12"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "papers": [
     {
@@ -248,66 +248,6 @@
       "updated": "2026-12-07",
       "categories": [
         "math.AG"
-      ]
-    },
-    {
-      "id": "2612.10128",
-      "url": "https://arxiv.org/abs/2612.10128",
-      "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold II: Theta Constants and Periods",
-      "abstract": "We continue the study of smooth cyclic triple covers of a complex elliptic curve that are branched at four points, where both the elliptic curve and the four branch points vary. It is shown in Part I that the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. Five Hermitian theta constants give the $j$-invariant of the elliptic curve and a modular form of weight $108$. The locus where this form is nonzero is the image of the Prym map. With the marking specified in this paper, we express the square of one of these theta constants in terms of the determinant of the $B$-period matrix of four specified differentials on the cover. The formula also involves the odd Jacobi theta function of the elliptic curve and the theta series of the root lattice $A_2$.",
-      "authors": [
-        "Ryunosuke Nakano"
-      ],
-      "published": "2026-12-06",
-      "updated": "2026-12-08",
-      "categories": [
-        "math.AG",
-        "math.NT"
-      ]
-    },
-    {
-      "id": "2612.10126",
-      "url": "https://arxiv.org/abs/2612.10126",
-      "title": "Motivic polynomiality and elliptic Hall operators for plane branches",
-      "abstract": "Let $A\\subseteq O=k[[t]]$ be a split plane branch over a field. We prove that the Grothendieck classes of generating $A$-submodules of $O^r$, their invariant chains, and their admissible flags are integral polynomials in the affine-line class, determined by the multiplicity sequence and the discrete moduli data. An explicit formula in elliptic Hall slope operators computes these polynomials from the Gaussian flag characteristic of the smooth branch. It retains colength and flag length and holds in the ordinary Grothendieck ring without localization.",
-      "authors": [
-        "Alexei Oblomkov"
-      ],
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "categories": [
-        "math.AG",
-        "math.RT"
-      ]
-    },
-    {
-      "id": "2612.10122",
-      "url": "https://arxiv.org/abs/2612.10122",
-      "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold I: The Prym Map",
-      "abstract": "We study smooth cyclic triple covers of a complex elliptic curve that are branched at four points. Both the elliptic curve and the four branch points vary. We show that the polarized Prym variety with its induced automorphism determines the cover with its chosen deck generator. Moreover, the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. On a dense open subset of the moduli space, we recover the elliptic curve in Hesse form from three lines whose coefficients are values of theta functions on the Prym variety. These lines also recover the branch divisors and the cube root that defines the cover.",
-      "authors": [
-        "Ryunosuke Nakano"
-      ],
-      "published": "2026-12-06",
-      "updated": "2026-12-08",
-      "categories": [
-        "math.AG",
-        "math.NT"
-      ]
-    },
-    {
-      "id": "2612.10067",
-      "url": "https://arxiv.org/abs/2612.10067",
-      "title": "Positivity of Hodge bundles and rigidity of modular morphisms in positive characteristic",
-      "abstract": "Let $\\varphi:C\\rightarrow \\mathcal{A}_{g,n}$ be a quasi-finite morphism from a smooth connected curve in characteristic $p>0$ to the moduli space of principally polarized abelian varieties with level-$n$ structure, where $n\\geqslant 3$ and $p\\nmid n$. We study both local and infinitesimal deformations of the moduli morphism $\\varphi$, as well as the positivity of the induced Hodge bundle. We show that large $\\ell$-adic monodromy does not guarantee the ampleness of the Hodge bundle or the infinitesimal rigidity of the associated moduli morphism. Building on a recent result of Bakker--Shankar--Tsimerman, we also prove that, given a smooth curve $C$ over $\\overline{\\mathbb{F}}_p$, there are only finitely many isomorphism classes of generically ordinary or almost ordinary principally polarized abelian schemes of dimension $g$ over $C$ with geometric generic endomorphism ring $\\mathbb{Z}$ and semistable reduction, up to Frobenius twists. As an application, we prove that the Torelli morphism is infinitesimally rigid in positive characteristic when $g\\geqslant 3$.",
-      "authors": [
-        "Haochen Cheng"
-      ],
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "categories": [
-        "math.AG",
-        "math.NT"
       ]
     }
   ]
