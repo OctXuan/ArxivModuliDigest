@@ -1,6 +1,18 @@
-# arXiv 代数几何模空间周报 (2026-12-07 至 2026-12-13)
+# arXiv 代数几何模空间周报 (2026-12-08 至 2026-12-14)
 
 共找到 **16** 篇候选论文。
+
+## [Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras](https://arxiv.org/abs/2612.18123)
+- **日期：** 2026-12-11  |  **相关度：** 2  |  **分类：** math.RT, math.AG, math.QA
+- **作者：** Viktor Alekseev, Jianqi Liu
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** In this paper, we prove that the sheaves of coinvariants of ordinary modules over the simple affine vertex operator algebra (VOA) $L_k(\mathfrak g)$ at admissible level $k$ form vector bundles over the moduli space $\overline{\mathscr M}_{1,n}$ of stable genus-one curves with $n$ marked points. The coherence of these sheaves follows from propagation of vacua and the quasi-lisse property of $L_k(\mathfrak g)$.
+
+## [The moduli of curves is stably rational for $g\leq 10$](https://arxiv.org/abs/2612.18104)
+- **日期：** 2026-12-11  |  **相关度：** 7  |  **分类：** math.AG
+- **作者：** Ángel David Ríos Ortiz
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\leq10$, extending the theorem of Kollár and Schreyer for $g\leq6$.
 
 ## [Eisenstein sheaves, Hall categories, and Canonical bases](https://arxiv.org/abs/2612.17021)
 - **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.AG, math.RT
@@ -85,18 +97,6 @@
 - **作者：** Minseong Kwon, Haesong Seo
 - **匹配主题：** hilbert scheme
 - **概述（原摘要节选）：** Let $X$ be a rational homogeneous space of Picard number one with $\dim X \ge 5$. Denote by $F_{1}(X)$ the Hilbert scheme of lines on $X$ in the minimal embedding.
-
-## [The covering genus of the moduli space of curves](https://arxiv.org/abs/2612.11623)
-- **日期：** 2026-12-07  |  **相关度：** 9  |  **分类：** math.AG
-- **作者：** Gavril Farkas
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive.
-
-## [Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity](https://arxiv.org/abs/2612.11202)
-- **日期：** 2026-12-07  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Artan Sheshmani
-- **匹配主题：** moduli, moduli space, donaldson-thomas
-- **概述（原摘要节选）：** Gaiotto, Strominger and Yin predicted that the generating series $h^{\mathrm{DT}}_1$ of Donaldson-Thomas invariants of sheaves supported on hyperplane sections of the quintic threefold is an explicit vector-valued modular form $Z^{\mathrm{GSY}}$. By Parts I and II of this series, $h^{\mathrm{DT}}_1$ is modular if and only if it equals $Z^{\mathrm{GSY}}$.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

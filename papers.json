@@ -1,11 +1,42 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-13T04:29:13.931431+00:00",
+  "generated_at": "2026-12-14T03:47:47.940445+00:00",
   "period": {
-    "start": "2026-12-07",
-    "end": "2026-12-13"
+    "start": "2026-12-08",
+    "end": "2026-12-14"
   },
   "papers": [
+    {
+      "id": "2612.18123",
+      "url": "https://arxiv.org/abs/2612.18123",
+      "title": "Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras",
+      "abstract": "In this paper, we prove that the sheaves of coinvariants of ordinary modules over the simple affine vertex operator algebra (VOA) $L_k(\\mathfrak g)$ at admissible level $k$ form vector bundles over the moduli space $\\overline{\\mathscr M}_{1,n}$ of stable genus-one curves with $n$ marked points. The coherence of these sheaves follows from propagation of vacua and the quasi-lisse property of $L_k(\\mathfrak g)$. To obtain the local freeness of these sheaves, we also prove that $L_k(\\mathfrak g)$ satisfies the strong identity condition of Damiolini-Gibney-Krashen. For this condition, we use a more general characterization of this condition together with properties of Harish-Chandra bimodules for $\\mathfrak g$. In particular, at nonintegral admissible levels, $L_k(\\mathfrak g)$ gives a new class of irrational and non-$C_2$-cofinite VOAs that satisfy the strong identity condition, in addition to the Heisenberg VOAs and the $βγ$ system. As a consequence, all irreducible $\\N$-gradable $L_k(\\mathfrak g)$-modules, including the non-ordinary ones, are generalized Verma modules associated to their respective bottom-degree $A(L_k(\\mathfrak g))$-modules.",
+      "authors": [
+        "Viktor Alekseev",
+        "Jianqi Liu"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "categories": [
+        "math.RT",
+        "math.AG",
+        "math.QA"
+      ]
+    },
+    {
+      "id": "2612.18104",
+      "url": "https://arxiv.org/abs/2612.18104",
+      "title": "The moduli of curves is stably rational for $g\\leq 10$",
+      "abstract": "We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\\leq10$, extending the theorem of Kollár and Schreyer for $g\\leq6$.",
+      "authors": [
+        "Ángel David Ríos Ortiz"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "categories": [
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.17021",
       "url": "https://arxiv.org/abs/2612.17021",
@@ -218,34 +249,6 @@
       ],
       "published": "2026-12-08",
       "updated": "2026-12-08",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.11623",
-      "url": "https://arxiv.org/abs/2612.11623",
-      "title": "The covering genus of the moduli space of curves",
-      "abstract": "Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive. We prove a quantitative strengthening of this result and show that the minimal genus of a curve passing through a general point of M_g tends asymptotically to g. Viewed in terms of variations of Hodge structures, our result is complementary to the results of Landesman and Litt on geometric local systems on very general curves.",
-      "authors": [
-        "Gavril Farkas"
-      ],
-      "published": "2026-12-07",
-      "updated": "2026-12-07",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.11202",
-      "url": "https://arxiv.org/abs/2612.11202",
-      "title": "Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity",
-      "abstract": "Gaiotto, Strominger and Yin predicted that the generating series $h^{\\mathrm{DT}}_1$ of Donaldson-Thomas invariants of sheaves supported on hyperplane sections of the quintic threefold is an explicit vector-valued modular form $Z^{\\mathrm{GSY}}$. By Parts I and II of this series, $h^{\\mathrm{DT}}_1$ is modular if and only if it equals $Z^{\\mathrm{GSY}}$. We prove that the period series of the hyperplane sections is $η^{55}Z^{\\mathrm{GSY}}$, so the prediction is equivalent to the period identity $η^{55}h^{\\mathrm{DT}}_1=\\mathcal{N}_X$, and we reduce this identity to a Behrend-weighted McKay correspondence at the singular points of the sections. For a very general quintic we prove the correspondence at every section. At points of type $A_n$ a Calabi-Yau torus identifies the Behrend function with that of an explicit critical locus. At points of type $D_4$, where no such torus exists, the moduli space near a sheaf is, up to a smooth factor, the critical locus of an explicit potential on matrix lines on the semi-universal $D_4$ surface. This proves the period identity and the prediction $h^{\\mathrm{DT}}_1=Z^{\\mathrm{GSY}}$. The constructions in the Parts I, II, III are applicable to all Calabi Yau threefolds, however in order to match precise numerical results with conjecture of physicists, especially in current article, we implement our result for Quintic Calabi-Yau threefold.",
-      "authors": [
-        "Artan Sheshmani"
-      ],
-      "published": "2026-12-07",
-      "updated": "2026-12-07",
       "categories": [
         "math.AG"
       ]
