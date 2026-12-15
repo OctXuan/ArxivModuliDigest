@@ -1,6 +1,96 @@
-# arXiv 代数几何模空间周报 (2026-12-08 至 2026-12-14)
+# arXiv 代数几何模空间周报 (2026-12-09 至 2026-12-15)
 
-共找到 **16** 篇候选论文。
+共找到 **25** 篇候选论文。
+
+## [An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants](https://arxiv.org/abs/2612.22837)
+- **日期：** 2026-12-14  |  **相关度：** 3  |  **分类：** math.AG, math-ph
+- **作者：** Xiaobo Liu, Chongyu Wang
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.
+
+## [Tropically counting planar elliptic curves with fixed skeleton](https://arxiv.org/abs/2612.22717)
+- **日期：** 2026-12-14  |  **相关度：** 4  |  **分类：** math.AG, math.CO
+- **作者：** Alessio Cela, Erin Dawson, Hannah Markwig
+- **匹配主题：** moduli, moduli space, stable map, stable maps
+- **概述（原摘要节选）：** Building on the Cela-Koyama correspondence theorem, we establish a correspondence between algebraic and tropical counts of genus-one maps to toric varieties of any dimension, with the source curve fixed together with any chosen subset of its markings. We apply this correspondence to compute the resulting enumerative invariants of $\mathbb{P}^2$ when the complex structure and two marked points on the source curve are fixed.
+
+## [K-moduli for linear systems on Fano varieties](https://arxiv.org/abs/2612.22329)
+- **日期：** 2026-12-14  |  **相关度：** 7  |  **分类：** math.AG, math.DG
+- **作者：** Hamid Abban, Masafumi Hattori
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** This article develops a K-moduli theory for log Fano pairs equipped with weighted linear systems. To do this, we first introduce a mixed $δ$-invariant which yields a K-stability theory for linear systems.
+
+## [Spectral and cameral data for U(p,q)-Higgs bundles via central gerbe extensions](https://arxiv.org/abs/2612.22022)
+- **日期：** 2026-12-14  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Alexander Früh, Ana Peón-Nieto
+- **匹配主题：** moduli, moduli space, moduli stack
+- **概述（原摘要节选）：** We introduce central gerbe extensions as a tool for studying the Hitchin fibration on the moduli space of $\mathrm{U}(p,q)$-Higgs bundles over a smooth projective curve of genus $g>1$. We show that for $p>q$ the regular locus is a central extension of gerbes.
+
+## [The Chow Ring of $\mathcal R_6$](https://arxiv.org/abs/2612.21938)
+- **日期：** 2026-12-14  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Bogdan Carasca, Riccardo Redigolo
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** In recent years the moduli space $\mathcal R_g$ parametrising smooth Prym curves of genus $g$ has been an object of significant attention. The range $g\leq 6$, and particularly the case of $\mathcal R_6$, has been especially useful due to the fact that the Prym map $\mathcal P:\mathcal R_g\rightarrow\mathcal A_{g-1}$ is dominant, in fact, for $g=6$, generically finite.
+
+## [Gromov-Witten Theory of the Banana Manifold in Base Degree One](https://arxiv.org/abs/2612.21474)
+- **日期：** 2026-12-14  |  **相关度：** 3  |  **分类：** math.AG, math.SG
+- **作者：** Stephen Pietromonaco
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $π: X_{\text{Ban}} \to \mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $φ_{0,1} - E_{2}φ_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice.
+
+## [The geometric P=W conjecture for reductive groups](https://arxiv.org/abs/2612.20976)
+- **日期：** 2026-12-13  |  **相关度：** 3  |  **分类：** math.AG, math.AT, math.RT, math.SG
+- **作者：** Pengfei Huang, Tao Su
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** The nonabelian Hodge correspondence identifies a moduli space of Higgs bundles with a character variety. The geometric $P=W$ conjecture asks how the character variety remembers the Hitchin map at infinity.
+
+## [Hurwitz moduli varieties parameterizing covers of an algebraic curve with a fixed monodromy group](https://arxiv.org/abs/2612.20717)
+- **日期：** 2026-12-13  |  **相关度：** 6  |  **分类：** math.AG
+- **作者：** Vassil Kanev
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** Given a smooth, projective curve $Y$, an integer $n \in \mathbb{N}$ and a transitive subgroup of the symmetric group $G\subset S_d$, we study smooth, proper families, parameterized by algebraic varieties, of $d$-sheeted covers of $Y$, branched in $n$ points, whose monodromy group equals $G$. If the centralizer of $G$ in $S_d$ is trivial we prove that the Hurwitz space, parameterizing equivalence classes of covers of this type, is a fine moduli variety and construct…
+
+## [Quiver representations on K3 surfaces](https://arxiv.org/abs/2612.20680)
+- **日期：** 2026-12-13  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Junyu Meng
+- **匹配主题：** moduli, moduli space, hilbert scheme
+- **概述（原摘要节选）：** We study families of representations of the $m$-Kronecker quiver of dimension vector $(2,3)$ on four series of primitively polarized K3 surfaces $(S,h)$, of genera $g_{\mathrm A}=6m-12$, $g_{\mathrm B}=6m-8$, $g_{\mathrm C}=6m-3$, and $g_{\mathrm D}=6m+1$ for $m\ge3$. This gives rise to embeddings of these four series of K3 surfaces into the Kronecker quiver moduli space $X_m$ when $\mathrm{Pic}(S)=\mathbb{Z}.h$ and $m\ge3$ in Series A, $m\ge4$ in Series B and C, or $m\ge8$…
+
+## [On the Cox ring of the Horikawa surfaces](https://arxiv.org/abs/2612.20679)
+- **日期：** 2026-12-13  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Roberto Pignatelli
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We study the Cox ring of the canonical models of the Horikawa surfaces. We consider Horikawa's stratification of their moduli spaces in terms of the geometric genus and of the image of the canonical map.
+
+## [Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces](https://arxiv.org/abs/2612.20337)
+- **日期：** 2026-12-13  |  **相关度：** 13  |  **分类：** math.AG
+- **作者：** Yunfeng Jiang, Hsian-Hua Tseng
+- **匹配主题：** moduli, moduli space, moduli spaces, moduli stack
+- **概述（原摘要节选）：** We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \cite{J1}.
+
+## [Rational surfaces in Verra fourfolds and their associated K3 surfaces](https://arxiv.org/abs/2612.19960)
+- **日期：** 2026-12-12  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Giovanni Staglianò
+- **匹配主题：** moduli, moduli space, hilbert scheme
+- **概述（原摘要节选）：** Two plane linear systems and a section of their tensor product determine a rational surface in the cone over $\mathbb{P}^2\times\mathbb{P}^2$. We use these data to construct families of Verra fourfolds containing such surfaces as rational sections of a quadric fibration, together with the corresponding components of the Hilbert scheme.
+
+## [Resurgence Analysis of NS Free Energy for Resolved Conifold](https://arxiv.org/abs/2612.19743)
+- **日期：** 2026-12-12  |  **相关度：** 1  |  **分类：** math-ph, math.AG
+- **作者：** Yong Li, Shanzhong Sun, Ke Zhang, Zhengyu Zong
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** We present a resurgence analysis of the refined topological-string free energy for the resolved conifold in the Nekrasov-Shatashvili (NS) limit, incorporating a conjectural parameter $x$, based on Écalle's resurgence theory. Following the framework introduced by Alim, Hollands and Tulli to relate formal free energies with analytic functions, we derive the Borel sum with parameter $x$.
+
+## [The complete Gromov-Witten partition function of $S^6$](https://arxiv.org/abs/2612.19457)
+- **日期：** 2026-12-11  |  **相关度：** 3  |  **分类：** math.AG, hep-th, math.CV
+- **作者：** Jim Bryan, Felix Thimm
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alpöge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems.
+
+## [Betti abelianization for closed surfaces](https://arxiv.org/abs/2612.19268)
+- **日期：** 2026-12-11  |  **相关度：** 3  |  **分类：** math.GT, math.AG, math.DS
+- **作者：** Johannes Horn, Martin Möller, Eugen Rogozinnikov
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Betti abelianization for local systems is an analogue of the spectral correspondence for Higgs bundles. It depends on the choice of a spectral network and provides $\mathbb{C}^\times$-coordinates for moduli spaces of local systems.
 
 ## [Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras](https://arxiv.org/abs/2612.18123)
 - **日期：** 2026-12-11  |  **相关度：** 2  |  **分类：** math.RT, math.AG, math.QA
@@ -20,11 +110,11 @@
 - **匹配主题：** donaldson-thomas
 - **概述（原摘要节选）：** For a smooth projective curve X, we study the stacks of coherent sheaves on X, automorphic forms induced by Eisenstein series, and quantum algebraic structures that are encoded by Hall products. We give a construction of Hall categories of curves, and construct a categorification of spherical Hall algebras of curves.
 
-## [Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates](https://arxiv.org/abs/2612.16798)
+## [Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: Dipole energy, $\mathrm{SL}_4$-monodromy, direct moment estimates, and conditional square-root cancellation](https://arxiv.org/abs/2612.16798)
 - **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.NT, math.AG
 - **作者：** Hamed Ebadi
 - **匹配主题：** moduli
-- **概述（原摘要节选）：** We introduce a unified analytic, spectral, and $\ell$-adic framework for incomplete linearly twisted reciprocal exponential sums $S_{a,b}(I;q)=\sum_{n\in I,\,\gcd(n,q)=1}e_q(an+b\bar n)$, establishing both unconditional barrier-breaking estimates across multiple regimes and a complete conditional resolution of the uniform Pólya--Vinogradov barrier and Hooley's hypothesis $R^*$. Unconditionally, we prove lossless frequency reductions (SC-RED and SC-RED-CHAR), exact…
+- **概述（原摘要节选）：** We study short linearly twisted Kloosterman sums $S_{a,b}(I;q)$ on intervals $I=(N,N+H]$ across prime, prime-power, and composite moduli $q$. Unconditionally, we break the Pólya--Vinogradov barrier for all prime powers $q=p^e$ ($e\ge 3$, $p\ge 2$) with exponent at most $9/20$, and---via a three-regime non-coprime $q$-van der Corput method for all $1\le H<q$---for every $q$ with a divisor $q'\in[q^δ,q^{1/2-δ}]$ divisible by the cube-full radical of $q$ (yielding…
 
 ## [Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories](https://arxiv.org/abs/2612.16486)
 - **日期：** 2026-12-10  |  **相关度：** 3  |  **分类：** math.SG, math.AG, math.DG
@@ -61,42 +151,6 @@
 - **作者：** Davide Gori, Ludvig Modin, Michele Pernice
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** In this paper we construct new modular compactifications of the moduli space of smooth pointed curves. These arise as proper good moduli spaces of the stacks of admissible \(A_r\)-stable curves we introduced in a previous paper.
-
-## [The Hitchin fibration for twisted Higgs bundles over the projective line](https://arxiv.org/abs/2612.14024)
-- **日期：** 2026-12-08  |  **相关度：** 3  |  **分类：** math.AG, hep-th, math.DG, math.RT, math.SG
-- **作者：** Steven Rayan
-- **匹配主题：** moduli, moduli space, hilbert scheme
-- **概述（原摘要节选）：** We describe the Hitchin fibration for $\mathcal{O}(t)$-twisted Higgs bundles on the complex projective line in any rank $r$, degree $d$, and twist $t\geq 0$. For $t>0$, the Hitchin map is projective and flat, with connected Cohen--Macaulay fibres.
-
-## [Reducibility of Brill-Noether loci on $\mathbb{P}^2$](https://arxiv.org/abs/2612.13950)
-- **日期：** 2026-12-08  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Xingkai Wang
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** Brill-Noether theory plays a significant role in the study of curves and their moduli. In contrast, it is more difficult to study the cohomological behavior of vector bundles on surfaces.
-
-## [Spinor-Valued Measure on Punctured Supermoduli](https://arxiv.org/abs/2612.13909)
-- **日期：** 2026-12-08  |  **相关度：** 6  |  **分类：** hep-th, math.AG
-- **作者：** Ron Donagi
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We construct a geometric measure for smooth super Riemann surfaces with Ramond and Neveu-Schwarz punctures, whenever the underlying bosonic marked curve is stable. It is holomorphic on the moduli of pairs of super Riemann surfaces with a symplectic matching of their integral homologies.
-
-## [Algebraic magnetism: on the poset of pure magnets of some diagonalizable actions](https://arxiv.org/abs/2612.13807)
-- **日期：** 2026-12-08  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Arnaud Mayeux
-- **匹配主题：** hilbert scheme, hilbert schemes
-- **概述（原摘要节选）：** Algebraic magnetism attaches to an action of a diagonalizable group scheme D(M)_S on an algebraic space X, and to every submonoid N of M, called a magnet, an attractor X^N. The pure magnets, those smallest among the magnets with a given attractor, form a poset under inclusion.
-
-## [Rings of hyperelliptic and Siegel modular forms of genus three](https://arxiv.org/abs/2612.13191)
-- **日期：** 2026-12-08  |  **相关度：** 2  |  **分类：** math.AG, math.NT
-- **作者：** Fabien Cléry, Gerard van der Geer
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We determine the ring of scalar-valued modular forms on the moduli space of hyperelliptic curves of genus three. We give 26 generators and show that this ring is a Cohen-Macaulay ring.
-
-## [Hyperbolicity thresholds for hypersurfaces in rational homogeneous spaces of Picard number one](https://arxiv.org/abs/2612.12348)
-- **日期：** 2026-12-08  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Minseong Kwon, Haesong Seo
-- **匹配主题：** hilbert scheme
-- **概述（原摘要节选）：** Let $X$ be a rational homogeneous space of Picard number one with $\dim X \ge 5$. Denote by $F_{1}(X)$ the Hilbert scheme of lines on $X$ in the minimal embedding.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

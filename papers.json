@@ -1,11 +1,247 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-14T03:47:47.940445+00:00",
+  "generated_at": "2026-12-15T10:06:19.375815+00:00",
   "period": {
-    "start": "2026-12-08",
-    "end": "2026-12-14"
+    "start": "2026-12-09",
+    "end": "2026-12-15"
   },
   "papers": [
+    {
+      "id": "2612.22837",
+      "url": "https://arxiv.org/abs/2612.22837",
+      "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants",
+      "abstract": "We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.",
+      "authors": [
+        "Xiaobo Liu",
+        "Chongyu Wang"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "math.AG",
+        "math-ph"
+      ]
+    },
+    {
+      "id": "2612.22717",
+      "url": "https://arxiv.org/abs/2612.22717",
+      "title": "Tropically counting planar elliptic curves with fixed skeleton",
+      "abstract": "Building on the Cela-Koyama correspondence theorem, we establish a correspondence between algebraic and tropical counts of genus-one maps to toric varieties of any dimension, with the source curve fixed together with any chosen subset of its markings. We apply this correspondence to compute the resulting enumerative invariants of $\\mathbb{P}^2$ when the complex structure and two marked points on the source curve are fixed. These invariants can be viewed as a generalization of Tevelev degrees. They satisfy a simple recursive formula and can be expressed in terms of invariants previously computed by Vakil, Pandharipande, and Kontsevich, yielding an unexpected relation among these invariants. Our analysis requires a classification of all contributing strata of codimension zero and one in the moduli space of well-spaced tropical stable maps of genus one and fixed degree. Along the way, we also prove that our tropical counts satisfy the local invariance property in the moduli space of well-spaced tropical stable maps of genus one and of fixed degree.",
+      "authors": [
+        "Alessio Cela",
+        "Erin Dawson",
+        "Hannah Markwig"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "math.AG",
+        "math.CO"
+      ]
+    },
+    {
+      "id": "2612.22329",
+      "url": "https://arxiv.org/abs/2612.22329",
+      "title": "K-moduli for linear systems on Fano varieties",
+      "abstract": "This article develops a K-moduli theory for log Fano pairs equipped with weighted linear systems. To do this, we first introduce a mixed $δ$-invariant which yields a K-stability theory for linear systems. After characterizing K-(semi)stability by basis-type divisors, we construct a projective K-moduli space for log Fano pairs with weighted linear systems. Finally, we describe the K-moduli wall crossing for this setting. Furthermore, on a fixed K-polystable Fano variety, we show that the K-stability for a sufficiently small positive weight agrees with the GIT stability for the linear systems.",
+      "authors": [
+        "Hamid Abban",
+        "Masafumi Hattori"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "math.AG",
+        "math.DG"
+      ]
+    },
+    {
+      "id": "2612.22022",
+      "url": "https://arxiv.org/abs/2612.22022",
+      "title": "Spectral and cameral data for U(p,q)-Higgs bundles via central gerbe extensions",
+      "abstract": "We introduce central gerbe extensions as a tool for studying the Hitchin fibration on the moduli space of $\\mathrm{U}(p,q)$-Higgs bundles over a smooth projective curve of genus $g>1$. We show that for $p>q$ the regular locus is a central extension of gerbes. Its centre is governed by the quasi-split group $\\mathrm{U}(q+1,q)$, and its quotient is a relative moduli stack of quasi-parabolic $\\mathrm{PGL}(p-q,\\mathbb{C})$-bundles. This gives a hands-on way to study cameral data in the non-quasi-split case $|p-q|\\geq 2$, where regular centralisers are non-abelian, complementing the general description of Hameister-Morrissey. We also make cameral data explicit in the quasi-split cases $|p-q|<2$. In parallel, we describe spectral data for $\\mathrm{U}(p,q)$ and realise the moduli space birationally as an étale projective bundle. From this we deduce that generic Hitchin fibres are irreducible, and we describe their geometry. As a by-product, we give a new existence proof for stable $\\mathrm{U}(p,q)$-Higgs bundles whenever the Toledo invariant satisfies the Milnor-Wood inequality, including the case of vanishing Toledo invariant.",
+      "authors": [
+        "Alexander Früh",
+        "Ana Peón-Nieto"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.21938",
+      "url": "https://arxiv.org/abs/2612.21938",
+      "title": "The Chow Ring of $\\mathcal R_6$",
+      "abstract": "In recent years the moduli space $\\mathcal R_g$ parametrising smooth Prym curves of genus $g$ has been an object of significant attention. The range $g\\leq 6$, and particularly the case of $\\mathcal R_6$, has been especially useful due to the fact that the Prym map $\\mathcal P:\\mathcal R_g\\rightarrow\\mathcal A_{g-1}$ is dominant, in fact, for $g=6$, generically finite. In this paper, we establish that the Chow ring of $\\mathcal R_6$ is entirely tautological. Doing so will require understanding not only the generic point of each stratum, but the moduli space in its entirety. Finally, we show how our results can be exploited to give generators of the Chow ring of $\\mathcal A_5$.",
+      "authors": [
+        "Bogdan Carasca",
+        "Riccardo Redigolo"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.21474",
+      "url": "https://arxiv.org/abs/2612.21474",
+      "title": "Gromov-Witten Theory of the Banana Manifold in Base Degree One",
+      "abstract": "We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $π: X_{\\text{Ban}} \\to \\mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $φ_{0,1} - E_{2}φ_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice. The proof involves establishing a connection to the open Gromov-Witten invariants (with boundary on a Lagrangian torus) of a local toric model of a neighbourhood of a singular fiber in the threefold. Moreover, in every genus and base degree for which the Gromov-Witten potentials are defined, we prove that they satisfy the elliptic transformation law of a Siegel-Jacobi form for the $E_{8}$ lattice.",
+      "authors": [
+        "Stephen Pietromonaco"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "math.AG",
+        "math.SG"
+      ]
+    },
+    {
+      "id": "2612.20976",
+      "url": "https://arxiv.org/abs/2612.20976",
+      "title": "The geometric P=W conjecture for reductive groups",
+      "abstract": "The nonabelian Hodge correspondence identifies a moduli space of Higgs bundles with a character variety. The geometric $P=W$ conjecture asks how the character variety remembers the Hitchin map at infinity. We prove a corrected form of the conjecture for connected complex reductive groups on compact connected Riemann surfaces, with or without punctures. At the punctures we prescribe conjugacy-class closures with compatible, intrinsically generic semisimple parts and arbitrary Jordan types. For corresponding connected components $U_{\\mathrm D}$ and $U_{\\mathrm B}$ of the normalized Dolbeault and Betti moduli spaces, we construct a homotopy commutative square at infinity. The bottom map is a homotopy equivalence from the dual boundary complex of $U_{\\mathrm B}$ to the link at infinity of the affinization $Z$ of $U_{\\mathrm D}$. If $d = \\dim_{\\mathbb C} U_{\\mathrm B} > 0$, then $d = 2\\dim_{\\mathbb C} Z$ and both targets are homotopy equivalent to $S^{d-1}/Γ$ for a finite subgroup $Γ\\subset \\mathrm U(d/2)$. For closed curves we may take $Γ= 1$. On the three-punctured sphere the adjoint group of $\\mathrm{Sp}_{4a+2}$ gives a dual boundary complex of homotopy type $\\mathbb{RP}^{4a-1}$ for each $a \\ge 1$. Parallel transport on successively finer graphs recovers the limiting Hitchin coefficients from the growth of regular functions on the affine variety $U_{\\mathrm B}$. A torus around a boundary crossing computes the degree of the comparison. For punctured curves, periods and convexity give a homeomorphism from the dual complex of a log Calabi--Yau compactification to the link of a graded cone. Local residue conditions determine the finite quotient structure of the cone.",
+      "authors": [
+        "Pengfei Huang",
+        "Tao Su"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "categories": [
+        "math.AG",
+        "math.AT",
+        "math.RT",
+        "math.SG"
+      ]
+    },
+    {
+      "id": "2612.20717",
+      "url": "https://arxiv.org/abs/2612.20717",
+      "title": "Hurwitz moduli varieties parameterizing covers of an algebraic curve with a fixed monodromy group",
+      "abstract": "Given a smooth, projective curve $Y$, an integer $n \\in \\mathbb{N}$ and a transitive subgroup of the symmetric group $G\\subset S_d$, we study smooth, proper families, parameterized by algebraic varieties, of $d$-sheeted covers of $Y$, branched in $n$ points, whose monodromy group equals $G$. If the centralizer of $G$ in $S_d$ is trivial we prove that the Hurwitz space, parameterizing equivalence classes of covers of this type, is a fine moduli variety and construct explicitly the universal family. If the centralizer is not trivial we prove that the Hurwitz space is a coarse moduli variety. We study the case when $G = W$ is a Weyl group of an irreducible root system $R$, acting on a $W$-orbit of a fundamental weight of $R$ and more generally when $W$ is a finite, irreducible Coxeter group acting on a $W$-orbit of maximal parabolic subgroups. We determine in these cases when is the Hurwitz space a fine moduli variety. We use classical tools of algebraic topology and of complex algebraic geometry.",
+      "authors": [
+        "Vassil Kanev"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.20680",
+      "url": "https://arxiv.org/abs/2612.20680",
+      "title": "Quiver representations on K3 surfaces",
+      "abstract": "We study families of representations of the $m$-Kronecker quiver of dimension vector $(2,3)$ on four series of primitively polarized K3 surfaces $(S,h)$, of genera $g_{\\mathrm A}=6m-12$, $g_{\\mathrm B}=6m-8$, $g_{\\mathrm C}=6m-3$, and $g_{\\mathrm D}=6m+1$ for $m\\ge3$. This gives rise to embeddings of these four series of K3 surfaces into the Kronecker quiver moduli space $X_m$ when $\\mathrm{Pic}(S)=\\mathbb{Z}.h$ and $m\\ge3$ in Series A, $m\\ge4$ in Series B and C, or $m\\ge8$ in Series D. Then we show that for $m$ big enough, all four series of K3 surfaces can actually be embedded into the sixfold $X_3$ and thus into the Hilbert scheme of length-3 subschemes of $\\mathbb{P}^2$. For the endpoint $m=3$ of Series A, B and C, we directly construct projective models of general polarized K3 surfaces of genera $g=6,10,15$ inside the sixfold $X_3$. In particular, this implies that the moduli space $\\mathscr M_{15}$ is unirational and O'Grady's generalized Franchetta conjecture holds for $g=15$. Finally, we compare the embedded K3 surfaces with Mukai's constructions in genera $6,10,12,16$ and remark on the genera $18$ and $21$ cases.",
+      "authors": [
+        "Junyu Meng"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.20679",
+      "url": "https://arxiv.org/abs/2612.20679",
+      "title": "On the Cox ring of the Horikawa surfaces",
+      "abstract": "We study the Cox ring of the canonical models of the Horikawa surfaces. We consider Horikawa's stratification of their moduli spaces in terms of the geometric genus and of the image of the canonical map. For most of these strata we compute the Cox ring of the very general surface in each of them, proving that it is a Mori dream space. In contrast, we find infinitely many strata such that the general Horikawa surface in each of them is not a Mori dream space.",
+      "authors": [
+        "Roberto Pignatelli"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.20337",
+      "url": "https://arxiv.org/abs/2612.20337",
+      "title": "Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces",
+      "abstract": "We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \\cite{J1}.",
+      "authors": [
+        "Yunfeng Jiang",
+        "Hsian-Hua Tseng"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.19960",
+      "url": "https://arxiv.org/abs/2612.19960",
+      "title": "Rational surfaces in Verra fourfolds and their associated K3 surfaces",
+      "abstract": "Two plane linear systems and a section of their tensor product determine a rational surface in the cone over $\\mathbb{P}^2\\times\\mathbb{P}^2$. We use these data to construct families of Verra fourfolds containing such surfaces as rational sections of a quadric fibration, together with the corresponding components of the Hilbert scheme. Among the $51$ plane presentations studied here, $46$ give divisors in the moduli space of Verra fourfolds, and their marked discriminants are all the multiples of four from $16$ to $68$. Together with their images under the exchange of the two projections, they give at least twenty-two distinct unirational divisors of rational Verra fourfolds with ordered projections, while the associated double planes vary in at least twelve divisors of degree-two K3 surfaces. The two lines through a point of the section yield an explicit class on the associated double plane, orthogonal to its polarization and of square $-d/2$, where $d$ is the marked discriminant. In $21$ divisorial presentations both quadric fibrations admit rational sections. Finally, the inverse maps give explicit polarized K3 surfaces for all fourteen marked discriminants in the catalogue.",
+      "authors": [
+        "Giovanni Staglianò"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.19743",
+      "url": "https://arxiv.org/abs/2612.19743",
+      "title": "Resurgence Analysis of NS Free Energy for Resolved Conifold",
+      "abstract": "We present a resurgence analysis of the refined topological-string free energy for the resolved conifold in the Nekrasov-Shatashvili (NS) limit, incorporating a conjectural parameter $x$, based on Écalle's resurgence theory. Following the framework introduced by Alim, Hollands and Tulli to relate formal free energies with analytic functions, we derive the Borel sum with parameter $x$. Furthermore, we employ alien calculus to extract the information on singularities, thereby yielding the corresponding Stokes jumps and characterizing the asymptotic behavior as the summation direction approaches the limiting Stokes ray. Finally, these results are applied to the study of the one-legged orbifold topological vertex in refined Gromov-Witten theory established by Yu and Zong, providing the corresponding resurgent structures.",
+      "authors": [
+        "Yong Li",
+        "Shanzhong Sun",
+        "Ke Zhang",
+        "Zhengyu Zong"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "categories": [
+        "math-ph",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.19457",
+      "url": "https://arxiv.org/abs/2612.19457",
+      "title": "The complete Gromov-Witten partition function of $S^6$",
+      "abstract": "Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alpöge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems. The associated genus $g$ potential function $F_{Y}^{g}$ depends on five parameters $q_{0},q_{1},Q_{1},Q_{2},Q_{3}$, and we provide an explicit formula for $F_{Y}^{g}$ and the associated partition function $Z_{Y}=\\exp\\left(\\sum_{g=0}^{\\infty}F_{Y}^{g}λ^{2g-2}\\right)$ in terms of modular forms. Namely, we prove that $$ Z_{Y}=\\frac{η(q_{0}^{3})}{η(q_{0})^{3}}\\cdot\\frac{η(q_{1}^{4})}{η(q_{1}^{2})η(q_{1})^{2}}\\cdot\\prod_{\\mathbf{\\underline{d}}>\\mathbf{\\underline{0}}}\\prod_{k\\in\\mathbb{Z}}\\left(1-p^{k}Q^{\\mathbf{\\underline{d}}}\\right)^{-c(||\\mathbf{\\underline{d}}||,k)} $$ where $p=e^{iλ}$, $Q^{\\mathbf{\\underline{d}}}=Q_{1}^{d_{1}}Q_{2}^{d_{2}}Q_{3}^{d_{3}}$, $η(q)$ is the Dedekind eta function, $||\\mathbf{\\underline{d}}||$ is a natural quadratic form, and $c(a,k)$ are the coefficients of an explicit ratio of theta functions. The potential functions $F^{g}_{Y}$ for $g\\geq 2$ only depend on $Q_{1},Q_{2},Q_{3}$ and (after including the constant term) are meromorphic Siegel modular forms of genus 2 and weight $2g-2$. This is the first complete explicit computation of the Gromov-Witten partition function of a compact $c_{1}=0$ threefold whose theory is nontrivial outside genus one.",
+      "authors": [
+        "Jim Bryan",
+        "Felix Thimm"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "categories": [
+        "math.AG",
+        "hep-th",
+        "math.CV"
+      ]
+    },
+    {
+      "id": "2612.19268",
+      "url": "https://arxiv.org/abs/2612.19268",
+      "title": "Betti abelianization for closed surfaces",
+      "abstract": "Betti abelianization for local systems is an analogue of the spectral correspondence for Higgs bundles. It depends on the choice of a spectral network and provides $\\mathbb{C}^\\times$-coordinates for moduli spaces of local systems. In the case of discrete spectral networks (non-)abelianization was introduced by Gaiotto, Moore and Neitzke. For closed Riemann surfaces the spectral network is generically dense and abelianization requires dynamical-systems techniques. Our main result establishes a biholomorphic abelianization map on the open subset of uniformly hyperbolic $\\mathrm{SL}(2,\\mathbb{C})$-local systems. We moreover show that upon varying the spectral network the abelianization maps are transformed by wall-crossing automorphisms.",
+      "authors": [
+        "Johannes Horn",
+        "Martin Möller",
+        "Eugen Rogozinnikov"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "categories": [
+        "math.GT",
+        "math.AG",
+        "math.DS"
+      ]
+    },
     {
       "id": "2612.18123",
       "url": "https://arxiv.org/abs/2612.18123",
@@ -55,13 +291,13 @@
     {
       "id": "2612.16798",
       "url": "https://arxiv.org/abs/2612.16798",
-      "title": "Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates",
-      "abstract": "We introduce a unified analytic, spectral, and $\\ell$-adic framework for incomplete linearly twisted reciprocal exponential sums $S_{a,b}(I;q)=\\sum_{n\\in I,\\,\\gcd(n,q)=1}e_q(an+b\\bar n)$, establishing both unconditional barrier-breaking estimates across multiple regimes and a complete conditional resolution of the uniform Pólya--Vinogradov barrier and Hooley's hypothesis $R^*$. Unconditionally, we prove lossless frequency reductions (SC-RED and SC-RED-CHAR), exact self-duality and four-Kloosterman decompositions breaking the Weil barrier pointwise on long shells $|k|_p\\ge p^{1/2+δ}$, full $\\mathrm{SL}_4$ and $\\prod\\mathrm{SL}_4$ monodromy for midpoint dipole sheaves alongside rank-$6$ $S_4$-monodromy for four-pole correlations, Gabor Berezin--Toeplitz identities, cubic Schatten bounds for pairwise Gram matrices, and ray-Kloosterman decompositions via $\\mathcal{W}_{2k}$ with exact cancellation of lower-weight ballot terms. Consequently, we obtain unconditional $b$-averaged barrier breaks ($p^{7/4}(\\log 2p)^3$ for dipole correlations and $p^{7/8}$ log-free for Type II short shells), all-order $2r$-th joint moments $O_{r,\\varepsilon}(q^\\varepsilon H^r)$ up to $H=\\lfloor q^{1/2}\\rfloor$ for all $q\\ge1$, weighted fourth- and sixth-order hyperbolic--linear large sieves, short-window and cube-free breaks, and $O_\\varepsilon(q^{5/12+\\varepsilon})$ for balanced composite moduli via CRT. Finally, we isolate three pointwise inputs---critical short-shift cancellation (H--1), fixed-pair higher moments (H--2), and critical prime-power and short-CRT bounds (H--3)---showing that (H--1)--(H--2) yield $|S_{a,b}(I;p)|\\ll_\\varepsilon p^\\varepsilon|I|^{1/2}$, while adding (H--3) completes Hooley's hypothesis $R^*$ for all $q\\ge1$.",
+      "title": "Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: Dipole energy, $\\mathrm{SL}_4$-monodromy, direct moment estimates, and conditional square-root cancellation",
+      "abstract": "We study short linearly twisted Kloosterman sums $S_{a,b}(I;q)$ on intervals $I=(N,N+H]$ across prime, prime-power, and composite moduli $q$. Unconditionally, we break the Pólya--Vinogradov barrier for all prime powers $q=p^e$ ($e\\ge 3$, $p\\ge 2$) with exponent at most $9/20$, and---via a three-regime non-coprime $q$-van der Corput method for all $1\\le H<q$---for every $q$ with a divisor $q'\\in[q^δ,q^{1/2-δ}]$ divisible by the cube-full radical of $q$ (yielding $q^{5/12+\\varepsilon}$ at $q'\\asymp q^{1/3}$). A greedy dichotomy and tiny-cofactor transfer reduce the uniform barrier break across all $q\\ge 1$, $1\\le H\\le q$ exclusively to primes $p$, prime squares $p^2$, and balanced semiprimes $p_1p_2$. Modulo $p^2$, we prove singular-curve excision, parameter-free $L^2$ dipole energy, log-free Hensel dual-tail closure, and Newton--hyperbola/Farey carry reductions. For $p_1p_2$, we establish dual-tail closure, zero-loss Burgess--CRT, and zero-deficit $Γ_0(p_1)$ Kuznetsov reductions with spectral-unitarity and Voronoi obstructions. Modulo $p$, we establish $\\mathrm{SL}_4$ and $S_4$ monodromy for dipole sheaves, exact all-length $L^2/L^4$ dipole identities with sharp $3$-subinterval splitting, an elementary $7$-orbit formula for four-fold Kloosterman correlations giving uniform fourth moments, explicit fixed-$b$ fourth moments with square-root cancellation for $H\\ge p^{3/4}$, bilinear Kowalski--Michel--Sawin barrier breaks at $H=p^{1/2}$, all-order $2r$-th joint moments, weighted hyperbolic--linear large sieves, subcritical savings, and Artin--Schreier/Bohr/KMS obstructions. We also prove unconditional Kuznetsov spectral moduli averages (via Kim--Sarnak $7/64$) and quantify their impact on distribution level and Maynard--Tao prime gaps. Conditionally on three explicit pointwise critical-scale hypotheses, we resolve Hooley's hypothesis $R^*$.",
       "authors": [
         "Hamed Ebadi"
       ],
       "published": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-14",
       "categories": [
         "math.NT",
         "math.AG"
@@ -157,98 +393,6 @@
       ],
       "published": "2026-12-09",
       "updated": "2026-12-09",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.14024",
-      "url": "https://arxiv.org/abs/2612.14024",
-      "title": "The Hitchin fibration for twisted Higgs bundles over the projective line",
-      "abstract": "We describe the Hitchin fibration for $\\mathcal{O}(t)$-twisted Higgs bundles on the complex projective line in any rank $r$, degree $d$, and twist $t\\geq 0$. For $t>0$, the Hitchin map is projective and flat, with connected Cohen--Macaulay fibres. In rank two and odd degree, we identify the relative Hilbert scheme of $t-1$ points on the spectral curves with the blow-up of the moduli space along a determinantal splitting locus. At $t=3$ the centre is a section, and the blow-up commutes with base change on the Hitchin base. In coprime degree we construct a birational Grassmannian model in all ranks. For positive twist and coprime degree, we identify the irreducible components of the nilpotent cone as closures of repelling strata of stable line-bundle chains. We count them by their kernel degrees and, in rank two, determine their generic multiplicities. From the point count of Mozgovoy and O'Gorman we derive the ordinary Poincaré polynomial and its independence of the coprime degree. At $t=0$ the space is $\\mathbb{A}^r$ if $r\\mid d$ and empty otherwise. Finally, we link the results and perspectives here to closely related problems in algebraic geometry, number theory, and physics. For $n=t+2\\geq 3$ punctures, we compare fixed-residue Hitchin maps with relative character varieties. We identify smooth rank-two hyperpolygon fibres with theta complements for suitable weights. The Hitchin coefficients are scalar modular forms, their fixed-residue variations are cusp forms, and Higgs forms are Dolbeault counterparts of vector-valued modular forms. For simple ramification away from the punctures, we compute period variations along the cusp-form directions by twisted topological recursion. At five punctures with weights $1/4$ and $3/4$, evaluation of weight-two Higgs forms detects the Abel blow-up centre on the smooth strongly parabolic locus.",
-      "authors": [
-        "Steven Rayan"
-      ],
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "math.AG",
-        "hep-th",
-        "math.DG",
-        "math.RT",
-        "math.SG"
-      ]
-    },
-    {
-      "id": "2612.13950",
-      "url": "https://arxiv.org/abs/2612.13950",
-      "title": "Reducibility of Brill-Noether loci on $\\mathbb{P}^2$",
-      "abstract": "Brill-Noether theory plays a significant role in the study of curves and their moduli. In contrast, it is more difficult to study the cohomological behavior of vector bundles on surfaces. Coskun, Huizenga and Raha recently obtained a sharp upper bound on the number of sections of a $μ$-semistable sheaf on $\\mathbb{P}^2$ and proved that the Brill-Noether locus with deficiency at most $α:=\\lfloorμ\\rfloor+1$ is irreducible when nonempty. In this paper, we give a sufficient criterion for an extension of two sheaves on $\\mathbb{P}^2$ to be $μ$-semistable. Under numerical hypotheses on the rank and slope, we classify the possible images of the canonical evaluation map for semistable sheaves with deficiency at most $2α$ and use this classification to study the components of Brill-Noether loci. For $χ\\ll0$ and suitable ranks and slopes, we show that every nonempty Brill-Noether locus with deficiency $α\\leqδ<2α$ is irreducible. When the deficiency is exactly $2α$, we show that the Brill-Noether locus is reducible for a wide range of $(r,μ,χ)$ with either two or three components, depending on the slope.",
-      "authors": [
-        "Xingkai Wang"
-      ],
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.13909",
-      "url": "https://arxiv.org/abs/2612.13909",
-      "title": "Spinor-Valued Measure on Punctured Supermoduli",
-      "abstract": "We construct a geometric measure for smooth super Riemann surfaces with Ramond and Neveu-Schwarz punctures, whenever the underlying bosonic marked curve is stable. It is holomorphic on the moduli of pairs of super Riemann surfaces with a symplectic matching of their integral homologies. The spin structures and the assignment of NS or Ramond type to each label on the two sides are independent. Ramond punctures carry spacetime spinor coefficients. Undecorated NS markings contribute inverse insertion lines, to be paired with external data. Ramond derivative constraints define perfect matter complexes. Pairing their reduced- constant parts through ordinary topological cohomology produces a shifted cone. For equal total quotient charges, this cone has a local presentation by purely odd bundles of equal rank; its determinant defines a section that is holomorphic everywhere, including at fermion-cohomology jump loci. Matching ordinary periods on the good locus produces a maximal isotropic subbundle of the combined Ramond residue space. A comparison of complexes identifies quotient determinants with the complementary minors of the top exterior tensor. The equal-charge completion is Spin(10)-invariant: it satisfies the full spacetime spin Ward identities, including odd moduli directions. The Ward identities preserve each choice of puncture chiralities. Restricting the construction to the separately balanced sector is insufficient: in a genus-two counterexample we find a nonzero quartic Ward obstruction. We also treat unequal Ramond counts by matching charges relative to their chiral zero-mode values. The coefficients remain regular on the full cover, and the Ward identities hold on components with dense joint good locus.",
-      "authors": [
-        "Ron Donagi"
-      ],
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "hep-th",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.13807",
-      "url": "https://arxiv.org/abs/2612.13807",
-      "title": "Algebraic magnetism: on the poset of pure magnets of some diagonalizable actions",
-      "abstract": "Algebraic magnetism attaches to an action of a diagonalizable group scheme D(M)_S on an algebraic space X, and to every submonoid N of M, called a magnet, an attractor X^N. The pure magnets, those smallest among the magnets with a given attractor, form a poset under inclusion. We compute this poset in many cases: flag varieties, Schubert varieties, reductive groups and monoids, symmetric spaces, wonderful varieties, twisted actions over finite fields, Hilbert schemes of points of the plane, cotangent bundles of Grassmannians, toric varieties, Plucker cones, deformation spaces and the Cremona group; for the rook monoid it contains the Bruhat-Chevalley order. Along the way, we study related questions, such as the closure order on the components of an attractor. This leads us to develop general tools for computing the poset: tangent weights at fixed points, closed orbits with their slice weights, and a functorial characterization of attractors.",
-      "authors": [
-        "Arnaud Mayeux"
-      ],
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.13191",
-      "url": "https://arxiv.org/abs/2612.13191",
-      "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
-      "abstract": "We determine the ring of scalar-valued modular forms on the moduli space of hyperelliptic curves of genus three. We give 26 generators and show that this ring is a Cohen-Macaulay ring. It can be used to determine the ring of Siegel modular forms of degree three.",
-      "authors": [
-        "Fabien Cléry",
-        "Gerard van der Geer"
-      ],
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "math.AG",
-        "math.NT"
-      ]
-    },
-    {
-      "id": "2612.12348",
-      "url": "https://arxiv.org/abs/2612.12348",
-      "title": "Hyperbolicity thresholds for hypersurfaces in rational homogeneous spaces of Picard number one",
-      "abstract": "Let $X$ be a rational homogeneous space of Picard number one with $\\dim X \\ge 5$. Denote by $F_{1}(X)$ the Hilbert scheme of lines on $X$ in the minimal embedding. We prove that very general hypersurfaces of degree $d$ in $X$ are Demailly hyperbolic if and only if $d \\ge \\dim F_{1}(X)$, provided that $X = \\operatorname{Aut}^{0}(X)/P$ where $P$ is a maximal parabolic subgroup associated to a long simple root. The same result holds for the Lang hyperbolicity. This applies to all $X$ but $\\operatorname{Sp}_{2r}/P_{i}$ ($2 \\le i \\le r-1$) and $F_{4}/P_{i}$ ($i=3,\\,4$).",
-      "authors": [
-        "Minseong Kwon",
-        "Haesong Seo"
-      ],
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
       "categories": [
         "math.AG"
       ]
