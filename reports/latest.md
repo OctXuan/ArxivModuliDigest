@@ -1,6 +1,66 @@
-# arXiv 代数几何模空间周报 (2026-12-10 至 2026-12-16)
+# arXiv 代数几何模空间周报 (2026-12-11 至 2026-12-17)
 
-共找到 **27** 篇候选论文。
+共找到 **32** 篇候选论文。
+
+## [Integrability and quantization of decorated quiver varieties](https://arxiv.org/abs/2612.27025)
+- **日期：** 2026-12-16  |  **相关度：** 1  |  **分类：** math.SG, math.AG, math.RT
+- **作者：** Yassine Ait Mohamed
+- **匹配主题：** quiver variety
+- **概述（原摘要节选）：** We introduce decorated quiver varieties as holomorphic Poisson manifolds obtained by reducing stable representations of doubled quivers along invariant embedded complex submanifolds, and describe their underlying real Poisson structures via reduction along $1$-shifted coisotropics. We determine the monodromy groups of all decorated quiver varieties in terms of coadjoint stabilizers and the boundary maps of principal bundles over their symplectic leaves, and exhibit a…
+
+## [Supports for Moduli Spaces of Curves of Genus 1](https://arxiv.org/abs/2612.26965)
+- **日期：** 2026-12-16  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Shend Zhjeqi
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $f_{m,n}: \overline{\mathcal M}_{1,m}\rightarrow \overline{\mathcal M}_{1,n}$ be the morphism forgetting the last $m-n$ markings, where $n\geq1$. We determine exactly which stable-graph strata occur as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module $f_{m,n,+}\mathbb{Q}_{\overline{\mathcal M}_{1,m}}[m]$.
+
+## [Hodge Modules, Decomposition Theorem, and Moduli of Curves](https://arxiv.org/abs/2612.26956)
+- **日期：** 2026-12-16  |  **相关度：** 9  |  **分类：** math.AG
+- **作者：** Shend Zhjeqi
+- **匹配主题：** moduli, moduli space, moduli stack, moduli stacks
+- **概述（原摘要节选）：** We consider the decomposition theorem, at the level of Hodge modules, for forgetful morphisms between moduli stacks of marked stable curves. We use a version of the decomposition theorem for stacks established recently by Davison, which follows from work of Achar and Bernstein--Lunts on equivariant Hodge modules.
+
+## [Bivariant Chow groups of algebraic stacks](https://arxiv.org/abs/2612.26845)
+- **日期：** 2026-12-16  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Alessio Cela, Aitor Iribar López
+- **匹配主题：** moduli, moduli stack, moduli stacks
+- **概述（原摘要节选）：** We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. Using Kresch's Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincaré duality for smooth targets stratified by global quotients.
+
+## [Lorentzian polynomials from tautological intersections on moduli spaces of curves](https://arxiv.org/abs/2612.26722)
+- **日期：** 2026-12-16  |  **相关度：** 12  |  **分类：** math.AG, math.CO
+- **作者：** Baran Hashemi
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We prove that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on $\overline{\mathcal{M}}_{g,n}$ are Lorentzian. Transferring degree one unit at a time between any two classes gives a log-concave sequence of intersection numbers, which we call a Tautological seesaw.
+
+## [Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples](https://arxiv.org/abs/2612.26560)
+- **日期：** 2026-12-16  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Qi Sun
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** Kuznetsov conjectured that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We determine the exact validity threshold of this conjecture on the quintic del Pezzo threefold $V_5$.
+
+## [Twisted Beauville-Voisin class is Beauville-Voisin](https://arxiv.org/abs/2612.26214)
+- **日期：** 2026-12-16  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Shenxu Li, Zhiyuan Li
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We prove that for every complex projective K3 surface $X$ and every Brauer class $α$, the twisted Beauville-Voisin class constructed in Chen-Li-Zhang-Zhang equals the classical Beauville-Voisin class of $X$ in $\text{CH}_0(X)_{\mathbb{Q}}$. The proof uses elementary modifications of stable twisted bundles and Chow relations for isotropic divisors to show that the discriminant of a suitable bundle is a multiple of the classical class.
+
+## [Functorial divisor rules and moduli of polarised varieties](https://arxiv.org/abs/2612.25799)
+- **日期：** 2026-12-16  |  **相关度：** 8  |  **分类：** math.AG
+- **作者：** Caucher Birkar
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We study the problem of canonically choosing effective divisors from the geometry of a polarised variety, with the aim of constructing moduli morphisms and compactifications. We introduce functorial divisor rules, which assign effective divisors compatibly with families, allowing us to transform certain classes of polarised varieties into stable minimal models.
+
+## [A candidate for a new tautological relation on $\overline{\mathcal{M}}_{4,27}$ in Chow](https://arxiv.org/abs/2612.25496)
+- **日期：** 2026-12-15  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Bochao Kong
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** Let $\mathsf{Q}$ be the relation in the cohomological tautological ring $\mathsf{RH}^*(\overline{\mathcal{M}}_{2,14})$ constructed in arXiv:2611.17536, which lies outside the space of 3-spin relations and is expected to be nonzero in Chow. We glue $\mathsf{Q}$ to the pullback of $\mathsf{Q}$ to $\overline{\mathcal{M}}_{2,15}$ to obtain a class $\mathsf{QQ}$ of codimension 19 on $\overline{\mathcal{M}}_{4,27}$.
+
+## [Revisiting supersymmetric localization for refined Vafa--Witten invariants](https://arxiv.org/abs/2612.25340)
+- **日期：** 2026-12-15  |  **相关度：** 3  |  **分类：** hep-th, math.AG, math.DG
+- **作者：** Osama Khlaif, Boris Pioline, Alessandro Tanzini
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We revisit the computation of refined Vafa--Witten invariants of toric surfaces by supersymmetric localization of the five-dimensional $\mathcal{N}=1^*$ gauge theory on $S\times \mathbb{S}^1_{\boldsymbolβ}$. We reformulate the residue prescription and sign rule for gauge group $U(2)$ as a standard Jeffrey--Kirwan residue.
 
 ## [Uniform indices and effective Iitaka fibrations](https://arxiv.org/abs/2612.25064)
 - **日期：** 2026-12-15  |  **相关度：** 1  |  **分类：** math.AG
@@ -15,16 +75,10 @@
 - **概述（原摘要节选）：** We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex.
 
 ## [Beyond Oort's conjecture I: Dimension of moduli of abelian varieties with extra automorphisms](https://arxiv.org/abs/2612.24293)
-- **日期：** 2026-12-15  |  **相关度：** 7  |  **分类：** math.AG
+- **日期：** 2026-12-15  |  **相关度：** 7  |  **分类：** math.AG, math.NT
 - **作者：** Ryosuke Shimada, Teppei Takamatsu
 - **匹配主题：** moduli, moduli space
 - **概述（原摘要节选）：** Let $\mathscr A_g$ be the moduli space of $g$-dimensional principally polarized abelian varieties over $\overline{\mathbb F}_p$. Let $V$ be the open locus in $\mathscr A_g$ where the automorphism group is $\{\pm1\}$.
-
-## [Equivariant $K$-Theoretic Gromov-Witten Positivity for Complete Flags](https://arxiv.org/abs/2612.24173)
-- **日期：** 2026-12-15  |  **相关度：** 3  |  **分类：** math.AG, math.KT
-- **作者：** Likai Yang
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** Let $X = G/B$ be a complex complete flag variety and $T \subset B$ a maximal torus in a Borel subgroup. We prove Kumar's positivity conjecture for the Schubert structure constants of the product on $QK_T(X)$.
 
 ## [Analysis of Diagonal Anomaly and Heuristic Construction of Genus $2$ Degree $1$ Virtual Structure Constants of Projective Hypersurfaces](https://arxiv.org/abs/2612.24020)
 - **日期：** 2026-12-15  |  **相关度：** 1  |  **分类：** math.AG, hep-th
@@ -139,30 +193,6 @@
 - **作者：** Ángel David Ríos Ortiz
 - **匹配主题：** moduli, moduli space
 - **概述（原摘要节选）：** We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\leq10$, extending the theorem of Kollár and Schreyer for $g\leq6$.
-
-## [Eisenstein sheaves, Hall categories, and Canonical bases](https://arxiv.org/abs/2612.17021)
-- **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.AG, math.RT
-- **作者：** Jiangfan Yuan
-- **匹配主题：** donaldson-thomas
-- **概述（原摘要节选）：** For a smooth projective curve X, we study the stacks of coherent sheaves on X, automorphic forms induced by Eisenstein series, and quantum algebraic structures that are encoded by Hall products. We give a construction of Hall categories of curves, and construct a categorification of spherical Hall algebras of curves.
-
-## [Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: Dipole energy, $\mathrm{SL}_4$-monodromy, direct moment estimates, and conditional square-root cancellation](https://arxiv.org/abs/2612.16798)
-- **日期：** 2026-12-10  |  **相关度：** 1  |  **分类：** math.NT, math.AG
-- **作者：** Hamed Ebadi
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We study short linearly twisted Kloosterman sums $S_{a,b}(I;q)$ on intervals $I=(N,N+H]$ across prime, prime-power, and composite moduli $q$. Unconditionally, we break the Pólya--Vinogradov barrier for all prime powers $q=p^e$ ($e\ge 3$, $p\ge 2$) with exponent at most $9/20$, and---via a three-regime non-coprime $q$-van der Corput method for all $1\le H<q$---for every $q$ with a divisor $q'\in[q^δ,q^{1/2-δ}]$ divisible by the cube-full radical of $q$ (yielding…
-
-## [Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories](https://arxiv.org/abs/2612.16486)
-- **日期：** 2026-12-10  |  **相关度：** 3  |  **分类：** math.SG, math.AG, math.DG
-- **作者：** Kenji Fukaya
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** In this paper we study the $\mathbb{Q}$-structure of the Fukaya category of a compact symplectic manifold constructed by Lagrangian Floer theory. Roughly speaking, our main theorem asserts that the absolute Galois group of $\mathbb{Q}$ acts on the Fukaya category, preserving all the structures and symmetries (for example the cyclic symmetry), and that the open-closed and closed-open maps are invariant under this Galois action.
-
-## [Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms](https://arxiv.org/abs/2612.16413)
-- **日期：** 2026-12-10  |  **相关度：** 6  |  **分类：** math.AG
-- **作者：** Zhi-Lan Wang, Jian Zhou
-- **匹配主题：** hilbert scheme, hilbert schemes
-- **概述（原摘要节选）：** We study partition functions involving intersection numbers of a multiplicative class $Θ$ and Chern characters of the tautological bundles and the tangent bundle on Hilbert schemes of points on surfaces. On $\mathbb{C}^2$, the complete partition function and its even and odd specializations determine one another by explicit invertible changes of variables involving Bernoulli and Genocchi numbers.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

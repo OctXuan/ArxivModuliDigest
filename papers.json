@@ -1,11 +1,160 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-16T21:05:49.774251+00:00",
+  "generated_at": "2026-12-17T17:56:22.890722+00:00",
   "period": {
-    "start": "2026-12-10",
-    "end": "2026-12-16"
+    "start": "2026-12-11",
+    "end": "2026-12-17"
   },
   "papers": [
+    {
+      "id": "2612.27025",
+      "url": "https://arxiv.org/abs/2612.27025",
+      "title": "Integrability and quantization of decorated quiver varieties",
+      "abstract": "We introduce decorated quiver varieties as holomorphic Poisson manifolds obtained by reducing stable representations of doubled quivers along invariant embedded complex submanifolds, and describe their underlying real Poisson structures via reduction along $1$-shifted coisotropics. We determine the monodromy groups of all decorated quiver varieties in terms of coadjoint stabilizers and the boundary maps of principal bundles over their symplectic leaves, and exhibit a non-integrable decorated quiver variety of type $D_4$ arising from a determinantal decoration. For affine families of central levels, we express the monodromy groups through tautological Chern classes and show that integrability is equivalent to their pointwise discreteness, a condition that is not sufficient for general Poisson manifolds. In particular, the universal Poisson deformation of the minimal resolution of a Kleinian singularity is integrable, although its restriction to a line of levels is integrable only under an arithmetic condition on the line. Varying the line gives a smooth algebraic family of holomorphic Poisson manifolds whose set of integrable parameters is not constructible. We also construct regular Poisson structures on the spaces of closures of the characteristic leaves of the coisotropic constraints and show that their integrability is equivalent to that of the reduced families when the latter are locally trivial fibrations over convex bases. Finally, reducing by the centre of the projective gauge group yields shifted presentations with vanishing Lie algebroid cohomology in degrees one and two, from which we construct formal star products on the underlying real Poisson manifolds.",
+      "authors": [
+        "Yassine Ait Mohamed"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.SG",
+        "math.AG",
+        "math.RT"
+      ]
+    },
+    {
+      "id": "2612.26965",
+      "url": "https://arxiv.org/abs/2612.26965",
+      "title": "Supports for Moduli Spaces of Curves of Genus 1",
+      "abstract": "Let $f_{m,n}: \\overline{\\mathcal M}_{1,m}\\rightarrow \\overline{\\mathcal M}_{1,n}$ be the morphism forgetting the last $m-n$ markings, where $n\\geq1$. We determine exactly which stable-graph strata occur as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module $f_{m,n,+}\\mathbb{Q}_{\\overline{\\mathcal M}_{1,m}}[m]$.",
+      "authors": [
+        "Shend Zhjeqi"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.26956",
+      "url": "https://arxiv.org/abs/2612.26956",
+      "title": "Hodge Modules, Decomposition Theorem, and Moduli of Curves",
+      "abstract": "We consider the decomposition theorem, at the level of Hodge modules, for forgetful morphisms between moduli stacks of marked stable curves. We use a version of the decomposition theorem for stacks established recently by Davison, which follows from work of Achar and Bernstein--Lunts on equivariant Hodge modules. For all of the forgetful morphisms for genus zero marked stable curves, and for the one- and two-point forgetful morphisms for marked stable curves in any genus, we describe all the data arising in the decomposition theorem, such as supports, local systems, multiplicities, and shifts. More generally, we do the same for one-point forgetful morphisms between Hassett spaces in any genus. Our last result is that for forgetful morphisms for marked stable curves, every stable-graph boundary stratum in the moduli space occurs as a support in the decomposition theorem for a suitable forgetful morphism that forgets sufficiently many markings. Our results have some overlap with the recent work of Zhang regarding the decomposition theorem at the level of constructible complexes, although our techniques differ.",
+      "authors": [
+        "Shend Zhjeqi"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.26845",
+      "url": "https://arxiv.org/abs/2612.26845",
+      "title": "Bivariant Chow groups of algebraic stacks",
+      "abstract": "We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. Using Kresch's Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincaré duality for smooth targets stratified by global quotients. We compare four bivariant Chow theories, whose test morphisms are, respectively, arbitrary morphisms from stacks stratified by global quotients, representable morphisms from such stacks, morphisms from algebraic spaces, and morphisms from schemes. We show that the first two theories and the last two theories coincide. When the target can be covered by projective morphisms from a global quotient, all four theories coincide. This includes quotient stacks, or moduli stacks of vector bundles on prestable curves.",
+      "authors": [
+        "Alessio Cela",
+        "Aitor Iribar López"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.26722",
+      "url": "https://arxiv.org/abs/2612.26722",
+      "title": "Lorentzian polynomials from tautological intersections on moduli spaces of curves",
+      "abstract": "We prove that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on $\\overline{\\mathcal{M}}_{g,n}$ are Lorentzian. Transferring degree one unit at a time between any two classes gives a log-concave sequence of intersection numbers, which we call a Tautological seesaw. We also prove the balancing conjecture of Liu and Xu and determine exactly which mixed intersections vanish. For $ψ$- and $κ$-classes, a nonzero generating polynomial is strictly Lorentzian if and only if $g\\ne1$ or $n=1$. For the Tautological seesaw on $\\overline{\\mathcal{M}}_{g,1}$ starting at $ψ_1^{2g-2}λ_g$, we prove a central limit theorem for the distribution obtained by normalizing its terms. We conjecture that the largest term reached after a prime number of steps is asymptotic to the unrestricted maximum as $g\\to\\infty$. We prove that this conjecture is equivalent to the estimate $q-p=o(\\sqrt p)$ for consecutive primes $p<q$ as $p\\to\\infty$.",
+      "authors": [
+        "Baran Hashemi"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG",
+        "math.CO"
+      ]
+    },
+    {
+      "id": "2612.26560",
+      "url": "https://arxiv.org/abs/2612.26560",
+      "title": "Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples",
+      "abstract": "Kuznetsov conjectured that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We determine the exact validity threshold of this conjecture on the quintic del Pezzo threefold $V_5$. Using Kuznetsov's correspondence between charge-$n$ instanton bundles on $V_5$ and congruence classes of symmetric nets of quadrics $γ\\in A \\otimes S^2 H^*$ satisfying fiberwise injectivity and $\\operatorname{rk}(\\widehatγ) = 4n+2$, we first prove that every singular symmetric net satisfies $\\operatorname{rk}(\\widehatγ) \\neq 22$ when $n = 5$ and $\\operatorname{rk}(\\widehatγ) \\neq 26$ when $n = 6$. Combined with the Bürgin--Draisma null-cone criterion for $n \\le 4$, this establishes Kuznetsov's conjecture on $V_5$ for all charges $n \\le 6$. We then disprove the conjecture at charge $n = 7$ by constructing an explicit $4$-dimensional family of pairwise non-isomorphic charge-$7$ instanton bundles $E_Z$, parameterized by reduced $4$-point divisors $Z$ on the $\\operatorname{SL}_2(\\mathbf{C})$-invariant conic $C \\subset \\mathbf{P}^2$, such that $E_Z|_L \\cong \\mathcal{O}_L(1) \\oplus \\mathcal{O}_L(-1)$ for every line $L \\in \\mathbf{P}^2 \\setminus Z$ and $E_Z|_L \\cong \\mathcal{O}_L(2) \\oplus \\mathcal{O}_L(-2)$ for $L \\in Z$. Furthermore, every $[E_Z]$ is a smooth, unobstructed point of the expected dimension $25$ in the moduli space $MI_7(V_5)$ and deforms to instanton bundles whose general line is non-jumping. Thus $n = 7$ is the minimal counterexample charge on $V_5$.",
+      "authors": [
+        "Qi Sun"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.26214",
+      "url": "https://arxiv.org/abs/2612.26214",
+      "title": "Twisted Beauville-Voisin class is Beauville-Voisin",
+      "abstract": "We prove that for every complex projective K3 surface $X$ and every Brauer class $α$, the twisted Beauville-Voisin class constructed in Chen-Li-Zhang-Zhang equals the classical Beauville-Voisin class of $X$ in $\\text{CH}_0(X)_{\\mathbb{Q}}$. The proof uses elementary modifications of stable twisted bundles and Chow relations for isotropic divisors to show that the discriminant of a suitable bundle is a multiple of the classical class. As a consequence, the twisted and ordinary Shen-Yin-Zhao filtrations agree on $\\text{CH}_0(X)_{\\mathbb{Q}}$ for smooth projective Bridgeland moduli spaces $M$ of stable $α$-twisted objects.",
+      "authors": [
+        "Shenxu Li",
+        "Zhiyuan Li"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.25799",
+      "url": "https://arxiv.org/abs/2612.25799",
+      "title": "Functorial divisor rules and moduli of polarised varieties",
+      "abstract": "We study the problem of canonically choosing effective divisors from the geometry of a polarised variety, with the aim of constructing moduli morphisms and compactifications. We introduce functorial divisor rules, which assign effective divisors compatibly with families, allowing us to transform certain classes of polarised varieties into stable minimal models. Such rules induce morphisms to projective moduli spaces and, under suitable hypotheses, yield projective compactifications of the source moduli spaces. A general mechanism for producing these divisors is provided by cokernels of generically invertible morphisms of reflexive sheaves. We develop this approach using sheaves of principal parts and jet evaluation, including for varieties and pairs with klt singularities. We investigate the associated notion of jet stability and establish numerical, functoriality and reconstruction properties of jet divisors. The resulting moduli morphisms are quasi-finite whenever the source coarse moduli spaces are of finite type. We establish jet stability in a wide range of geometric settings, including infinite series of families of polarised K3 and abelian surfaces, general Fano-polarised Enriques surfaces, and Fano varieties of lines on general smooth cubic fourfolds, obtaining normal projective compactifications of the corresponding jet-stable moduli spaces. Further examples involving singular Calabi--Yau varieties, Fano varieties and toric varieties illustrate the scope of the construction.",
+      "authors": [
+        "Caucher Birkar"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.25496",
+      "url": "https://arxiv.org/abs/2612.25496",
+      "title": "A candidate for a new tautological relation on $\\overline{\\mathcal{M}}_{4,27}$ in Chow",
+      "abstract": "Let $\\mathsf{Q}$ be the relation in the cohomological tautological ring $\\mathsf{RH}^*(\\overline{\\mathcal{M}}_{2,14})$ constructed in arXiv:2611.17536, which lies outside the space of 3-spin relations and is expected to be nonzero in Chow. We glue $\\mathsf{Q}$ to the pullback of $\\mathsf{Q}$ to $\\overline{\\mathcal{M}}_{2,15}$ to obtain a class $\\mathsf{QQ}$ of codimension 19 on $\\overline{\\mathcal{M}}_{4,27}$. We prove that $\\mathsf{QQ}$ is a cohomological relation which lies outside the space of 3-spin relations. Assuming the Bloch-Beilinson conjecture, we prove that $\\mathsf{QQ}$ is a relation in Chow, whether or not $\\mathsf{Q}$ is. We end with a discussion of the role of AI in this work and of the importance of new foundational infrastructure for the study of the moduli of curves.",
+      "authors": [
+        "Bochao Kong"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.25340",
+      "url": "https://arxiv.org/abs/2612.25340",
+      "title": "Revisiting supersymmetric localization for refined Vafa--Witten invariants",
+      "abstract": "We revisit the computation of refined Vafa--Witten invariants of toric surfaces by supersymmetric localization of the five-dimensional $\\mathcal{N}=1^*$ gauge theory on $S\\times \\mathbb{S}^1_{\\boldsymbolβ}$. We reformulate the residue prescription and sign rule for gauge group $U(2)$ as a standard Jeffrey--Kirwan residue. For even first Chern class, the Jeffrey--Kirwan prescription includes, in addition to the residues at the origin, the residue of the zero-flux integrand at a mass-dependent pole. This term removes all dependence on the $Ω$-background parameters, and recovers the generating function of refined, rational invariants. We test the prescription on $\\mathbb{P}^2$, on the Hirzebruch surfaces $\\mathbb{F}_0$ and $\\mathbb{F}_1$ and on the del Pezzo surface ${\\rm dP}_2$, in various chambers. We generalize the Jeffrey--Kirwan prescription to $\\mathcal N=1^*$ gauge theory with gauge group $U(3)$, and check that it reproduces the known rank 3 refined Vafa--Witten invariants on $\\mathbb{P}^2$. For $c_1\\equiv 0 \\mod 3$, it is crucial to include residues at the intersections of the mass-dependent pole and instanton poles. Along the way we derive a Zamolodchikov-type recursion for the instanton partition function of the five-dimensional $\\mathcal N=1^*$ theory with gauge group $U(3)$. Finally, we relate the residues to the torus-fixed points of the moduli spaces of sheaves, and conversely, reconstruct the fixed points, including a non-isolated family on $\\mathbb{F}_1$, from the residues alone.",
+      "authors": [
+        "Osama Khlaif",
+        "Boris Pioline",
+        "Alessandro Tanzini"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "hep-th",
+        "math.AG",
+        "math.DG"
+      ]
+    },
     {
       "id": "2612.25064",
       "url": "https://arxiv.org/abs/2612.25064",
@@ -48,22 +197,8 @@
       "published": "2026-12-15",
       "updated": "2026-12-15",
       "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.24173",
-      "url": "https://arxiv.org/abs/2612.24173",
-      "title": "Equivariant $K$-Theoretic Gromov-Witten Positivity for Complete Flags",
-      "abstract": "Let $X = G/B$ be a complex complete flag variety and $T \\subset B$ a maximal torus in a Borel subgroup. We prove Kumar's positivity conjecture for the Schubert structure constants of the product on $QK_T(X)$. To prove this, we express each coefficient(up to sign) $(-1)^{|J|}[x^J]N_{uv}^{w,d}$ of these structure constants as the Euler characteristic of a boundary ideal sheaf $\\mathcal{O}_Y(-Δ)$ on a smooth proper Deligne--Mumford stack $Y$, and show the cohomology groups vanish outside the top degree.",
-      "authors": [
-        "Likai Yang"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "categories": [
         "math.AG",
-        "math.KT"
+        "math.NT"
       ]
     },
     {
@@ -76,7 +211,7 @@
         "Ken Kuwata"
       ],
       "published": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "categories": [
         "math.AG",
         "hep-th"
@@ -362,67 +497,6 @@
       ],
       "published": "2026-12-11",
       "updated": "2026-12-11",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.17021",
-      "url": "https://arxiv.org/abs/2612.17021",
-      "title": "Eisenstein sheaves, Hall categories, and Canonical bases",
-      "abstract": "For a smooth projective curve X, we study the stacks of coherent sheaves on X, automorphic forms induced by Eisenstein series, and quantum algebraic structures that are encoded by Hall products. We give a construction of Hall categories of curves, and construct a categorification of spherical Hall algebras of curves. We show that Lusztig sheaves, which are simple constituents of Laumon's Eisenstein sheaves, form a canonical basis of spherical Hall algebra. We study the microlocal behavior of Lusztig sheaves via Donaldson-Thomas theory. We prove the miraculousity of stacks of coherent sheaves, as byproducts, we describe an Alvis-Curtis-type duality and categorical trace of Frobenius of character sheaves for Lie algebras.",
-      "authors": [
-        "Jiangfan Yuan"
-      ],
-      "published": "2026-12-10",
-      "updated": "2026-12-10",
-      "categories": [
-        "math.AG",
-        "math.RT"
-      ]
-    },
-    {
-      "id": "2612.16798",
-      "url": "https://arxiv.org/abs/2612.16798",
-      "title": "Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: Dipole energy, $\\mathrm{SL}_4$-monodromy, direct moment estimates, and conditional square-root cancellation",
-      "abstract": "We study short linearly twisted Kloosterman sums $S_{a,b}(I;q)$ on intervals $I=(N,N+H]$ across prime, prime-power, and composite moduli $q$. Unconditionally, we break the Pólya--Vinogradov barrier for all prime powers $q=p^e$ ($e\\ge 3$, $p\\ge 2$) with exponent at most $9/20$, and---via a three-regime non-coprime $q$-van der Corput method for all $1\\le H<q$---for every $q$ with a divisor $q'\\in[q^δ,q^{1/2-δ}]$ divisible by the cube-full radical of $q$ (yielding $q^{5/12+\\varepsilon}$ at $q'\\asymp q^{1/3}$). A greedy dichotomy and tiny-cofactor transfer reduce the uniform barrier break across all $q\\ge 1$, $1\\le H\\le q$ exclusively to primes $p$, prime squares $p^2$, and balanced semiprimes $p_1p_2$. Modulo $p^2$, we prove singular-curve excision, parameter-free $L^2$ dipole energy, log-free Hensel dual-tail closure, and Newton--hyperbola/Farey carry reductions. For $p_1p_2$, we establish dual-tail closure, zero-loss Burgess--CRT, and zero-deficit $Γ_0(p_1)$ Kuznetsov reductions with spectral-unitarity and Voronoi obstructions. Modulo $p$, we establish $\\mathrm{SL}_4$ and $S_4$ monodromy for dipole sheaves, exact all-length $L^2/L^4$ dipole identities with sharp $3$-subinterval splitting, an elementary $7$-orbit formula for four-fold Kloosterman correlations giving uniform fourth moments, explicit fixed-$b$ fourth moments with square-root cancellation for $H\\ge p^{3/4}$, bilinear Kowalski--Michel--Sawin barrier breaks at $H=p^{1/2}$, all-order $2r$-th joint moments, weighted hyperbolic--linear large sieves, subcritical savings, and Artin--Schreier/Bohr/KMS obstructions. We also prove unconditional Kuznetsov spectral moduli averages (via Kim--Sarnak $7/64$) and quantify their impact on distribution level and Maynard--Tao prime gaps. Conditionally on three explicit pointwise critical-scale hypotheses, we resolve Hooley's hypothesis $R^*$.",
-      "authors": [
-        "Hamed Ebadi"
-      ],
-      "published": "2026-12-10",
-      "updated": "2026-12-14",
-      "categories": [
-        "math.NT",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.16486",
-      "url": "https://arxiv.org/abs/2612.16486",
-      "title": "Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories",
-      "abstract": "In this paper we study the $\\mathbb{Q}$-structure of the Fukaya category of a compact symplectic manifold constructed by Lagrangian Floer theory. Roughly speaking, our main theorem asserts that the absolute Galois group of $\\mathbb{Q}$ acts on the Fukaya category, preserving all the structures and symmetries (for example the cyclic symmetry), and that the open-closed and closed-open maps are invariant under this Galois action. More precisely, we work with finitely many objects defined over a finite extension of $\\mathbb{Q}$. This is related to the $\\mathbb{Q}$-structures in mirror symmetry: if homological mirror symmetry holds over $\\mathbb{Q}$, then the mirror map sends the transcendental $\\mathbb{Q}$-structure of the cohomology on one side to the algebraic $\\mathbb{Q}$-structure of the Hodge cohomology on the mirror side. The key notion is the field of definition of a bounding cochain, which is the mirror counterpart of the field of definition of an algebraic subvariety. For toric manifolds the Galois action can be computed, and we obtain many nontrivial examples. As an application we show, for example, that a Lagrangian torus in the complex projective space with nonvanishing Floer cohomology is automatically monotone. For the proof of our main theorem we need to carry out the construction of our previous joint work with Abouzaid, Oh, Ohta and Ono using smooth simplicial cycles instead of de Rham cohomology, and for this purpose we have to overcome various technical difficulties. The AI system Claude (Anthropic) was used in the completion of this paper.",
-      "authors": [
-        "Kenji Fukaya"
-      ],
-      "published": "2026-12-10",
-      "updated": "2026-12-10",
-      "categories": [
-        "math.SG",
-        "math.AG",
-        "math.DG"
-      ]
-    },
-    {
-      "id": "2612.16413",
-      "url": "https://arxiv.org/abs/2612.16413",
-      "title": "Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms",
-      "abstract": "We study partition functions involving intersection numbers of a multiplicative class $Θ$ and Chern characters of the tautological bundles and the tangent bundle on Hilbert schemes of points on surfaces. On $\\mathbb{C}^2$, the complete partition function and its even and odd specializations determine one another by explicit invertible changes of variables involving Bernoulli and Genocchi numbers. For $Θ=1$, the free energy of the odd partition function is an explicit quadratic form. For $Θ=c$ or $c_x$, we propose a generalization of Okounkov's conjecture, predicting that correlators involving both tautological and tangent Chern characters are multiple $q$-zeta values. We prove this conjecture for surfaces with numerically trivial canonical divisor and thereby prove Qin's conjecture. For arbitrary surfaces, we prove that the connected correlators are quasimodular when exactly one or two of the tangent Chern characters are odd, while they vanish when three or more are odd.",
-      "authors": [
-        "Zhi-Lan Wang",
-        "Jian Zhou"
-      ],
-      "published": "2026-12-10",
-      "updated": "2026-12-15",
       "categories": [
         "math.AG"
       ]
