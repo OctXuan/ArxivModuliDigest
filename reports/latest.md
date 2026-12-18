@@ -1,6 +1,36 @@
-# arXiv 代数几何模空间周报 (2026-12-11 至 2026-12-17)
+# arXiv 代数几何模空间周报 (2026-12-12 至 2026-12-18)
 
-共找到 **32** 篇候选论文。
+共找到 **34** 篇候选论文。
+
+## [The rational cohomology of A_4 and A_5](https://arxiv.org/abs/2612.28902)
+- **日期：** 2026-12-17  |  **相关度：** 2  |  **分类：** math.AG, math.NT
+- **作者：** Caleb Ji, Sam Payne
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5).
+
+## [Elliptic GKLO homomorphism: unshifted case](https://arxiv.org/abs/2612.28636)
+- **日期：** 2026-12-17  |  **相关度：** 3  |  **分类：** math.QA, math.AG, math.RT
+- **作者：** Artem Kalmykov
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** In this paper, we introduce a homomorphism from the elliptic quantum group of a simple Lie algebra to the algebra of difference operators, an elliptic version of the Gerasimov-Kharchev-Lebedev-Oblezin map for Yangians and quantum affine algebras. We relate its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on bundles on elliptic curves.
+
+## [Non-Gorenstein singularities of the smoothable component of the Hilbert scheme](https://arxiv.org/abs/2612.28277)
+- **日期：** 2026-12-17  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Maciej Gałązka, Mateusz Michałek
+- **匹配主题：** hilbert scheme
+- **概述（原摘要节选）：** We prove that the smoothable component of the Hilbert scheme of finte subschemes of an affine space may have non-Gorenstein singularities.
+
+## [A Direct Construction of Spinor-Valued Measures on Supermoduli with Ramond Punctures](https://arxiv.org/abs/2612.28049)
+- **日期：** 2026-12-17  |  **相关度：** 7  |  **分类：** math.AG
+- **作者：** Nadia Ott
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** Let $\mathfrak{M}$ be supermoduli space of genus $g$ super Riemann surfaces with $2r$ Ramond punctures, where $r \geq 2$. We give a short construction (Theorem 3.1) of a family $μ_{f,t_0,t_1}$ of $\mathrm{Spin}(10)$-invariant global sections of $ω_{\mathcal{H}} \otimes \mathcal{E}$, where $\mathcal{H}$ is an étale cover of $\mathfrak{M} \times \overline{\mathfrak{M}}$ and $\mathcal{E}$ is a vector bundle on $\mathcal{H}$ with a $\mathrm{Spin}(10)$-action.
+
+## [From Hermitian Line Bundle Connections to Elliptic Curves via Closed Curves](https://arxiv.org/abs/2612.27618)
+- **日期：** 2026-12-16  |  **相关度：** 2  |  **分类：** math.DG, math.AG, math.CV
+- **作者：** Leonardo A. Cano G
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We study a geometrically inspired map $Ψ_c$ from the space of $U(1)$-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve $c$. By analyzing the interplay between the curvature of the connection and the topology of the curve, we establish a sharp dichotomy between the homologically trivial and non-trivial regimes.
 
 ## [Integrability and quantization of decorated quiver varieties](https://arxiv.org/abs/2612.27025)
 - **日期：** 2026-12-16  |  **相关度：** 1  |  **分类：** math.SG, math.AG, math.RT
@@ -31,6 +61,12 @@
 - **作者：** Baran Hashemi
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** We prove that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on $\overline{\mathcal{M}}_{g,n}$ are Lorentzian. Transferring degree one unit at a time between any two classes gives a log-concave sequence of intersection numbers, which we call a Tautological seesaw.
+
+## [Belyi maps with bounded ramification and universal curves](https://arxiv.org/abs/2612.27302)
+- **日期：** 2026-12-16  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Federico Buonerba
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We prove that every smooth projective connected curve over $\overline{\mathbb{Q}}$ admits a Belyi map with ramification indices in $\{1,2,3,4,6\}$, answering a question of Bogomolov and Tschinkel. For a curve defined over a number field $K$, we construct a Belyi map over $K$ with index three above $0$ and $1$ and indices in $\{1,2,3,4,12\}$ above $\infty$.
 
 ## [Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples](https://arxiv.org/abs/2612.26560)
 - **日期：** 2026-12-16  |  **相关度：** 2  |  **分类：** math.AG
@@ -169,30 +205,6 @@
 - **作者：** Yong Li, Shanzhong Sun, Ke Zhang, Zhengyu Zong
 - **匹配主题：** gromov-witten
 - **概述（原摘要节选）：** We present a resurgence analysis of the refined topological-string free energy for the resolved conifold in the Nekrasov-Shatashvili (NS) limit, incorporating a conjectural parameter $x$, based on Écalle's resurgence theory. Following the framework introduced by Alim, Hollands and Tulli to relate formal free energies with analytic functions, we derive the Borel sum with parameter $x$.
-
-## [The complete Gromov-Witten partition function of $S^6$](https://arxiv.org/abs/2612.19457)
-- **日期：** 2026-12-11  |  **相关度：** 3  |  **分类：** math.AG, hep-th, math.CV
-- **作者：** Jim Bryan, Felix Thimm
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alpöge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems.
-
-## [Betti abelianization for closed surfaces](https://arxiv.org/abs/2612.19268)
-- **日期：** 2026-12-11  |  **相关度：** 3  |  **分类：** math.GT, math.AG, math.DS
-- **作者：** Johannes Horn, Martin Möller, Eugen Rogozinnikov
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** Betti abelianization for local systems is an analogue of the spectral correspondence for Higgs bundles. It depends on the choice of a spectral network and provides $\mathbb{C}^\times$-coordinates for moduli spaces of local systems.
-
-## [Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras](https://arxiv.org/abs/2612.18123)
-- **日期：** 2026-12-11  |  **相关度：** 2  |  **分类：** math.RT, math.AG, math.QA
-- **作者：** Viktor Alekseev, Jianqi Liu
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** In this paper, we prove that the sheaves of coinvariants of ordinary modules over the simple affine vertex operator algebra (VOA) $L_k(\mathfrak g)$ at admissible level $k$ form vector bundles over the moduli space $\overline{\mathscr M}_{1,n}$ of stable genus-one curves with $n$ marked points. The coherence of these sheaves follows from propagation of vacua and the quasi-lisse property of $L_k(\mathfrak g)$.
-
-## [The moduli of curves is stably rational for $g\leq 10$](https://arxiv.org/abs/2612.18104)
-- **日期：** 2026-12-11  |  **相关度：** 7  |  **分类：** math.AG
-- **作者：** Ángel David Ríos Ortiz
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\leq10$, extending the theorem of Kollár and Schreyer for $g\leq6$.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

@@ -1,11 +1,88 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-17T17:56:22.890722+00:00",
+  "generated_at": "2026-12-18T17:43:49.736092+00:00",
   "period": {
-    "start": "2026-12-11",
-    "end": "2026-12-17"
+    "start": "2026-12-12",
+    "end": "2026-12-18"
   },
   "papers": [
+    {
+      "id": "2612.28902",
+      "url": "https://arxiv.org/abs/2612.28902",
+      "title": "The rational cohomology of A_4 and A_5",
+      "abstract": "We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan.",
+      "authors": [
+        "Caleb Ji",
+        "Sam Payne"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "categories": [
+        "math.AG",
+        "math.NT"
+      ]
+    },
+    {
+      "id": "2612.28636",
+      "url": "https://arxiv.org/abs/2612.28636",
+      "title": "Elliptic GKLO homomorphism: unshifted case",
+      "abstract": "In this paper, we introduce a homomorphism from the elliptic quantum group of a simple Lie algebra to the algebra of difference operators, an elliptic version of the Gerasimov-Kharchev-Lebedev-Oblezin map for Yangians and quantum affine algebras. We relate its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on bundles on elliptic curves.",
+      "authors": [
+        "Artem Kalmykov"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "categories": [
+        "math.QA",
+        "math.AG",
+        "math.RT"
+      ]
+    },
+    {
+      "id": "2612.28277",
+      "url": "https://arxiv.org/abs/2612.28277",
+      "title": "Non-Gorenstein singularities of the smoothable component of the Hilbert scheme",
+      "abstract": "We prove that the smoothable component of the Hilbert scheme of finte subschemes of an affine space may have non-Gorenstein singularities.",
+      "authors": [
+        "Maciej Gałązka",
+        "Mateusz Michałek"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.28049",
+      "url": "https://arxiv.org/abs/2612.28049",
+      "title": "A Direct Construction of Spinor-Valued Measures on Supermoduli with Ramond Punctures",
+      "abstract": "Let $\\mathfrak{M}$ be supermoduli space of genus $g$ super Riemann surfaces with $2r$ Ramond punctures, where $r \\geq 2$. We give a short construction (Theorem 3.1) of a family $μ_{f,t_0,t_1}$ of $\\mathrm{Spin}(10)$-invariant global sections of $ω_{\\mathcal{H}} \\otimes \\mathcal{E}$, where $\\mathcal{H}$ is an étale cover of $\\mathfrak{M} \\times \\overline{\\mathfrak{M}}$ and $\\mathcal{E}$ is a vector bundle on $\\mathcal{H}$ with a $\\mathrm{Spin}(10)$-action. The construction uses the super Mumford isomorphism, the super period map, and the natural pairing on its target. For a particular choice of parameters, we recover (Theorem 3.2) the measure recently constructed by Donagi (arXiv:2612.13909). In the appendix, we prove that the measure constructed by Donagi and Ott (arXiv:2410.12912) extends to a finite étale cover of the quasi-diagonal.",
+      "authors": [
+        "Nadia Ott"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.27618",
+      "url": "https://arxiv.org/abs/2612.27618",
+      "title": "From Hermitian Line Bundle Connections to Elliptic Curves via Closed Curves",
+      "abstract": "We study a geometrically inspired map $Ψ_c$ from the space of $U(1)$-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve $c$. By analyzing the interplay between the curvature of the connection and the topology of the curve, we establish a sharp dichotomy between the homologically trivial and non-trivial regimes. Specifically, we prove that while the holonomy exhibits strict rigidity when $c$ is null-homologous, non-trivial homology classes introduce topological degrees of freedom governed by flat holonomy cocycles, enabling a systematic exploration of the moduli space. Explicit computations in the genus-one case illustrate how connection data reconstructs complex structures and captures modular behavior.",
+      "authors": [
+        "Leonardo A. Cano G"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.DG",
+        "math.AG",
+        "math.CV"
+      ]
+    },
     {
       "id": "2612.27025",
       "url": "https://arxiv.org/abs/2612.27025",
@@ -78,6 +155,20 @@
       "categories": [
         "math.AG",
         "math.CO"
+      ]
+    },
+    {
+      "id": "2612.27302",
+      "url": "https://arxiv.org/abs/2612.27302",
+      "title": "Belyi maps with bounded ramification and universal curves",
+      "abstract": "We prove that every smooth projective connected curve over $\\overline{\\mathbb{Q}}$ admits a Belyi map with ramification indices in $\\{1,2,3,4,6\\}$, answering a question of Bogomolov and Tschinkel. For a curve defined over a number field $K$, we construct a Belyi map over $K$ with index three above $0$ and $1$ and indices in $\\{1,2,3,4,12\\}$ above $\\infty$. In either construction we may send a prescribed finite set of closed points to $\\infty$ with arbitrary ramification indices, retaining the bounds elsewhere. We may also restrict the composition factors of the arithmetic and geometric monodromy groups and their sheet stabilizers to $\\mathbb{Z}/2\\mathbb{Z}$, $\\mathbb{Z}/3\\mathbb{Z}$ and $A_n$ for $n\\ge5$. Bogomolov and Tschinkel asked whether there exists a curve $S/\\overline{\\mathbb{Q}}$ such that every curve over $\\overline{\\mathbb{Q}}$ is dominated by a connected finite étale cover of $S$. They conjectured that $C_6: b^2=z^6-1$ is such a universal curve. We prove their conjecture and show that every curve of genus at least two admitting a Galois map to the projective line is universal. We construct a tower of Hurwitz curves over $\\mathbb{Q}$. For every abelian variety over a number field, the Jacobians of all sufficiently high levels contain it as an isogeny factor over that field. Every number field $F$ is the field of moduli of a Hurwitz curve with a pointed model over $F$. For every smooth projective variety $X$ over a number field and every prime $\\ell$, the étale cohomology $H^*_{\\mathrm{\\acute{e}t}}(X_{\\overline{\\mathbb{Q}}},\\mathbb{Q}_\\ell)$ embeds Galois-equivariantly, before semisimplification, in the space of representative class functions on the profinite $(2,3,7)$ triangle group. We also give applications to modular symbols, the Tate and Hodge conjectures, $p$-curvature and Galois semisimplicity.",
+      "authors": [
+        "Federico Buonerba"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "categories": [
+        "math.AG"
       ]
     },
     {
@@ -211,7 +302,7 @@
         "Ken Kuwata"
       ],
       "published": "2026-12-15",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "categories": [
         "math.AG",
         "hep-th"
@@ -432,72 +523,6 @@
       "updated": "2026-12-12",
       "categories": [
         "math-ph",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.19457",
-      "url": "https://arxiv.org/abs/2612.19457",
-      "title": "The complete Gromov-Witten partition function of $S^6$",
-      "abstract": "Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alpöge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems. The associated genus $g$ potential function $F_{Y}^{g}$ depends on five parameters $q_{0},q_{1},Q_{1},Q_{2},Q_{3}$, and we provide an explicit formula for $F_{Y}^{g}$ and the associated partition function $Z_{Y}=\\exp\\left(\\sum_{g=0}^{\\infty}F_{Y}^{g}λ^{2g-2}\\right)$ in terms of modular forms. Namely, we prove that $$ Z_{Y}=\\frac{η(q_{0}^{3})}{η(q_{0})^{3}}\\cdot\\frac{η(q_{1}^{4})}{η(q_{1}^{2})η(q_{1})^{2}}\\cdot\\prod_{\\mathbf{\\underline{d}}>\\mathbf{\\underline{0}}}\\prod_{k\\in\\mathbb{Z}}\\left(1-p^{k}Q^{\\mathbf{\\underline{d}}}\\right)^{-c(||\\mathbf{\\underline{d}}||,k)} $$ where $p=e^{iλ}$, $Q^{\\mathbf{\\underline{d}}}=Q_{1}^{d_{1}}Q_{2}^{d_{2}}Q_{3}^{d_{3}}$, $η(q)$ is the Dedekind eta function, $||\\mathbf{\\underline{d}}||$ is a natural quadratic form, and $c(a,k)$ are the coefficients of an explicit ratio of theta functions. The potential functions $F^{g}_{Y}$ for $g\\geq 2$ only depend on $Q_{1},Q_{2},Q_{3}$ and (after including the constant term) are meromorphic Siegel modular forms of genus 2 and weight $2g-2$. This is the first complete explicit computation of the Gromov-Witten partition function of a compact $c_{1}=0$ threefold whose theory is nontrivial outside genus one.",
-      "authors": [
-        "Jim Bryan",
-        "Felix Thimm"
-      ],
-      "published": "2026-12-11",
-      "updated": "2026-12-11",
-      "categories": [
-        "math.AG",
-        "hep-th",
-        "math.CV"
-      ]
-    },
-    {
-      "id": "2612.19268",
-      "url": "https://arxiv.org/abs/2612.19268",
-      "title": "Betti abelianization for closed surfaces",
-      "abstract": "Betti abelianization for local systems is an analogue of the spectral correspondence for Higgs bundles. It depends on the choice of a spectral network and provides $\\mathbb{C}^\\times$-coordinates for moduli spaces of local systems. In the case of discrete spectral networks (non-)abelianization was introduced by Gaiotto, Moore and Neitzke. For closed Riemann surfaces the spectral network is generically dense and abelianization requires dynamical-systems techniques. Our main result establishes a biholomorphic abelianization map on the open subset of uniformly hyperbolic $\\mathrm{SL}(2,\\mathbb{C})$-local systems. We moreover show that upon varying the spectral network the abelianization maps are transformed by wall-crossing automorphisms.",
-      "authors": [
-        "Johannes Horn",
-        "Martin Möller",
-        "Eugen Rogozinnikov"
-      ],
-      "published": "2026-12-11",
-      "updated": "2026-12-11",
-      "categories": [
-        "math.GT",
-        "math.AG",
-        "math.DS"
-      ]
-    },
-    {
-      "id": "2612.18123",
-      "url": "https://arxiv.org/abs/2612.18123",
-      "title": "Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras",
-      "abstract": "In this paper, we prove that the sheaves of coinvariants of ordinary modules over the simple affine vertex operator algebra (VOA) $L_k(\\mathfrak g)$ at admissible level $k$ form vector bundles over the moduli space $\\overline{\\mathscr M}_{1,n}$ of stable genus-one curves with $n$ marked points. The coherence of these sheaves follows from propagation of vacua and the quasi-lisse property of $L_k(\\mathfrak g)$. To obtain the local freeness of these sheaves, we also prove that $L_k(\\mathfrak g)$ satisfies the strong identity condition of Damiolini-Gibney-Krashen. For this condition, we use a more general characterization of this condition together with properties of Harish-Chandra bimodules for $\\mathfrak g$. In particular, at nonintegral admissible levels, $L_k(\\mathfrak g)$ gives a new class of irrational and non-$C_2$-cofinite VOAs that satisfy the strong identity condition, in addition to the Heisenberg VOAs and the $βγ$ system. As a consequence, all irreducible $\\N$-gradable $L_k(\\mathfrak g)$-modules, including the non-ordinary ones, are generalized Verma modules associated to their respective bottom-degree $A(L_k(\\mathfrak g))$-modules.",
-      "authors": [
-        "Viktor Alekseev",
-        "Jianqi Liu"
-      ],
-      "published": "2026-12-11",
-      "updated": "2026-12-11",
-      "categories": [
-        "math.RT",
-        "math.AG",
-        "math.QA"
-      ]
-    },
-    {
-      "id": "2612.18104",
-      "url": "https://arxiv.org/abs/2612.18104",
-      "title": "The moduli of curves is stably rational for $g\\leq 10$",
-      "abstract": "We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\\leq10$, extending the theorem of Kollár and Schreyer for $g\\leq6$.",
-      "authors": [
-        "Ángel David Ríos Ortiz"
-      ],
-      "published": "2026-12-11",
-      "updated": "2026-12-11",
-      "categories": [
         "math.AG"
       ]
     }
