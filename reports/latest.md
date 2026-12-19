@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-12-12 至 2026-12-18)
+# arXiv 代数几何模空间周报 (2026-12-13 至 2026-12-19)
 
-共找到 **34** 篇候选论文。
+共找到 **32** 篇候选论文。
 
 ## [The rational cohomology of A_4 and A_5](https://arxiv.org/abs/2612.28902)
 - **日期：** 2026-12-17  |  **相关度：** 2  |  **分类：** math.AG, math.NT
@@ -193,18 +193,6 @@
 - **作者：** Yunfeng Jiang, Hsian-Hua Tseng
 - **匹配主题：** moduli, moduli space, moduli spaces, moduli stack
 - **概述（原摘要节选）：** We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \cite{J1}.
-
-## [Rational surfaces in Verra fourfolds and their associated K3 surfaces](https://arxiv.org/abs/2612.19960)
-- **日期：** 2026-12-12  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Giovanni Staglianò
-- **匹配主题：** moduli, moduli space, hilbert scheme
-- **概述（原摘要节选）：** Two plane linear systems and a section of their tensor product determine a rational surface in the cone over $\mathbb{P}^2\times\mathbb{P}^2$. We use these data to construct families of Verra fourfolds containing such surfaces as rational sections of a quadric fibration, together with the corresponding components of the Hilbert scheme.
-
-## [Resurgence Analysis of NS Free Energy for Resolved Conifold](https://arxiv.org/abs/2612.19743)
-- **日期：** 2026-12-12  |  **相关度：** 1  |  **分类：** math-ph, math.AG
-- **作者：** Yong Li, Shanzhong Sun, Ke Zhang, Zhengyu Zong
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** We present a resurgence analysis of the refined topological-string free energy for the resolved conifold in the Nekrasov-Shatashvili (NS) limit, incorporating a conjectural parameter $x$, based on Écalle's resurgence theory. Following the framework introduced by Alim, Hollands and Tulli to relate formal free energies with analytic functions, we derive the Borel sum with parameter $x$.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
