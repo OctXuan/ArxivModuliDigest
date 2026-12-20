@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-12-13 至 2026-12-19)
+# arXiv 代数几何模空间周报 (2026-12-14 至 2026-12-20)
 
-共找到 **32** 篇候选论文。
+共找到 **27** 篇候选论文。
 
 ## [The rational cohomology of A_4 and A_5](https://arxiv.org/abs/2612.28902)
 - **日期：** 2026-12-17  |  **相关度：** 2  |  **分类：** math.AG, math.NT
@@ -163,36 +163,6 @@
 - **作者：** Stephen Pietromonaco
 - **匹配主题：** gromov-witten
 - **概述（原摘要节选）：** We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $π: X_{\text{Ban}} \to \mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $φ_{0,1} - E_{2}φ_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice.
-
-## [The geometric P=W conjecture for reductive groups](https://arxiv.org/abs/2612.20976)
-- **日期：** 2026-12-13  |  **相关度：** 3  |  **分类：** math.AG, math.AT, math.RT, math.SG
-- **作者：** Pengfei Huang, Tao Su
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** The nonabelian Hodge correspondence identifies a moduli space of Higgs bundles with a character variety. The geometric $P=W$ conjecture asks how the character variety remembers the Hitchin map at infinity.
-
-## [Hurwitz moduli varieties parameterizing covers of an algebraic curve with a fixed monodromy group](https://arxiv.org/abs/2612.20717)
-- **日期：** 2026-12-13  |  **相关度：** 6  |  **分类：** math.AG
-- **作者：** Vassil Kanev
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** Given a smooth, projective curve $Y$, an integer $n \in \mathbb{N}$ and a transitive subgroup of the symmetric group $G\subset S_d$, we study smooth, proper families, parameterized by algebraic varieties, of $d$-sheeted covers of $Y$, branched in $n$ points, whose monodromy group equals $G$. If the centralizer of $G$ in $S_d$ is trivial we prove that the Hurwitz space, parameterizing equivalence classes of covers of this type, is a fine moduli variety and construct…
-
-## [Quiver representations on K3 surfaces](https://arxiv.org/abs/2612.20680)
-- **日期：** 2026-12-13  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Junyu Meng
-- **匹配主题：** moduli, moduli space, hilbert scheme
-- **概述（原摘要节选）：** We study families of representations of the $m$-Kronecker quiver of dimension vector $(2,3)$ on four series of primitively polarized K3 surfaces $(S,h)$, of genera $g_{\mathrm A}=6m-12$, $g_{\mathrm B}=6m-8$, $g_{\mathrm C}=6m-3$, and $g_{\mathrm D}=6m+1$ for $m\ge3$. This gives rise to embeddings of these four series of K3 surfaces into the Kronecker quiver moduli space $X_m$ when $\mathrm{Pic}(S)=\mathbb{Z}.h$ and $m\ge3$ in Series A, $m\ge4$ in Series B and C, or $m\ge8$…
-
-## [On the Cox ring of the Horikawa surfaces](https://arxiv.org/abs/2612.20679)
-- **日期：** 2026-12-13  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Roberto Pignatelli
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We study the Cox ring of the canonical models of the Horikawa surfaces. We consider Horikawa's stratification of their moduli spaces in terms of the geometric genus and of the image of the canonical map.
-
-## [Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces](https://arxiv.org/abs/2612.20337)
-- **日期：** 2026-12-13  |  **相关度：** 13  |  **分类：** math.AG
-- **作者：** Yunfeng Jiang, Hsian-Hua Tseng
-- **匹配主题：** moduli, moduli space, moduli spaces, moduli stack
-- **概述（原摘要节选）：** We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \cite{J1}.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

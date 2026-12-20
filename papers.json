@@ -1,9 +1,9 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-19T17:07:49.149145+00:00",
+  "generated_at": "2026-12-20T17:21:19.402462+00:00",
   "period": {
-    "start": "2026-12-13",
-    "end": "2026-12-19"
+    "start": "2026-12-14",
+    "end": "2026-12-20"
   },
   "papers": [
     {
@@ -417,81 +417,6 @@
       "categories": [
         "math.AG",
         "math.SG"
-      ]
-    },
-    {
-      "id": "2612.20976",
-      "url": "https://arxiv.org/abs/2612.20976",
-      "title": "The geometric P=W conjecture for reductive groups",
-      "abstract": "The nonabelian Hodge correspondence identifies a moduli space of Higgs bundles with a character variety. The geometric $P=W$ conjecture asks how the character variety remembers the Hitchin map at infinity. We prove a corrected form of the conjecture for connected complex reductive groups on compact connected Riemann surfaces, with or without punctures. At the punctures we prescribe conjugacy-class closures with compatible, intrinsically generic semisimple parts and arbitrary Jordan types. For corresponding connected components $U_{\\mathrm D}$ and $U_{\\mathrm B}$ of the normalized Dolbeault and Betti moduli spaces, we construct a homotopy commutative square at infinity. The bottom map is a homotopy equivalence from the dual boundary complex of $U_{\\mathrm B}$ to the link at infinity of the affinization $Z$ of $U_{\\mathrm D}$. If $d = \\dim_{\\mathbb C} U_{\\mathrm B} > 0$, then $d = 2\\dim_{\\mathbb C} Z$ and both targets are homotopy equivalent to $S^{d-1}/Γ$ for a finite subgroup $Γ\\subset \\mathrm U(d/2)$. For closed curves we may take $Γ= 1$. On the three-punctured sphere the adjoint group of $\\mathrm{Sp}_{4a+2}$ gives a dual boundary complex of homotopy type $\\mathbb{RP}^{4a-1}$ for each $a \\ge 1$. Parallel transport on successively finer graphs recovers the limiting Hitchin coefficients from the growth of regular functions on the affine variety $U_{\\mathrm B}$. A torus around a boundary crossing computes the degree of the comparison. For punctured curves, periods and convexity give a homeomorphism from the dual complex of a log Calabi--Yau compactification to the link of a graded cone. Local residue conditions determine the finite quotient structure of the cone.",
-      "authors": [
-        "Pengfei Huang",
-        "Tao Su"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "categories": [
-        "math.AG",
-        "math.AT",
-        "math.RT",
-        "math.SG"
-      ]
-    },
-    {
-      "id": "2612.20717",
-      "url": "https://arxiv.org/abs/2612.20717",
-      "title": "Hurwitz moduli varieties parameterizing covers of an algebraic curve with a fixed monodromy group",
-      "abstract": "Given a smooth, projective curve $Y$, an integer $n \\in \\mathbb{N}$ and a transitive subgroup of the symmetric group $G\\subset S_d$, we study smooth, proper families, parameterized by algebraic varieties, of $d$-sheeted covers of $Y$, branched in $n$ points, whose monodromy group equals $G$. If the centralizer of $G$ in $S_d$ is trivial we prove that the Hurwitz space, parameterizing equivalence classes of covers of this type, is a fine moduli variety and construct explicitly the universal family. If the centralizer is not trivial we prove that the Hurwitz space is a coarse moduli variety. We study the case when $G = W$ is a Weyl group of an irreducible root system $R$, acting on a $W$-orbit of a fundamental weight of $R$ and more generally when $W$ is a finite, irreducible Coxeter group acting on a $W$-orbit of maximal parabolic subgroups. We determine in these cases when is the Hurwitz space a fine moduli variety. We use classical tools of algebraic topology and of complex algebraic geometry.",
-      "authors": [
-        "Vassil Kanev"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.20680",
-      "url": "https://arxiv.org/abs/2612.20680",
-      "title": "Quiver representations on K3 surfaces",
-      "abstract": "We study families of representations of the $m$-Kronecker quiver of dimension vector $(2,3)$ on four series of primitively polarized K3 surfaces $(S,h)$, of genera $g_{\\mathrm A}=6m-12$, $g_{\\mathrm B}=6m-8$, $g_{\\mathrm C}=6m-3$, and $g_{\\mathrm D}=6m+1$ for $m\\ge3$. This gives rise to embeddings of these four series of K3 surfaces into the Kronecker quiver moduli space $X_m$ when $\\mathrm{Pic}(S)=\\mathbb{Z}.h$ and $m\\ge3$ in Series A, $m\\ge4$ in Series B and C, or $m\\ge8$ in Series D. Then we show that for $m$ big enough, all four series of K3 surfaces can actually be embedded into the sixfold $X_3$ and thus into the Hilbert scheme of length-3 subschemes of $\\mathbb{P}^2$. For the endpoint $m=3$ of Series A, B and C, we directly construct projective models of general polarized K3 surfaces of genera $g=6,10,15$ inside the sixfold $X_3$. In particular, this implies that the moduli space $\\mathscr M_{15}$ is unirational and O'Grady's generalized Franchetta conjecture holds for $g=15$. Finally, we compare the embedded K3 surfaces with Mukai's constructions in genera $6,10,12,16$ and remark on the genera $18$ and $21$ cases.",
-      "authors": [
-        "Junyu Meng"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.20679",
-      "url": "https://arxiv.org/abs/2612.20679",
-      "title": "On the Cox ring of the Horikawa surfaces",
-      "abstract": "We study the Cox ring of the canonical models of the Horikawa surfaces. We consider Horikawa's stratification of their moduli spaces in terms of the geometric genus and of the image of the canonical map. For most of these strata we compute the Cox ring of the very general surface in each of them, proving that it is a Mori dream space. In contrast, we find infinitely many strata such that the general Horikawa surface in each of them is not a Mori dream space.",
-      "authors": [
-        "Roberto Pignatelli"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.20337",
-      "url": "https://arxiv.org/abs/2612.20337",
-      "title": "Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces",
-      "abstract": "We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \\cite{J1}.",
-      "authors": [
-        "Yunfeng Jiang",
-        "Hsian-Hua Tseng"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "categories": [
-        "math.AG"
       ]
     }
   ]
