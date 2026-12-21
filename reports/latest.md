@@ -1,6 +1,36 @@
-# arXiv 代数几何模空间周报 (2026-12-14 至 2026-12-20)
+# arXiv 代数几何模空间周报 (2026-12-15 至 2026-12-21)
 
-共找到 **27** 篇候选论文。
+共找到 **25** 篇候选论文。
+
+## [Finiteness of logarithmic Hitchin systems of fixed dimension](https://arxiv.org/abs/2612.31252)
+- **日期：** 2026-12-18  |  **相关度：** 2  |  **分类：** math.AG, math-ph
+- **作者：** Victor Alekseev
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** A Hitchin system is a symplectic leaf of the moduli space of logarithmic $G$-Higgs pairs on a pointed curve, together with its Hitchin map. We ask how many leaves of dimension $2r$ occur, up to isomorphism, over all classical groups $G$ and all nilpotent residues.
+
+## [Automorphisms and Torelli theorems for Hilbert squares and cubes](https://arxiv.org/abs/2612.31212)
+- **日期：** 2026-12-18  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Supravat Sarkar
+- **匹配主题：** hilbert scheme
+- **概述（原摘要节选）：** For a smooth projective variety $X$ of dimension $\geq 3$ and a positive integer $n$, the Hilbert scheme of points $X^{[n]}$ is a smooth projective variety if and only if $n\leq 3$. We show that in this case any automorphism of $X^{[n]}$ preserves the big diagonal.
+
+## [Spinor measures and the geometry of odd moduli](https://arxiv.org/abs/2612.31187)
+- **日期：** 2026-12-18  |  **相关度：** 8  |  **分类：** math.AG, hep-th
+- **作者：** Mauricio Corrêa, Ron Donagi, Simone Noja
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We study how the geometry of odd moduli governs the structure of the spinor-valued measure on supermoduli spaces with Ramond punctures. By relating infinitesimal periods to multiplication of sections on spin curves, we determine the charge sectors that occur and their generic orders of vanishing in the odd directions.
+
+## [On some non-basic moduli spaces of $p$-adic Shtukas](https://arxiv.org/abs/2612.31087)
+- **日期：** 2026-12-18  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Junwei Wu
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** For $[b], [b'] \in B(G)$, we study the non-empty Newton stratum $\Gr_{G,\le μ,b}^{[b']}$ in the $\Bpdr$-affine Grassmannian under the Hodge-Newton decomposable condition. We show that this non-basic Newton stratum $\Gr_{G,\le μ,b}^{[b']}$ is a parabolic induction.
+
+## [Equivariant vector bundles with and without moduli](https://arxiv.org/abs/2612.30692)
+- **日期：** 2026-12-18  |  **相关度：** 6  |  **分类：** math.AG
+- **作者：** Laurent Manivel, André Hirschowitz
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We classify equivariant vector bundles on $\mathbf{P}^n$ of rank at most $\binom{n}{3}$, and show that up to twists by line bundles, there are only finitely many. We also construct several families of non-isomorphic indecomposable equivariant bundles of rank $r_n=O(n^4)$.
 
 ## [The rational cohomology of A_4 and A_5](https://arxiv.org/abs/2612.28902)
 - **日期：** 2026-12-17  |  **相关度：** 2  |  **分类：** math.AG, math.NT
@@ -121,48 +151,6 @@
 - **作者：** Masao Jinzenji, Ken Kuwata
 - **匹配主题：** gromov-witten
 - **概述（原摘要节选）：** In this paper, we explain the background idea of how to find the elliptic virtual structure constants in the degree $1$ case. Then we test whether this idea is applicable to the construction of $g=2, d=1$ virtual structure constants of projective hypersurfaces.
-
-## [Picard-Fuchs Ideals from Mirror Symmetry: An Algorithm for Multiparameter Calabi-Yau Threefolds](https://arxiv.org/abs/2612.23426)
-- **日期：** 2026-12-14  |  **相关度：** 2  |  **分类：** hep-th, math-ph, math.AG
-- **作者：** Sören Kotlewski, Michael Stepniczka
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** The Picard-Fuchs ideal is central to the study of Calabi-Yau manifolds, as its solutions are the periods, which govern the geometry of the complex structure moduli space. In type IIB string compactifications on Calabi-Yau threefolds, the periods determine the dynamics of the vector multiplets of the four-dimensional $\mathcal{N}=2$ effective supergravity theory.
-
-## [An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants](https://arxiv.org/abs/2612.22837)
-- **日期：** 2026-12-14  |  **相关度：** 3  |  **分类：** math.AG, math-ph
-- **作者：** Xiaobo Liu, Chongyu Wang
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.
-
-## [Tropically counting planar elliptic curves with fixed skeleton](https://arxiv.org/abs/2612.22717)
-- **日期：** 2026-12-14  |  **相关度：** 4  |  **分类：** math.AG, math.CO
-- **作者：** Alessio Cela, Erin Dawson, Hannah Markwig
-- **匹配主题：** moduli, moduli space, stable map, stable maps
-- **概述（原摘要节选）：** Building on the Cela-Koyama correspondence theorem, we establish a correspondence between algebraic and tropical counts of genus-one maps to toric varieties of any dimension, with the source curve fixed together with any chosen subset of its markings. We apply this correspondence to compute the resulting enumerative invariants of $\mathbb{P}^2$ when the complex structure and two marked points on the source curve are fixed.
-
-## [K-moduli for linear systems on Fano varieties](https://arxiv.org/abs/2612.22329)
-- **日期：** 2026-12-14  |  **相关度：** 7  |  **分类：** math.AG, math.DG
-- **作者：** Hamid Abban, Masafumi Hattori
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** This article develops a K-moduli theory for log Fano pairs equipped with weighted linear systems. To do this, we first introduce a mixed $δ$-invariant which yields a K-stability theory for linear systems.
-
-## [Spectral and cameral data for U(p,q)-Higgs bundles via central gerbe extensions](https://arxiv.org/abs/2612.22022)
-- **日期：** 2026-12-14  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Alexander Früh, Ana Peón-Nieto
-- **匹配主题：** moduli, moduli space, moduli stack
-- **概述（原摘要节选）：** We introduce central gerbe extensions as a tool for studying the Hitchin fibration on the moduli space of $\mathrm{U}(p,q)$-Higgs bundles over a smooth projective curve of genus $g>1$. We show that for $p>q$ the regular locus is a central extension of gerbes.
-
-## [The Chow Ring of $\mathcal R_6$](https://arxiv.org/abs/2612.21938)
-- **日期：** 2026-12-14  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Bogdan Carasca, Riccardo Redigolo
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** In recent years the moduli space $\mathcal R_g$ parametrising smooth Prym curves of genus $g$ has been an object of significant attention. The range $g\leq 6$, and particularly the case of $\mathcal R_6$, has been especially useful due to the fact that the Prym map $\mathcal P:\mathcal R_g\rightarrow\mathcal A_{g-1}$ is dominant, in fact, for $g=6$, generically finite.
-
-## [Gromov-Witten Theory of the Banana Manifold in Base Degree One](https://arxiv.org/abs/2612.21474)
-- **日期：** 2026-12-14  |  **相关度：** 3  |  **分类：** math.AG, math.SG
-- **作者：** Stephen Pietromonaco
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $π: X_{\text{Ban}} \to \mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $φ_{0,1} - E_{2}φ_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

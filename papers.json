@@ -1,11 +1,86 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-20T17:21:19.402462+00:00",
+  "generated_at": "2026-12-21T21:04:58.239093+00:00",
   "period": {
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-15",
+    "end": "2026-12-21"
   },
   "papers": [
+    {
+      "id": "2612.31252",
+      "url": "https://arxiv.org/abs/2612.31252",
+      "title": "Finiteness of logarithmic Hitchin systems of fixed dimension",
+      "abstract": "A Hitchin system is a symplectic leaf of the moduli space of logarithmic $G$-Higgs pairs on a pointed curve, together with its Hitchin map. We ask how many leaves of dimension $2r$ occur, up to isomorphism, over all classical groups $G$ and all nilpotent residues. We prove that on a fixed pointed curve there are finitely many such varieties, except for $SL(n)$ in genus $g \\ge 1$, where each leaf is an abelian cover of one of finitely many varieties. The proof rests on a necessary condition for the existence of a stable pair on $\\mathbb{P}^1$, which extends a condition of Crawley-Boevey to all classical groups and all bundles of degree $0$. The bounds are explicit: a stable pair with $G\\subset GL(n)$ whose leaf has dimension $2r>0$ has $n \\le 40r+721$, $g\\le r+1$, and at most $2n+4r$ poles. Every other leaf is assembled from stable pairs for smaller groups. Leaves of dimension zero are the exception: they occur for infinitely many groups. Their residue data lie in $37$ sporadic cases and seven infinite families, and every datum of one family is realized.",
+      "authors": [
+        "Victor Alekseev"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "categories": [
+        "math.AG",
+        "math-ph"
+      ]
+    },
+    {
+      "id": "2612.31212",
+      "url": "https://arxiv.org/abs/2612.31212",
+      "title": "Automorphisms and Torelli theorems for Hilbert squares and cubes",
+      "abstract": "For a smooth projective variety $X$ of dimension $\\geq 3$ and a positive integer $n$, the Hilbert scheme of points $X^{[n]}$ is a smooth projective variety if and only if $n\\leq 3$. We show that in this case any automorphism of $X^{[n]}$ preserves the big diagonal. Using this we show that any automorphism of $X^{[n]}$ is natural for a large class of varieties $X$. We also obtain a Torelli-type theorem: $X$ can be recovered from $X^{[n]}$ for each $n\\leq 3$. As an intermediate result, we characterize when $X^{[2]}$ is Fano for a threefold $X$, and when $X^{[3]}$ is Fano for any $X$ of dimension $\\geq 3$.",
+      "authors": [
+        "Supravat Sarkar"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.31187",
+      "url": "https://arxiv.org/abs/2612.31187",
+      "title": "Spinor measures and the geometry of odd moduli",
+      "abstract": "We study how the geometry of odd moduli governs the structure of the spinor-valued measure on supermoduli spaces with Ramond punctures. By relating infinitesimal periods to multiplication of sections on spin curves, we determine the charge sectors that occur and their generic orders of vanishing in the odd directions. We also identify the obstruction to spin invariance of the balanced sector. A Lagrangian presentation of the derived period complex establishes the Ward identities for arbitrary Ramond counts, including components with empty good locus. The geometry of the cohomology jump locus is captured by an intrinsic Pfaffian ideal whose tenth power defines the vanishing scheme of the measure. We obtain refined vanishing estimates and prove that, in the absence of Ramond punctures, the measure vanishes identically for opposite spin parities in every genus.",
+      "authors": [
+        "Mauricio Corrêa",
+        "Ron Donagi",
+        "Simone Noja"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "categories": [
+        "math.AG",
+        "hep-th"
+      ]
+    },
+    {
+      "id": "2612.31087",
+      "url": "https://arxiv.org/abs/2612.31087",
+      "title": "On some non-basic moduli spaces of $p$-adic Shtukas",
+      "abstract": "For $[b], [b'] \\in B(G)$, we study the non-empty Newton stratum $\\Gr_{G,\\le μ,b}^{[b']}$ in the $\\Bpdr$-affine Grassmannian under the Hodge-Newton decomposable condition. We show that this non-basic Newton stratum $\\Gr_{G,\\le μ,b}^{[b']}$ is a parabolic induction. From this, we can show a Shtuka analogue of Boyer's trick. As an application, we remove the minuscule condition in \\cite[Theorem 1.1]{Ham} and \\cite[Theorem 4.13]{HI}.",
+      "authors": [
+        "Junwei Wu"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.30692",
+      "url": "https://arxiv.org/abs/2612.30692",
+      "title": "Equivariant vector bundles with and without moduli",
+      "abstract": "We classify equivariant vector bundles on $\\mathbf{P}^n$ of rank at most $\\binom{n}{3}$, and show that up to twists by line bundles, there are only finitely many. We also construct several families of non-isomorphic indecomposable equivariant bundles of rank $r_n=O(n^4)$. Our study relies on the standard description of equivariant bundles as representations of an infinite quiver with relations. We use the theory of quiver representations to construct a large number of either locally rigid equivariant bundles, or families of arbitrarily large complexity.",
+      "authors": [
+        "Laurent Manivel",
+        "André Hirschowitz"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "categories": [
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.28902",
       "url": "https://arxiv.org/abs/2612.28902",
@@ -306,117 +381,6 @@
       "categories": [
         "math.AG",
         "hep-th"
-      ]
-    },
-    {
-      "id": "2612.23426",
-      "url": "https://arxiv.org/abs/2612.23426",
-      "title": "Picard-Fuchs Ideals from Mirror Symmetry: An Algorithm for Multiparameter Calabi-Yau Threefolds",
-      "abstract": "The Picard-Fuchs ideal is central to the study of Calabi-Yau manifolds, as its solutions are the periods, which govern the geometry of the complex structure moduli space. In type IIB string compactifications on Calabi-Yau threefolds, the periods determine the dynamics of the vector multiplets of the four-dimensional $\\mathcal{N}=2$ effective supergravity theory. We study this ideal for families with any number $h^{2,1}$ of complex structure moduli. Assuming mirror symmetry, we prove that it is the annihilator of any nonzero period and has holonomic rank $2(h^{2,1}+1)$. For $h^{2,1} \\geq 2$, we further prove that it has a filtered generating set of $N_2$ operators of order two and a family-dependent number $N_3$ of operators of order three. Our main result is an algorithm, implemented in the Python package toricpf, that computes such sets for $\\mathcal{A}$-hypergeometric Calabi-Yau families and certifies that they are correct and complete. Its input is the fundamental period at large complex structure, given in closed form by the GLSM charges of the mirror. Since toric hypersurfaces fall into this class, we apply the algorithm to all families in the Kreuzer-Skarke list with $h^{2,1} \\leq 6$ and favorable mirror, to a random sample at $h^{2,1}=7$, and one family at $h^{2,1}=8$, certifying all of them for $h^{2,1} \\leq 5$, and 16136 of 16608 at $h^{2,1}=6$. From these, more than 22000 certified ideals, we conjecture that $N_3$ is always $0$ or $h^{2,1}-1$ for such families. We also apply the algorithm to a complete intersection, the five-parameter family of Hulek-Verrill threefolds, whose periods are the maximal cuts of four-loop banana integrals in two dimensions. We prove mirror symmetry for this family, determine a filtered generating set of ten operators of order two, and propose generators for the Picard-Fuchs ideal of Hulek-Verrill manifolds in every dimension.",
-      "authors": [
-        "Sören Kotlewski",
-        "Michael Stepniczka"
-      ],
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "hep-th",
-        "math-ph",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.22837",
-      "url": "https://arxiv.org/abs/2612.22837",
-      "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants",
-      "abstract": "We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.",
-      "authors": [
-        "Xiaobo Liu",
-        "Chongyu Wang"
-      ],
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "math.AG",
-        "math-ph"
-      ]
-    },
-    {
-      "id": "2612.22717",
-      "url": "https://arxiv.org/abs/2612.22717",
-      "title": "Tropically counting planar elliptic curves with fixed skeleton",
-      "abstract": "Building on the Cela-Koyama correspondence theorem, we establish a correspondence between algebraic and tropical counts of genus-one maps to toric varieties of any dimension, with the source curve fixed together with any chosen subset of its markings. We apply this correspondence to compute the resulting enumerative invariants of $\\mathbb{P}^2$ when the complex structure and two marked points on the source curve are fixed. These invariants can be viewed as a generalization of Tevelev degrees. They satisfy a simple recursive formula and can be expressed in terms of invariants previously computed by Vakil, Pandharipande, and Kontsevich, yielding an unexpected relation among these invariants. Our analysis requires a classification of all contributing strata of codimension zero and one in the moduli space of well-spaced tropical stable maps of genus one and fixed degree. Along the way, we also prove that our tropical counts satisfy the local invariance property in the moduli space of well-spaced tropical stable maps of genus one and of fixed degree.",
-      "authors": [
-        "Alessio Cela",
-        "Erin Dawson",
-        "Hannah Markwig"
-      ],
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "math.AG",
-        "math.CO"
-      ]
-    },
-    {
-      "id": "2612.22329",
-      "url": "https://arxiv.org/abs/2612.22329",
-      "title": "K-moduli for linear systems on Fano varieties",
-      "abstract": "This article develops a K-moduli theory for log Fano pairs equipped with weighted linear systems. To do this, we first introduce a mixed $δ$-invariant which yields a K-stability theory for linear systems. After characterizing K-(semi)stability by basis-type divisors, we construct a projective K-moduli space for log Fano pairs with weighted linear systems. Finally, we describe the K-moduli wall crossing for this setting. Furthermore, on a fixed K-polystable Fano variety, we show that the K-stability for a sufficiently small positive weight agrees with the GIT stability for the linear systems.",
-      "authors": [
-        "Hamid Abban",
-        "Masafumi Hattori"
-      ],
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "math.AG",
-        "math.DG"
-      ]
-    },
-    {
-      "id": "2612.22022",
-      "url": "https://arxiv.org/abs/2612.22022",
-      "title": "Spectral and cameral data for U(p,q)-Higgs bundles via central gerbe extensions",
-      "abstract": "We introduce central gerbe extensions as a tool for studying the Hitchin fibration on the moduli space of $\\mathrm{U}(p,q)$-Higgs bundles over a smooth projective curve of genus $g>1$. We show that for $p>q$ the regular locus is a central extension of gerbes. Its centre is governed by the quasi-split group $\\mathrm{U}(q+1,q)$, and its quotient is a relative moduli stack of quasi-parabolic $\\mathrm{PGL}(p-q,\\mathbb{C})$-bundles. This gives a hands-on way to study cameral data in the non-quasi-split case $|p-q|\\geq 2$, where regular centralisers are non-abelian, complementing the general description of Hameister-Morrissey. We also make cameral data explicit in the quasi-split cases $|p-q|<2$. In parallel, we describe spectral data for $\\mathrm{U}(p,q)$ and realise the moduli space birationally as an étale projective bundle. From this we deduce that generic Hitchin fibres are irreducible, and we describe their geometry. As a by-product, we give a new existence proof for stable $\\mathrm{U}(p,q)$-Higgs bundles whenever the Toledo invariant satisfies the Milnor-Wood inequality, including the case of vanishing Toledo invariant.",
-      "authors": [
-        "Alexander Früh",
-        "Ana Peón-Nieto"
-      ],
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.21938",
-      "url": "https://arxiv.org/abs/2612.21938",
-      "title": "The Chow Ring of $\\mathcal R_6$",
-      "abstract": "In recent years the moduli space $\\mathcal R_g$ parametrising smooth Prym curves of genus $g$ has been an object of significant attention. The range $g\\leq 6$, and particularly the case of $\\mathcal R_6$, has been especially useful due to the fact that the Prym map $\\mathcal P:\\mathcal R_g\\rightarrow\\mathcal A_{g-1}$ is dominant, in fact, for $g=6$, generically finite. In this paper, we establish that the Chow ring of $\\mathcal R_6$ is entirely tautological. Doing so will require understanding not only the generic point of each stratum, but the moduli space in its entirety. Finally, we show how our results can be exploited to give generators of the Chow ring of $\\mathcal A_5$.",
-      "authors": [
-        "Bogdan Carasca",
-        "Riccardo Redigolo"
-      ],
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.21474",
-      "url": "https://arxiv.org/abs/2612.21474",
-      "title": "Gromov-Witten Theory of the Banana Manifold in Base Degree One",
-      "abstract": "We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $π: X_{\\text{Ban}} \\to \\mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $φ_{0,1} - E_{2}φ_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice. The proof involves establishing a connection to the open Gromov-Witten invariants (with boundary on a Lagrangian torus) of a local toric model of a neighbourhood of a singular fiber in the threefold. Moreover, in every genus and base degree for which the Gromov-Witten potentials are defined, we prove that they satisfy the elliptic transformation law of a Siegel-Jacobi form for the $E_{8}$ lattice.",
-      "authors": [
-        "Stephen Pietromonaco"
-      ],
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "math.AG",
-        "math.SG"
       ]
     }
   ]
