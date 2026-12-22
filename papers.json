@@ -1,11 +1,171 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-21T21:04:58.239093+00:00",
+  "generated_at": "2026-12-22T19:21:37.213154+00:00",
   "period": {
-    "start": "2026-12-15",
-    "end": "2026-12-21"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
   },
   "papers": [
+    {
+      "id": "2612.35430",
+      "url": "https://arxiv.org/abs/2612.35430",
+      "title": "Bundles with non-reductive structure group and Hitchin-Kobayashi correspondence",
+      "abstract": "We propose a gauge-theoretical approach to the moduli problem of classifying holomorphic principal bundles with a connected complex non-reductive structure group over a compact Kähler manifold and prove a Hitchin-Kobayashi correspondence when the structure group is a parabolic subgroup of a connected reductive group. To do this, we first study holomorphic structures on bundles with a connected complex non-reductive structure group and use this to generalize the Chern-Singer correspondence to this setting. We then consider three different generalizations of the Hermitian Yang-Mills equation, one of which is a particular instance of a general equation introduced by Mundet i Riera. These generalized equations admit novel moment map interpretations, including a symplectic reduction in a non-central orbit and an infinite-dimensional version of the $Ω$-moment maps for non-reductive group actions introduced by Bérczi-Kirwan, and are shown to be equivalent when the structure group of the bundles is a parabolic subgroup of a connected complex reductive group. Using this equivalence, some natural stability conditions are proposed and a Hitchin-Kobayashi correspondence is established by appealing to results of Mundet i Riera and Lübke-Teleman.",
+      "authors": [
+        "Oscar García-Prada",
+        "Diego Ruiz-Cases"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.DG",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.35394",
+      "url": "https://arxiv.org/abs/2612.35394",
+      "title": "Fourier-Mukai Realizations of Walls on Twisted Surfaces",
+      "abstract": "Let $S$ be a smooth projective minimal complex surface of Kodaira dimension zero, $α$ a Brauer class on $S$ and $v$ a numerical class of positive square for the negative Euler pairing. We study moduli spaces of Bridgeland semistable objects on an actual $v$-wall in the distinguished component. At a generic point of the wall, after an arbitrarily small deformation along it, a Fourier--Mukai equivalence followed by a shift identifies the moduli stack of fixed phase, whenever nonempty, with one on the vertical wall of a possibly twisted surface. In Picard number one we assume that the wall lattice contains a nonzero isotropic class. The closed points of the good moduli space correspond to Uhlenbeck equivalence classes of slope-semistable twisted sheaves on the partner. For Enriques and bielliptic surfaces the partner can be taken to be $(S,α)$ itself. In the bielliptic case we construct a group of autoequivalences under which the line of the twisted point class has a dense orbit in the real quadric of isotropic lines. For untwisted bielliptic surfaces of non-cyclic type the twisted relative Jacobian also gives such a realization at certain intersections of walls.",
+      "authors": [
+        "Howard Nuer",
+        "Tuomas Tajakka",
+        "Sofia Tirabassi"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.35369",
+      "url": "https://arxiv.org/abs/2612.35369",
+      "title": "Projectivity of Bridgeland Moduli Spaces on Twisted Varieties",
+      "abstract": "Let $X$ be a smooth projective complex variety, $α$ a Brauer class on $X$ and $σ$ a Bridgeland stability condition on the bounded derived category of $α$-twisted coherent sheaves. We give a criterion for the projectivity of the good moduli spaces of $σ$-semistable objects of fixed numerical class and phase. More precisely, assume that $σ$ satisfies the support property with respect to the full numerical Grothendieck group and that, for some classical generator $G$, the dimension of $\\Hom(G,E)$ is bounded by a constant multiple of the mass of $E$ for all $E$. We prove that the Bayer--Macrì class on each nonempty such moduli space of nonzero class is ample. As a consequence we obtain projectivity throughout every connected component containing a stability condition constructed by Z.~Li. We make no primitivity or genericity assumption. In particular, our result applies at intersections of walls.",
+      "authors": [
+        "Howard Nuer",
+        "Tuomas Tajakka",
+        "Sofia Tirabassi"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.35358",
+      "url": "https://arxiv.org/abs/2612.35358",
+      "title": "The Noether--Lefschetz conjecture and effective cones of orthogonal modular varieties",
+      "abstract": "For the moduli space $\\mathcal{F}_{2d}$ of quasi-polarized K3 surfaces of degree $2d$, we prove that the Noether--Lefschetz (NL) cone is strictly contained in the effective cone for all $d\\geq 183$ and many smaller values of $d$. More generally, for the orthogonal modular variety $\\mathcal{F}_Λ=\\mathcal{D}_Λ/Γ$ associated with an even lattice $Λ$ of signature $(2,n)$ with $n\\geq 3$ that splits off two hyperbolic planes, these two cones differ whenever $n$ or the discriminant of $Λ$ is sufficiently large. Moreover, for the even unimodular lattice $\\mathrm{II}_{2,8r+2}$ of signature $(2,8r+2)$, we prove that they coincide if and only if $r\\leq 3$.",
+      "authors": [
+        "Shi He"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.35179",
+      "url": "https://arxiv.org/abs/2612.35179",
+      "title": "Positivity in equivariant quantum $K$-theory of $G/P$",
+      "abstract": "We prove a positivity result for the structure constants in products of Schubert classes in the torus-equivariant quantum $K$-theory of a generalized flag manifold $G/P$. The proof uses a variant of the Kawamata--Viehweg vanishing theorem applied to a divisor on a resolution of a Gromov-Witten subvariety of the Kontsevich moduli space. This divisor is the sum of the boundary divisor that separates the third marked point from the other two marked points and the pullback of a hyperplane class via the third evaluation map. The key step is to show that the resulting divisor is big and nef and that the pair consisting of the ambient space and the support of the divisor is log canonical. By Kato's \"quantum=affine\" theorem, this result also implies a positivity theorem for the structure constants in the Pontryagin product of Schubert classes in the equivariant $K$-homology of the affine Grassmannian, proving a conjecture of Kumar.",
+      "authors": [
+        "Anders S. Buch",
+        "Pierre-Emmanuel Chaput",
+        "Leonardo C. Mihalcea",
+        "Nicolas Perrin"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.34947",
+      "url": "https://arxiv.org/abs/2612.34947",
+      "title": "Lorentzian polynomiality and a local limit theorem for super intersection numbers",
+      "abstract": "Hashemi~\\cite{H} proved that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on the moduli space of stable curves are Lorentzian, thereby settling the balancing conjecture of Liu and Xu. We generalize Hashemi's work to super intersection numbers and prove the corresponding balancing inequalities.",
+      "authors": [
+        "Xuanyu Huang",
+        "Kefeng Liu",
+        "Hao Xu",
+        "Yanhui Zhi"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AG",
+        "math-ph",
+        "math.DG"
+      ]
+    },
+    {
+      "id": "2612.34627",
+      "url": "https://arxiv.org/abs/2612.34627",
+      "title": "Topology of the moduli spaces $M_{\\ell}(S^n)$ and $\\overline{M}_{\\ell}(S^n)$",
+      "abstract": "Let $M_\\ell(S^n)$ be the space of $\\ell$ distinct labeled points on $S^n$ modulo the full Möbius group. For $n\\le\\ell-2$ it is a rank-truncated slice of the positive semidefinite (PSD) cone minus a union of exposed faces, hence contractible in the stable range $n\\ge\\ell-2$; for $n=\\ell-3$ its rational $H^*_c$ is $Q^{(\\ell-2)!}$ in degree $\\ell-3$ and $Q$ in top degree. For the $S_\\ell$-action we build a symmetric Deligne--Mumford-type quartet compactification $\\overline{M}_\\ell(S^n)$ from four-point Möbius invariants, contractible in the stable range, with boundary covered by products of smaller ones and the nerve of the space of phylogenetic trees; so the middle group is the sign-twisted Whitehouse module. Balanced configurations give Euler characteristics of all permutation-fixed loci; we also find those of constant-span strata and the cohomology for $n=\\ell-4$, without Poincaré duality (no rational fundamental class need exist). For $n<\\ell-2$, $H^*(\\overline{M}_\\ell(S^n);Q)$ is governed by the spaces $K_{n,d}$ of trace-one PSD forms of rank $\\le n$, whose cohomology rings and $O(d)$-action we find. For $n\\equiv2,3\\pmod4$ we find it for all $\\ell$ as an $S_{\\ell-1}$-module via rooted forests decorated by Gram classes of $K_{n,d}$; an implicit exponential generating function gives all Betti numbers; each degree is a free FI-module, finitely generated iff $n$ is odd. For $n\\equiv3\\pmod4$ the Gram classes are exactly those vanishing on the boundary and span a square-zero ideal. For $n\\equiv0\\pmod4$ the same series gives the Betti numbers; for even $n$ forgetful pullbacks of Gram classes generate the ring. For $n\\equiv1\\pmod4$ we reduce to an injectivity claim verified in a range. For $n=3$ we find the ring for $\\ell\\le13$, prove rational formality, and compute $H^*_c(M_8(S^3);Q)$ as an $S_8$-module.",
+      "authors": [
+        "Boris Botvinnik",
+        "Alexander I. Suciu"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AT",
+        "math.AG",
+        "math.CO",
+        "math.DG"
+      ]
+    },
+    {
+      "id": "2612.33188",
+      "url": "https://arxiv.org/abs/2612.33188",
+      "title": "Moduli spaces of semistable sheaves on primitive symplectic surfaces",
+      "abstract": "A primitive symplectic surface is a compact surface $Σ$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves. In this paper, we study moduli spaces of Gieseker semistable sheaves on a projective such $Σ$ and show that, under suitable numerical conditions, their normalisations are primitive symplectic varieties (PSVs), i.e. the singular analogues of hyperkähler manifolds. The main idea of the proof is to compare various moduli spaces via the minimal resolution $π: S\\toΣ$: indeed, each such normalisation is the contraction of a moduli space of twisted semistable perverse coherent sheaves on $S$, which is a hyperkähler manifold of $\\mathrm{K3}^{[n]}$-type.",
+      "authors": [
+        "Filippo Papallo"
+      ],
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.33046",
+      "url": "https://arxiv.org/abs/2612.33046",
+      "title": "Boomerangs, elliptic curves and del Pezzo surfaces",
+      "abstract": "We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections. They also parameterise what we call boomerangs: filtrations of the zero object in $D^b\\mathrm{Coh}(C)$ with semistable factors of ascending phase. Our main result relates moduli spaces of boomerangs with certain fixed numerical types to complements of embeddings of $C$ as an anti-canonical divisor in a del Pezzo surface.",
+      "authors": [
+        "Pierrick Bousseau",
+        "Tom Bridgeland",
+        "Luca Giovenzana"
+      ],
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.31896",
+      "url": "https://arxiv.org/abs/2612.31896",
+      "title": "Geometry from B-model categorical enumerative invariants",
+      "abstract": "Let $\\widetilde{M}$ be a miniversal moduli space of pairs $(X,Ω)$ consisting of a simply connected smooth projective Calabi-Yau threefold and a nowhere-vanishing holomorphic volume form on it. Following Witten's interpretation of Bershadsky-Cecotti-Ooguri-Vafa's holomorphic anomaly equation, Costello conjectured that the generating function of categorical enumerative invariants is a projectively flat section of a certain Fock bundle over $\\widetilde{M}$. In this paper, we prove Costello's conjecture. A similar consideration using holomorphic polarizations yields a canonical quantization of $\\widetilde{M}$ in the sense of Kontsevich-Soibelman. Finally, we consider the moduli space $\\mathcal{P}$ of extended Calabi-Yau structures consisting of triples $(X,Ω,s)$ where $s$ is a splitting of the Hodge filtration. The space $\\mathcal{P}$ forms a principal $G$-bundle over $\\widetilde{M}$, whose geometry provides a natural framework to study the holomorphic anomaly equation and the finite generation property of Yamaguchi-Yau.",
+      "authors": [
+        "Junwu Tu"
+      ],
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "categories": [
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.31252",
       "url": "https://arxiv.org/abs/2612.31252",
@@ -249,13 +409,13 @@
     {
       "id": "2612.26560",
       "url": "https://arxiv.org/abs/2612.26560",
-      "title": "Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples",
-      "abstract": "Kuznetsov conjectured that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We determine the exact validity threshold of this conjecture on the quintic del Pezzo threefold $V_5$. Using Kuznetsov's correspondence between charge-$n$ instanton bundles on $V_5$ and congruence classes of symmetric nets of quadrics $γ\\in A \\otimes S^2 H^*$ satisfying fiberwise injectivity and $\\operatorname{rk}(\\widehatγ) = 4n+2$, we first prove that every singular symmetric net satisfies $\\operatorname{rk}(\\widehatγ) \\neq 22$ when $n = 5$ and $\\operatorname{rk}(\\widehatγ) \\neq 26$ when $n = 6$. Combined with the Bürgin--Draisma null-cone criterion for $n \\le 4$, this establishes Kuznetsov's conjecture on $V_5$ for all charges $n \\le 6$. We then disprove the conjecture at charge $n = 7$ by constructing an explicit $4$-dimensional family of pairwise non-isomorphic charge-$7$ instanton bundles $E_Z$, parameterized by reduced $4$-point divisors $Z$ on the $\\operatorname{SL}_2(\\mathbf{C})$-invariant conic $C \\subset \\mathbf{P}^2$, such that $E_Z|_L \\cong \\mathcal{O}_L(1) \\oplus \\mathcal{O}_L(-1)$ for every line $L \\in \\mathbf{P}^2 \\setminus Z$ and $E_Z|_L \\cong \\mathcal{O}_L(2) \\oplus \\mathcal{O}_L(-2)$ for $L \\in Z$. Furthermore, every $[E_Z]$ is a smooth, unobstructed point of the expected dimension $25$ in the moduli space $MI_7(V_5)$ and deforms to instanton bundles whose general line is non-jumping. Thus $n = 7$ is the minimal counterexample charge on $V_5$.",
+      "title": "Kuznetsov's conjecture on jumping lines for $V_5$: minimal counterexample charge and families of counterexamples",
+      "abstract": "Kuznetsov's conjecture predicts that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We show that the minimal counterexample charge on the quintic del Pezzo threefold $V_5$ is $7$: the conjecture holds for all charges $2 \\le n \\le 6$ and fails at charge $7$. The nonexistence of counterexamples in charges $5$ and $6$ follows from two rank gaps for singular symmetric nets of quadrics: the associated skew-symmetric lift $\\widehatγ$ cannot have rank $22$ or $26$, respectively. Together with Kuznetsov's semistability result and the Bürgin-Draisma null-cone criterion, these rank gaps yield the lower bound. At charge $7$, we construct an explicit $4$-dimensional family of pairwise non-isomorphic instanton bundles $E_Z$, parameterized by reduced degree-$4$ divisors $Z$ on the invariant conic $C$ in the plane of lines on $V_5$. For every line $L$ whose parameter point lies outside $Z$, we have $E_Z|_L \\cong \\mathcal{O}_L(1) \\oplus \\mathcal{O}_L(-1)$, whereas for the four lines parameterized by $Z$ we have $E_Z|_L \\cong \\mathcal{O}_L(2) \\oplus \\mathcal{O}_L(-2)$. The instanton moduli space is smooth of dimension $25$ at every $[E_Z]$, with $\\operatorname{Ext}^2(E_Z,E_Z)=0$, and each $E_Z$ deforms to instanton bundles trivial on a general line. We also determine the jumping orders of $E_Z$ on smooth conics: the closure of the smooth jumping-conic locus in $\\mathbf{P}^4$ is an explicit irreducible quartic hypersurface, and the smooth $2$-jumping conics are parameterized by a projective line with three points removed.",
       "authors": [
         "Qi Sun"
       ],
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "categories": [
         "math.AG"
       ]
@@ -287,100 +447,6 @@
       "updated": "2026-12-16",
       "categories": [
         "math.AG"
-      ]
-    },
-    {
-      "id": "2612.25496",
-      "url": "https://arxiv.org/abs/2612.25496",
-      "title": "A candidate for a new tautological relation on $\\overline{\\mathcal{M}}_{4,27}$ in Chow",
-      "abstract": "Let $\\mathsf{Q}$ be the relation in the cohomological tautological ring $\\mathsf{RH}^*(\\overline{\\mathcal{M}}_{2,14})$ constructed in arXiv:2611.17536, which lies outside the space of 3-spin relations and is expected to be nonzero in Chow. We glue $\\mathsf{Q}$ to the pullback of $\\mathsf{Q}$ to $\\overline{\\mathcal{M}}_{2,15}$ to obtain a class $\\mathsf{QQ}$ of codimension 19 on $\\overline{\\mathcal{M}}_{4,27}$. We prove that $\\mathsf{QQ}$ is a cohomological relation which lies outside the space of 3-spin relations. Assuming the Bloch-Beilinson conjecture, we prove that $\\mathsf{QQ}$ is a relation in Chow, whether or not $\\mathsf{Q}$ is. We end with a discussion of the role of AI in this work and of the importance of new foundational infrastructure for the study of the moduli of curves.",
-      "authors": [
-        "Bochao Kong"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.25340",
-      "url": "https://arxiv.org/abs/2612.25340",
-      "title": "Revisiting supersymmetric localization for refined Vafa--Witten invariants",
-      "abstract": "We revisit the computation of refined Vafa--Witten invariants of toric surfaces by supersymmetric localization of the five-dimensional $\\mathcal{N}=1^*$ gauge theory on $S\\times \\mathbb{S}^1_{\\boldsymbolβ}$. We reformulate the residue prescription and sign rule for gauge group $U(2)$ as a standard Jeffrey--Kirwan residue. For even first Chern class, the Jeffrey--Kirwan prescription includes, in addition to the residues at the origin, the residue of the zero-flux integrand at a mass-dependent pole. This term removes all dependence on the $Ω$-background parameters, and recovers the generating function of refined, rational invariants. We test the prescription on $\\mathbb{P}^2$, on the Hirzebruch surfaces $\\mathbb{F}_0$ and $\\mathbb{F}_1$ and on the del Pezzo surface ${\\rm dP}_2$, in various chambers. We generalize the Jeffrey--Kirwan prescription to $\\mathcal N=1^*$ gauge theory with gauge group $U(3)$, and check that it reproduces the known rank 3 refined Vafa--Witten invariants on $\\mathbb{P}^2$. For $c_1\\equiv 0 \\mod 3$, it is crucial to include residues at the intersections of the mass-dependent pole and instanton poles. Along the way we derive a Zamolodchikov-type recursion for the instanton partition function of the five-dimensional $\\mathcal N=1^*$ theory with gauge group $U(3)$. Finally, we relate the residues to the torus-fixed points of the moduli spaces of sheaves, and conversely, reconstruct the fixed points, including a non-isolated family on $\\mathbb{F}_1$, from the residues alone.",
-      "authors": [
-        "Osama Khlaif",
-        "Boris Pioline",
-        "Alessandro Tanzini"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "categories": [
-        "hep-th",
-        "math.AG",
-        "math.DG"
-      ]
-    },
-    {
-      "id": "2612.25064",
-      "url": "https://arxiv.org/abs/2612.25064",
-      "title": "Uniform indices and effective Iitaka fibrations",
-      "abstract": "For a complex projective canonical variety $Y$ with $K_Y\\sim0$, we bound in terms of $\\dim Y$ the rank of the rational Hodge substructure generated by the top form on a smooth projective resolution. The induction does not use uniform Iitaka degrees in lower dimensions. Let $f:(X,B)\\to Z$ be a contraction whose geometric generic pair is effective log canonical (lc). Fix a degree-$m$ presentation $K_X+B+m^{-1}\\operatorname{div}ψ=f^*D_Z$ with moduli b-divisor $\\mathbf{M}_f$. We prove that $p\\mathbf{M}_f$ is b-Cartier for some $p>0$ depending only on $m$ and the dimension of a minimal source. If $X$ and $Z$ are projective, then $p\\mathbf{M}_f\\sim0$ whenever $\\mathbf{M}_f$ is numerically trivial or a minimal source is a point. For projective lc pairs with pseudo-effective log canonical divisor and coefficients in a fixed rational set satisfying the descending chain condition (DCC), we prove effective nonvanishing, uniform Iitaka degrees and the DCC for Iitaka volumes in fixed dimension. Over $\\mathbb{C}$ it suffices to bound the dimension of a stratum dominating the Iitaka base on a good divisorial log terminal minimal model. In fixed dimension, with boundary and polarization coefficients in a fixed rational DCC set, we bound the indices of projective semi-log-canonical (slc) log Calabi-Yau pairs and prove Birkar's boundedness conjecture for slc stable minimal models with fixed volume polynomial.",
-      "authors": [
-        "Zhengyu Hu",
-        "Kefeng Liu",
-        "Yang Shen"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.24910",
-      "url": "https://arxiv.org/abs/2612.24910",
-      "title": "Virasoro constraints in orbifold Gromov--Witten theory",
-      "abstract": "We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex. Its residues on tails and bridges give the changes of insertions and the nodal invariants, respectively. We explain how the Hodge grading and the age enter the formula and compute the genus one constant independently by Riemann--Roch on inertia.",
-      "authors": [
-        "Hsian-Hua Tseng"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.24293",
-      "url": "https://arxiv.org/abs/2612.24293",
-      "title": "Beyond Oort's conjecture I: Dimension of moduli of abelian varieties with extra automorphisms",
-      "abstract": "Let $\\mathscr A_g$ be the moduli space of $g$-dimensional principally polarized abelian varieties over $\\overline{\\mathbb F}_p$. Let $V$ be the open locus in $\\mathscr A_g$ where the automorphism group is $\\{\\pm1\\}$. Let $\\mathscr S_g$ be the supersingular locus in $\\mathscr A_g$. We determine the dimensions of $\\mathscr A_g\\setminus V$ and $\\mathscr S_g\\setminus V$ for every $g\\geq2$ and every prime $p$.",
-      "authors": [
-        "Ryosuke Shimada",
-        "Teppei Takamatsu"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "categories": [
-        "math.AG",
-        "math.NT"
-      ]
-    },
-    {
-      "id": "2612.24020",
-      "url": "https://arxiv.org/abs/2612.24020",
-      "title": "Analysis of Diagonal Anomaly and Heuristic Construction of Genus $2$ Degree $1$ Virtual Structure Constants of Projective Hypersurfaces",
-      "abstract": "In this paper, we explain the background idea of how to find the elliptic virtual structure constants in the degree $1$ case. Then we test whether this idea is applicable to the construction of $g=2, d=1$ virtual structure constants of projective hypersurfaces. As a result, we present the residue integral representation of the $g=2, d=1$ virtual structure constants, which are equal to the Gromov-Witten invariants in this case, of projective hypersurfaces.",
-      "authors": [
-        "Masao Jinzenji",
-        "Ken Kuwata"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-17",
-      "categories": [
-        "math.AG",
-        "hep-th"
       ]
     }
   ]

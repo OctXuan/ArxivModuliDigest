@@ -1,6 +1,66 @@
-# arXiv 代数几何模空间周报 (2026-12-15 至 2026-12-21)
+# arXiv 代数几何模空间周报 (2026-12-16 至 2026-12-22)
 
-共找到 **25** 篇候选论文。
+共找到 **29** 篇候选论文。
+
+## [Bundles with non-reductive structure group and Hitchin-Kobayashi correspondence](https://arxiv.org/abs/2612.35430)
+- **日期：** 2026-12-21  |  **相关度：** 1  |  **分类：** math.DG, math.AG
+- **作者：** Oscar García-Prada, Diego Ruiz-Cases
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We propose a gauge-theoretical approach to the moduli problem of classifying holomorphic principal bundles with a connected complex non-reductive structure group over a compact Kähler manifold and prove a Hitchin-Kobayashi correspondence when the structure group is a parabolic subgroup of a connected reductive group. To do this, we first study holomorphic structures on bundles with a connected complex non-reductive structure group and use this to generalize the Chern-Singer…
+
+## [Fourier-Mukai Realizations of Walls on Twisted Surfaces](https://arxiv.org/abs/2612.35394)
+- **日期：** 2026-12-21  |  **相关度：** 4  |  **分类：** math.AG
+- **作者：** Howard Nuer, Tuomas Tajakka, Sofia Tirabassi
+- **匹配主题：** moduli, moduli space, moduli spaces, moduli stack
+- **概述（原摘要节选）：** Let $S$ be a smooth projective minimal complex surface of Kodaira dimension zero, $α$ a Brauer class on $S$ and $v$ a numerical class of positive square for the negative Euler pairing. We study moduli spaces of Bridgeland semistable objects on an actual $v$-wall in the distinguished component.
+
+## [Projectivity of Bridgeland Moduli Spaces on Twisted Varieties](https://arxiv.org/abs/2612.35369)
+- **日期：** 2026-12-21  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Howard Nuer, Tuomas Tajakka, Sofia Tirabassi
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $X$ be a smooth projective complex variety, $α$ a Brauer class on $X$ and $σ$ a Bridgeland stability condition on the bounded derived category of $α$-twisted coherent sheaves. We give a criterion for the projectivity of the good moduli spaces of $σ$-semistable objects of fixed numerical class and phase.
+
+## [The Noether--Lefschetz conjecture and effective cones of orthogonal modular varieties](https://arxiv.org/abs/2612.35358)
+- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Shi He
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** For the moduli space $\mathcal{F}_{2d}$ of quasi-polarized K3 surfaces of degree $2d$, we prove that the Noether--Lefschetz (NL) cone is strictly contained in the effective cone for all $d\geq 183$ and many smaller values of $d$. More generally, for the orthogonal modular variety $\mathcal{F}_Λ=\mathcal{D}_Λ/Γ$ associated with an even lattice $Λ$ of signature $(2,n)$ with $n\geq 3$ that splits off two hyperbolic planes, these two cones differ whenever $n$ or the…
+
+## [Positivity in equivariant quantum $K$-theory of $G/P$](https://arxiv.org/abs/2612.35179)
+- **日期：** 2026-12-21  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin
+- **匹配主题：** moduli, moduli space, gromov-witten
+- **概述（原摘要节选）：** We prove a positivity result for the structure constants in products of Schubert classes in the torus-equivariant quantum $K$-theory of a generalized flag manifold $G/P$. The proof uses a variant of the Kawamata--Viehweg vanishing theorem applied to a divisor on a resolution of a Gromov-Witten subvariety of the Kontsevich moduli space.
+
+## [Lorentzian polynomiality and a local limit theorem for super intersection numbers](https://arxiv.org/abs/2612.34947)
+- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** math.AG, math-ph, math.DG
+- **作者：** Xuanyu Huang, Kefeng Liu, Hao Xu, Yanhui Zhi
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** Hashemi~\cite{H} proved that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on the moduli space of stable curves are Lorentzian, thereby settling the balancing conjecture of Liu and Xu. We generalize Hashemi's work to super intersection numbers and prove the corresponding balancing inequalities.
+
+## [Topology of the moduli spaces $M_{\ell}(S^n)$ and $\overline{M}_{\ell}(S^n)$](https://arxiv.org/abs/2612.34627)
+- **日期：** 2026-12-21  |  **相关度：** 12  |  **分类：** math.AT, math.AG, math.CO, math.DG
+- **作者：** Boris Botvinnik, Alexander I. Suciu
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $M_\ell(S^n)$ be the space of $\ell$ distinct labeled points on $S^n$ modulo the full Möbius group. For $n\le\ell-2$ it is a rank-truncated slice of the positive semidefinite (PSD) cone minus a union of exposed faces, hence contractible in the stable range $n\ge\ell-2$; for $n=\ell-3$ its rational $H^*_c$ is $Q^{(\ell-2)!}$ in degree $\ell-3$ and $Q$ in top degree.
+
+## [Moduli spaces of semistable sheaves on primitive symplectic surfaces](https://arxiv.org/abs/2612.33188)
+- **日期：** 2026-12-20  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Filippo Papallo
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** A primitive symplectic surface is a compact surface $Σ$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves. In this paper, we study moduli spaces of Gieseker semistable sheaves on a projective such $Σ$ and show that, under suitable numerical conditions, their normalisations are primitive symplectic varieties (PSVs), i.e. the singular analogues of hyperkähler manifolds.
+
+## [Boomerangs, elliptic curves and del Pezzo surfaces](https://arxiv.org/abs/2612.33046)
+- **日期：** 2026-12-20  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections.
+
+## [Geometry from B-model categorical enumerative invariants](https://arxiv.org/abs/2612.31896)
+- **日期：** 2026-12-19  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Junwu Tu
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** Let $\widetilde{M}$ be a miniversal moduli space of pairs $(X,Ω)$ consisting of a simply connected smooth projective Calabi-Yau threefold and a nowhere-vanishing holomorphic volume form on it. Following Witten's interpretation of Bershadsky-Cecotti-Ooguri-Vafa's holomorphic anomaly equation, Costello conjectured that the generating function of categorical enumerative invariants is a projectively flat section of a certain Fock bundle over $\widetilde{M}$.
 
 ## [Finiteness of logarithmic Hitchin systems of fixed dimension](https://arxiv.org/abs/2612.31252)
 - **日期：** 2026-12-18  |  **相关度：** 2  |  **分类：** math.AG, math-ph
@@ -98,11 +158,11 @@
 - **匹配主题：** moduli
 - **概述（原摘要节选）：** We prove that every smooth projective connected curve over $\overline{\mathbb{Q}}$ admits a Belyi map with ramification indices in $\{1,2,3,4,6\}$, answering a question of Bogomolov and Tschinkel. For a curve defined over a number field $K$, we construct a Belyi map over $K$ with index three above $0$ and $1$ and indices in $\{1,2,3,4,12\}$ above $\infty$.
 
-## [Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples](https://arxiv.org/abs/2612.26560)
+## [Kuznetsov's conjecture on jumping lines for $V_5$: minimal counterexample charge and families of counterexamples](https://arxiv.org/abs/2612.26560)
 - **日期：** 2026-12-16  |  **相关度：** 2  |  **分类：** math.AG
 - **作者：** Qi Sun
 - **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Kuznetsov conjectured that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We determine the exact validity threshold of this conjecture on the quintic del Pezzo threefold $V_5$.
+- **概述（原摘要节选）：** Kuznetsov's conjecture predicts that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We show that the minimal counterexample charge on the quintic del Pezzo threefold $V_5$ is $7$: the conjecture holds for all charges $2 \le n \le 6$ and fails at charge $7$.
 
 ## [Twisted Beauville-Voisin class is Beauville-Voisin](https://arxiv.org/abs/2612.26214)
 - **日期：** 2026-12-16  |  **相关度：** 3  |  **分类：** math.AG
@@ -115,42 +175,6 @@
 - **作者：** Caucher Birkar
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** We study the problem of canonically choosing effective divisors from the geometry of a polarised variety, with the aim of constructing moduli morphisms and compactifications. We introduce functorial divisor rules, which assign effective divisors compatibly with families, allowing us to transform certain classes of polarised varieties into stable minimal models.
-
-## [A candidate for a new tautological relation on $\overline{\mathcal{M}}_{4,27}$ in Chow](https://arxiv.org/abs/2612.25496)
-- **日期：** 2026-12-15  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Bochao Kong
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** Let $\mathsf{Q}$ be the relation in the cohomological tautological ring $\mathsf{RH}^*(\overline{\mathcal{M}}_{2,14})$ constructed in arXiv:2611.17536, which lies outside the space of 3-spin relations and is expected to be nonzero in Chow. We glue $\mathsf{Q}$ to the pullback of $\mathsf{Q}$ to $\overline{\mathcal{M}}_{2,15}$ to obtain a class $\mathsf{QQ}$ of codimension 19 on $\overline{\mathcal{M}}_{4,27}$.
-
-## [Revisiting supersymmetric localization for refined Vafa--Witten invariants](https://arxiv.org/abs/2612.25340)
-- **日期：** 2026-12-15  |  **相关度：** 3  |  **分类：** hep-th, math.AG, math.DG
-- **作者：** Osama Khlaif, Boris Pioline, Alessandro Tanzini
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We revisit the computation of refined Vafa--Witten invariants of toric surfaces by supersymmetric localization of the five-dimensional $\mathcal{N}=1^*$ gauge theory on $S\times \mathbb{S}^1_{\boldsymbolβ}$. We reformulate the residue prescription and sign rule for gauge group $U(2)$ as a standard Jeffrey--Kirwan residue.
-
-## [Uniform indices and effective Iitaka fibrations](https://arxiv.org/abs/2612.25064)
-- **日期：** 2026-12-15  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Zhengyu Hu, Kefeng Liu, Yang Shen
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** For a complex projective canonical variety $Y$ with $K_Y\sim0$, we bound in terms of $\dim Y$ the rank of the rational Hodge substructure generated by the top form on a smooth projective resolution. The induction does not use uniform Iitaka degrees in lower dimensions.
-
-## [Virasoro constraints in orbifold Gromov--Witten theory](https://arxiv.org/abs/2612.24910)
-- **日期：** 2026-12-15  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Hsian-Hua Tseng
-- **匹配主题：** moduli, moduli space, stable map
-- **概述（原摘要节选）：** We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex.
-
-## [Beyond Oort's conjecture I: Dimension of moduli of abelian varieties with extra automorphisms](https://arxiv.org/abs/2612.24293)
-- **日期：** 2026-12-15  |  **相关度：** 7  |  **分类：** math.AG, math.NT
-- **作者：** Ryosuke Shimada, Teppei Takamatsu
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Let $\mathscr A_g$ be the moduli space of $g$-dimensional principally polarized abelian varieties over $\overline{\mathbb F}_p$. Let $V$ be the open locus in $\mathscr A_g$ where the automorphism group is $\{\pm1\}$.
-
-## [Analysis of Diagonal Anomaly and Heuristic Construction of Genus $2$ Degree $1$ Virtual Structure Constants of Projective Hypersurfaces](https://arxiv.org/abs/2612.24020)
-- **日期：** 2026-12-15  |  **相关度：** 1  |  **分类：** math.AG, hep-th
-- **作者：** Masao Jinzenji, Ken Kuwata
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** In this paper, we explain the background idea of how to find the elliptic virtual structure constants in the degree $1$ case. Then we test whether this idea is applicable to the construction of $g=2, d=1$ virtual structure constants of projective hypersurfaces.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
