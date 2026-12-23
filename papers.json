@@ -1,11 +1,183 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-22T19:21:37.213154+00:00",
+  "generated_at": "2026-12-23T19:00:55.887135+00:00",
   "period": {
-    "start": "2026-12-16",
-    "end": "2026-12-22"
+    "start": "2026-12-17",
+    "end": "2026-12-23"
   },
   "papers": [
+    {
+      "id": "2612.37680",
+      "url": "https://arxiv.org/abs/2612.37680",
+      "title": "Frame dependence of $\\mathrm{Z}_{\\mathrm{top}}$: the perturbative and the non-perturbative story",
+      "abstract": "We revisit the wave function transformation relating the holomorphic limits of the topological string partition function in different frames. Working in the big moduli space, we formulate it rigorously as an operation on formal power series, and recast the perturbative solution of the holomorphic anomaly equations in this framework. In the non-perturbative sector, we show that the differential operator conjectured in previous works to realize the action of the pointed alien derivative is covariant with regard to the wave function transformation. Introducing a class of resurgent series depending on parameters in a locally uniform manner, we furthermore show that for this class, the pointed alien derivative commutes with the wave function transformation. These results together, assuming the topological string partition function lies in this class, imply that if the pointed alien derivative of the partition function is given by this differential operator in one frame, then this is the case in every frame. This reduces the conjectured resurgent structure to its form in a frame adapted to the singularity, in which the operator acts by multiplication. A corollary of our result, under the same assumptions, is that the location of the singularities in the Borel plane, and the associated Stokes constants, coincide for the non-holomorphic partition function, for each of its holomorphic limits, and even for the generating function of the holomorphic ambiguities.",
+      "authors": [
+        "Simon Douaud",
+        "Amir-Kian Kashani-Poor"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "hep-th",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.37453",
+      "url": "https://arxiv.org/abs/2612.37453",
+      "title": "Positivity of the CM Line Bundle on Weighted K-Moduli Spaces",
+      "abstract": "Weighted K-stability is an algebraic condition introduced to detect the existence of weighted soliton metrics, which generalize Kähler-Einstein metrics and Kähler-Ricci solitons. This notion can also be used to construct compact moduli spaces of Fano varieties. In this article, we define a weighted analogue of the CM line bundle on the moduli space of weighted K-polystable Fano varieties and prove that it is ample, to conclude that these moduli spaces are projective. In general, this polarization is an irrational \\R-line bundle, and it is constructed by approximating the weight function by polynomials via the Stone-Weierstrass theorem. As applications, we show that the K-moduli spaces of Fano varieties admitting Kähler-Ricci soliton metrics and of log Fano cone singularities are projective schemes.",
+      "authors": [
+        "Daniel Apsley"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.37293",
+      "url": "https://arxiv.org/abs/2612.37293",
+      "title": "A Lefschetz fixed-point formula for moduli of isocrystals",
+      "abstract": "We construct a Verschiebung morphism on an analytic open subspace of the moduli space of irreducible integrable connections. We relate its periodic points to irreducible overconvergent isocrystals admitting a Frobenius structure and express their number by a Lefschetz fixed-point formula. We work over a liftable smooth projective variety over a finite field. More generally, we allow logarithmic poles along a simple normal crossings divisor and extend these results to tame overconvergent isocrystals with prescribed exponents.",
+      "authors": [
+        "Tomoyuki Abe",
+        "Hongjie Yu"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "math.AG",
+        "math.NT"
+      ]
+    },
+    {
+      "id": "2612.36845",
+      "url": "https://arxiv.org/abs/2612.36845",
+      "title": "On positivity of $ψ$-classes on spaces of stable maps",
+      "abstract": "Keel established the nefness of the psi-classes on the moduli space of stable pointed curves in his paper \"Basepoint freeness for nef and big line bundles in positive characteristic''. We show that nefness can fail on moduli spaces of genus-zero stable maps to a product of partial flag varieties. We quantify this failure by expressing each psi-class as a linear combination of nef classes and determining the negative coefficients explicitly. In particular, we characterise the tuples of line bundles $L_1,\\ldots,L_n$ on the target for which $\\mathbb L_i\\otimes\\bigotimes_{r=1}^n\\operatorname{ev}_r^*L_r$ is nef.",
+      "authors": [
+        "Alessio Cela",
+        "Yi Qun Liu"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.36741",
+      "url": "https://arxiv.org/abs/2612.36741",
+      "title": "Quantum BCOV Theory on Calabi--Yau Manifolds I : The Local Model",
+      "abstract": "This is the first in a series of papers in which we construct a canonical quantization of BCOV theory on Calabi--Yau manifolds and the corresponding higher-genus $B$-model in the framework developed by Costello and the first author \\cite{CL}. Mirror symmetry conjecturally identifies this $B$-model with the Gromov--Witten theory of the mirror Calabi--Yau manifold. In this paper we develop the local quantization of BCOV theory on $C^N$. We construct the quantum BCOV interaction at all genera and with all descendants by explicit integration over a logarithmic resolution of the Deligne--Mumford compactification of the moduli space of marked curves. We also construct an equivariant version of the local theory for formal holomorphic volume-preserving changes of coordinates. In the second paper \\cite{LW-II}, we use this equivariance to globalize the local theory to compact Calabi--Yau manifolds and derive the holomorphic anomaly equation.",
+      "authors": [
+        "Si Li",
+        "Minghao Wang"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "math-ph",
+        "hep-th",
+        "math.AG",
+        "math.DG",
+        "math.QA"
+      ]
+    },
+    {
+      "id": "2612.36619",
+      "url": "https://arxiv.org/abs/2612.36619",
+      "title": "Maslov dequantization of the Bogomolny equations",
+      "abstract": "We compute the Maslov dequantization of the $U(k)$ Bogomolny equations: near a line of Dirac singularities, a solution becomes a honeycomb. We prove that, for $N$ singularities on the line, the dequantization of each component of the monopole moduli space is a piecewise linear convex function $F$ on the $k$th dilate of the coordinate simplex, and that the charges are recovered from its slopes along the boundary. We characterize these functions locally, by planar Steinmann relations: the gradient never jumps in two overlapping channels at one point. We show that each of these functions is glued together from points of many positive tropical Grassmannians, one on each unit hypersimplex of the dilated simplex. We write down one-parameter deformations of $\\mathrm{Gr}_{>0}(k,kN)$, in closed form, which become monopoles when the parameter is continued to the complex coordinate transverse to the line; every component arises in this way, and the Plücker coordinates vanish at the rates given by $F$. We count the components by the Pieri rule, without geometric Satake. The complete proofs will appear in a longer paper.",
+      "authors": [
+        "Nick Early"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "hep-th",
+        "math.AG",
+        "math.CO",
+        "math.DG"
+      ]
+    },
+    {
+      "id": "2612.36353",
+      "url": "https://arxiv.org/abs/2612.36353",
+      "title": "Projectivity of Bridgeland moduli spaces",
+      "abstract": "Let $X$ be a projective scheme over $\\mathbb{C}$. For every stability condition in the distinguished component of the stability manifold $\\mathrm{Stab}(X)$, we prove that the Bayer--Macrì divisor is ample on each nonempty good moduli space of semistable objects of a fixed numerical class. In particular, these moduli spaces are projective.",
+      "authors": [
+        "Yuki Mizuno",
+        "Tomoki Yoshida"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.36175",
+      "url": "https://arxiv.org/abs/2612.36175",
+      "title": "Recovering plane trees from quasiplatonic curves",
+      "abstract": "Given a number field $K$, we construct a plane tree $T$ with field of moduli $K$. Its regular covering is the quotient of a quasiplatonic curve $X$ by its full automorphism group, and both the covering and $X$ also have field of moduli $K$. The curve $X$ alone determines $T$ up to interchanging the colours of its vertices. The construction works simultaneously for any finite set of algebraic numbers stable under Galois conjugation. Buonerba has recently realized such sets by quasiplatonic curves of fixed signature. We explain why no fixed signature suffices for such a realization if one requires the quotient by the full automorphism group to be the regular covering of a tree. We also show that the field of moduli of a regular dessin of genus $g>1$ has degree at most $14(g-1)$, a bound linear in the genus.",
+      "authors": [
+        "Ernesto Girondo"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "math.NT",
+        "math.AG",
+        "math.GR"
+      ]
+    },
+    {
+      "id": "2612.36009",
+      "url": "https://arxiv.org/abs/2612.36009",
+      "title": "Gromov-Witten invariants with weighted twisted stable maps",
+      "abstract": "For a smooth proper tame Deligne-Mumford stack $X$ with projective coarse moduli space, we define twisted Gromov-Witten invariants of $X$ with respect to weight data $ (a_1, \\ldots, a_n) \\in (0, 1]^n$, using the theory of generalized log twisted curves and stable maps developed by Olsson and the author. Unlike the projective case, weighted twisted invariants depend on the value of $(a_1, \\ldots, a_n)$ in general. We prove a weak wall-crossing formula by identifying that part of the virtual cycle that is preserved by pushforward along weight reduction morphisms.",
+      "authors": [
+        "Rachel Webb"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.35767",
+      "url": "https://arxiv.org/abs/2612.35767",
+      "title": "Analytic Good Moduli Spaces",
+      "abstract": "We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change. For quotient stacks, we identify them with analytic Hilbert quotients. Let $\\mathcal{X}$ be an algebraic stack of finite type over $\\mathbb{C}$ with affine diagonal and let $Y$ be a separated algebraic space of finite type over $\\mathbb{C}$. We prove a GAGA-type theorem: a morphism $π\\colon\\mathcal{X}\\to Y$ is a good moduli space if and only if its analytification is an analytic good moduli space. As a key ingredient in the proof, we establish an analytic version of Luna's fundamental lemma.",
+      "authors": [
+        "Yung-Chen Li"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "math.AG",
+        "math.CV"
+      ]
+    },
+    {
+      "id": "2612.35607",
+      "url": "https://arxiv.org/abs/2612.35607",
+      "title": "Ramond correlators and the spinor-valued superstring measure",
+      "abstract": "We compare the geometric spinor-valued superstring measure with the paired fixed-spin Ramond-Neveu-Schwarz block in flat ten-dimensional spacetime. In genus $g\\geq 1$, we take $2r\\geq 2$ Ramond-Ramond ground states at zero external momenta and integrate the common loop momentum. On each connected marked good chart near the physical diagonal, we use the free-field Schiffer prescription with disjoint left and right supports and assume the ordinary unnormalized stress-tensor Ward identity. Matching one nonzero matrix element of the unprojected tensor at a single reduced point then gives equality for every polarization, to every order in the left and right odd moduli. A recursion extends this equality, with the same normalization, to any finite number of separated zero-momentum Neveu-Schwarz matter currents on either sheet. The proof combines residue Ward identities with a determinant comparison in one transverse Ramond state. For two Ramond punctures we compare neutral chiral coefficients at zero loop momentum in genera one through three. In genus two we also verify one projected coefficient of bidegree $(3,3)$ in fixed super-period coordinates, including the finite antighost contact term. On the sphere at zero momentum, the reduced chiral differentials agree up to one constant for each $2r\\geq 4$. For six punctures the same constant gives agreement on the full chiral supermoduli space before odd integration. For four Ramond states at on-shell momenta and uniform chirality on each sheet, we recover the four-point differential and the closed-string integral over the cross-ratio, up to the overall sphere and vertex normalization.",
+      "authors": [
+        "Ron Donagi"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "hep-th",
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.35430",
       "url": "https://arxiv.org/abs/2612.35430",
@@ -298,153 +470,6 @@
       ],
       "published": "2026-12-17",
       "updated": "2026-12-17",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.27618",
-      "url": "https://arxiv.org/abs/2612.27618",
-      "title": "From Hermitian Line Bundle Connections to Elliptic Curves via Closed Curves",
-      "abstract": "We study a geometrically inspired map $Ψ_c$ from the space of $U(1)$-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve $c$. By analyzing the interplay between the curvature of the connection and the topology of the curve, we establish a sharp dichotomy between the homologically trivial and non-trivial regimes. Specifically, we prove that while the holonomy exhibits strict rigidity when $c$ is null-homologous, non-trivial homology classes introduce topological degrees of freedom governed by flat holonomy cocycles, enabling a systematic exploration of the moduli space. Explicit computations in the genus-one case illustrate how connection data reconstructs complex structures and captures modular behavior.",
-      "authors": [
-        "Leonardo A. Cano G"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.DG",
-        "math.AG",
-        "math.CV"
-      ]
-    },
-    {
-      "id": "2612.27025",
-      "url": "https://arxiv.org/abs/2612.27025",
-      "title": "Integrability and quantization of decorated quiver varieties",
-      "abstract": "We introduce decorated quiver varieties as holomorphic Poisson manifolds obtained by reducing stable representations of doubled quivers along invariant embedded complex submanifolds, and describe their underlying real Poisson structures via reduction along $1$-shifted coisotropics. We determine the monodromy groups of all decorated quiver varieties in terms of coadjoint stabilizers and the boundary maps of principal bundles over their symplectic leaves, and exhibit a non-integrable decorated quiver variety of type $D_4$ arising from a determinantal decoration. For affine families of central levels, we express the monodromy groups through tautological Chern classes and show that integrability is equivalent to their pointwise discreteness, a condition that is not sufficient for general Poisson manifolds. In particular, the universal Poisson deformation of the minimal resolution of a Kleinian singularity is integrable, although its restriction to a line of levels is integrable only under an arithmetic condition on the line. Varying the line gives a smooth algebraic family of holomorphic Poisson manifolds whose set of integrable parameters is not constructible. We also construct regular Poisson structures on the spaces of closures of the characteristic leaves of the coisotropic constraints and show that their integrability is equivalent to that of the reduced families when the latter are locally trivial fibrations over convex bases. Finally, reducing by the centre of the projective gauge group yields shifted presentations with vanishing Lie algebroid cohomology in degrees one and two, from which we construct formal star products on the underlying real Poisson manifolds.",
-      "authors": [
-        "Yassine Ait Mohamed"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.SG",
-        "math.AG",
-        "math.RT"
-      ]
-    },
-    {
-      "id": "2612.26965",
-      "url": "https://arxiv.org/abs/2612.26965",
-      "title": "Supports for Moduli Spaces of Curves of Genus 1",
-      "abstract": "Let $f_{m,n}: \\overline{\\mathcal M}_{1,m}\\rightarrow \\overline{\\mathcal M}_{1,n}$ be the morphism forgetting the last $m-n$ markings, where $n\\geq1$. We determine exactly which stable-graph strata occur as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module $f_{m,n,+}\\mathbb{Q}_{\\overline{\\mathcal M}_{1,m}}[m]$.",
-      "authors": [
-        "Shend Zhjeqi"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.26956",
-      "url": "https://arxiv.org/abs/2612.26956",
-      "title": "Hodge Modules, Decomposition Theorem, and Moduli of Curves",
-      "abstract": "We consider the decomposition theorem, at the level of Hodge modules, for forgetful morphisms between moduli stacks of marked stable curves. We use a version of the decomposition theorem for stacks established recently by Davison, which follows from work of Achar and Bernstein--Lunts on equivariant Hodge modules. For all of the forgetful morphisms for genus zero marked stable curves, and for the one- and two-point forgetful morphisms for marked stable curves in any genus, we describe all the data arising in the decomposition theorem, such as supports, local systems, multiplicities, and shifts. More generally, we do the same for one-point forgetful morphisms between Hassett spaces in any genus. Our last result is that for forgetful morphisms for marked stable curves, every stable-graph boundary stratum in the moduli space occurs as a support in the decomposition theorem for a suitable forgetful morphism that forgets sufficiently many markings. Our results have some overlap with the recent work of Zhang regarding the decomposition theorem at the level of constructible complexes, although our techniques differ.",
-      "authors": [
-        "Shend Zhjeqi"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.26845",
-      "url": "https://arxiv.org/abs/2612.26845",
-      "title": "Bivariant Chow groups of algebraic stacks",
-      "abstract": "We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. Using Kresch's Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincaré duality for smooth targets stratified by global quotients. We compare four bivariant Chow theories, whose test morphisms are, respectively, arbitrary morphisms from stacks stratified by global quotients, representable morphisms from such stacks, morphisms from algebraic spaces, and morphisms from schemes. We show that the first two theories and the last two theories coincide. When the target can be covered by projective morphisms from a global quotient, all four theories coincide. This includes quotient stacks, or moduli stacks of vector bundles on prestable curves.",
-      "authors": [
-        "Alessio Cela",
-        "Aitor Iribar López"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.26722",
-      "url": "https://arxiv.org/abs/2612.26722",
-      "title": "Lorentzian polynomials from tautological intersections on moduli spaces of curves",
-      "abstract": "We prove that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on $\\overline{\\mathcal{M}}_{g,n}$ are Lorentzian. Transferring degree one unit at a time between any two classes gives a log-concave sequence of intersection numbers, which we call a Tautological seesaw. We also prove the balancing conjecture of Liu and Xu and determine exactly which mixed intersections vanish. For $ψ$- and $κ$-classes, a nonzero generating polynomial is strictly Lorentzian if and only if $g\\ne1$ or $n=1$. For the Tautological seesaw on $\\overline{\\mathcal{M}}_{g,1}$ starting at $ψ_1^{2g-2}λ_g$, we prove a central limit theorem for the distribution obtained by normalizing its terms. We conjecture that the largest term reached after a prime number of steps is asymptotic to the unrestricted maximum as $g\\to\\infty$. We prove that this conjecture is equivalent to the estimate $q-p=o(\\sqrt p)$ for consecutive primes $p<q$ as $p\\to\\infty$.",
-      "authors": [
-        "Baran Hashemi"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.AG",
-        "math.CO"
-      ]
-    },
-    {
-      "id": "2612.27302",
-      "url": "https://arxiv.org/abs/2612.27302",
-      "title": "Belyi maps with bounded ramification and universal curves",
-      "abstract": "We prove that every smooth projective connected curve over $\\overline{\\mathbb{Q}}$ admits a Belyi map with ramification indices in $\\{1,2,3,4,6\\}$, answering a question of Bogomolov and Tschinkel. For a curve defined over a number field $K$, we construct a Belyi map over $K$ with index three above $0$ and $1$ and indices in $\\{1,2,3,4,12\\}$ above $\\infty$. In either construction we may send a prescribed finite set of closed points to $\\infty$ with arbitrary ramification indices, retaining the bounds elsewhere. We may also restrict the composition factors of the arithmetic and geometric monodromy groups and their sheet stabilizers to $\\mathbb{Z}/2\\mathbb{Z}$, $\\mathbb{Z}/3\\mathbb{Z}$ and $A_n$ for $n\\ge5$. Bogomolov and Tschinkel asked whether there exists a curve $S/\\overline{\\mathbb{Q}}$ such that every curve over $\\overline{\\mathbb{Q}}$ is dominated by a connected finite étale cover of $S$. They conjectured that $C_6: b^2=z^6-1$ is such a universal curve. We prove their conjecture and show that every curve of genus at least two admitting a Galois map to the projective line is universal. We construct a tower of Hurwitz curves over $\\mathbb{Q}$. For every abelian variety over a number field, the Jacobians of all sufficiently high levels contain it as an isogeny factor over that field. Every number field $F$ is the field of moduli of a Hurwitz curve with a pointed model over $F$. For every smooth projective variety $X$ over a number field and every prime $\\ell$, the étale cohomology $H^*_{\\mathrm{\\acute{e}t}}(X_{\\overline{\\mathbb{Q}}},\\mathbb{Q}_\\ell)$ embeds Galois-equivariantly, before semisimplification, in the space of representative class functions on the profinite $(2,3,7)$ triangle group. We also give applications to modular symbols, the Tate and Hodge conjectures, $p$-curvature and Galois semisimplicity.",
-      "authors": [
-        "Federico Buonerba"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.26560",
-      "url": "https://arxiv.org/abs/2612.26560",
-      "title": "Kuznetsov's conjecture on jumping lines for $V_5$: minimal counterexample charge and families of counterexamples",
-      "abstract": "Kuznetsov's conjecture predicts that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We show that the minimal counterexample charge on the quintic del Pezzo threefold $V_5$ is $7$: the conjecture holds for all charges $2 \\le n \\le 6$ and fails at charge $7$. The nonexistence of counterexamples in charges $5$ and $6$ follows from two rank gaps for singular symmetric nets of quadrics: the associated skew-symmetric lift $\\widehatγ$ cannot have rank $22$ or $26$, respectively. Together with Kuznetsov's semistability result and the Bürgin-Draisma null-cone criterion, these rank gaps yield the lower bound. At charge $7$, we construct an explicit $4$-dimensional family of pairwise non-isomorphic instanton bundles $E_Z$, parameterized by reduced degree-$4$ divisors $Z$ on the invariant conic $C$ in the plane of lines on $V_5$. For every line $L$ whose parameter point lies outside $Z$, we have $E_Z|_L \\cong \\mathcal{O}_L(1) \\oplus \\mathcal{O}_L(-1)$, whereas for the four lines parameterized by $Z$ we have $E_Z|_L \\cong \\mathcal{O}_L(2) \\oplus \\mathcal{O}_L(-2)$. The instanton moduli space is smooth of dimension $25$ at every $[E_Z]$, with $\\operatorname{Ext}^2(E_Z,E_Z)=0$, and each $E_Z$ deforms to instanton bundles trivial on a general line. We also determine the jumping orders of $E_Z$ on smooth conics: the closure of the smooth jumping-conic locus in $\\mathbf{P}^4$ is an explicit irreducible quartic hypersurface, and the smooth $2$-jumping conics are parameterized by a projective line with three points removed.",
-      "authors": [
-        "Qi Sun"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-20",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.26214",
-      "url": "https://arxiv.org/abs/2612.26214",
-      "title": "Twisted Beauville-Voisin class is Beauville-Voisin",
-      "abstract": "We prove that for every complex projective K3 surface $X$ and every Brauer class $α$, the twisted Beauville-Voisin class constructed in Chen-Li-Zhang-Zhang equals the classical Beauville-Voisin class of $X$ in $\\text{CH}_0(X)_{\\mathbb{Q}}$. The proof uses elementary modifications of stable twisted bundles and Chow relations for isotropic divisors to show that the discriminant of a suitable bundle is a multiple of the classical class. As a consequence, the twisted and ordinary Shen-Yin-Zhao filtrations agree on $\\text{CH}_0(X)_{\\mathbb{Q}}$ for smooth projective Bridgeland moduli spaces $M$ of stable $α$-twisted objects.",
-      "authors": [
-        "Shenxu Li",
-        "Zhiyuan Li"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.25799",
-      "url": "https://arxiv.org/abs/2612.25799",
-      "title": "Functorial divisor rules and moduli of polarised varieties",
-      "abstract": "We study the problem of canonically choosing effective divisors from the geometry of a polarised variety, with the aim of constructing moduli morphisms and compactifications. We introduce functorial divisor rules, which assign effective divisors compatibly with families, allowing us to transform certain classes of polarised varieties into stable minimal models. Such rules induce morphisms to projective moduli spaces and, under suitable hypotheses, yield projective compactifications of the source moduli spaces. A general mechanism for producing these divisors is provided by cokernels of generically invertible morphisms of reflexive sheaves. We develop this approach using sheaves of principal parts and jet evaluation, including for varieties and pairs with klt singularities. We investigate the associated notion of jet stability and establish numerical, functoriality and reconstruction properties of jet divisors. The resulting moduli morphisms are quasi-finite whenever the source coarse moduli spaces are of finite type. We establish jet stability in a wide range of geometric settings, including infinite series of families of polarised K3 and abelian surfaces, general Fano-polarised Enriques surfaces, and Fano varieties of lines on general smooth cubic fourfolds, obtaining normal projective compactifications of the corresponding jet-stable moduli spaces. Further examples involving singular Calabi--Yau varieties, Fano varieties and toric varieties illustrate the scope of the construction.",
-      "authors": [
-        "Caucher Birkar"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
       "categories": [
         "math.AG"
       ]

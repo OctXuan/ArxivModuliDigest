@@ -1,6 +1,72 @@
-# arXiv 代数几何模空间周报 (2026-12-16 至 2026-12-22)
+# arXiv 代数几何模空间周报 (2026-12-17 至 2026-12-23)
 
-共找到 **29** 篇候选论文。
+共找到 **30** 篇候选论文。
+
+## [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](https://arxiv.org/abs/2612.37680)
+- **日期：** 2026-12-22  |  **相关度：** 2  |  **分类：** hep-th, math.AG
+- **作者：** Simon Douaud, Amir-Kian Kashani-Poor
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We revisit the wave function transformation relating the holomorphic limits of the topological string partition function in different frames. Working in the big moduli space, we formulate it rigorously as an operation on formal power series, and recast the perturbative solution of the holomorphic anomaly equations in this framework.
+
+## [Positivity of the CM Line Bundle on Weighted K-Moduli Spaces](https://arxiv.org/abs/2612.37453)
+- **日期：** 2026-12-22  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Daniel Apsley
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Weighted K-stability is an algebraic condition introduced to detect the existence of weighted soliton metrics, which generalize Kähler-Einstein metrics and Kähler-Ricci solitons. This notion can also be used to construct compact moduli spaces of Fano varieties.
+
+## [A Lefschetz fixed-point formula for moduli of isocrystals](https://arxiv.org/abs/2612.37293)
+- **日期：** 2026-12-22  |  **相关度：** 7  |  **分类：** math.AG, math.NT
+- **作者：** Tomoyuki Abe, Hongjie Yu
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We construct a Verschiebung morphism on an analytic open subspace of the moduli space of irreducible integrable connections. We relate its periodic points to irreducible overconvergent isocrystals admitting a Frobenius structure and express their number by a Lefschetz fixed-point formula.
+
+## [On positivity of $ψ$-classes on spaces of stable maps](https://arxiv.org/abs/2612.36845)
+- **日期：** 2026-12-22  |  **相关度：** 9  |  **分类：** math.AG
+- **作者：** Alessio Cela, Yi Qun Liu
+- **匹配主题：** moduli, moduli space, moduli spaces, stable map, stable maps
+- **概述（原摘要节选）：** Keel established the nefness of the psi-classes on the moduli space of stable pointed curves in his paper "Basepoint freeness for nef and big line bundles in positive characteristic''. We show that nefness can fail on moduli spaces of genus-zero stable maps to a product of partial flag varieties.
+
+## [Quantum BCOV Theory on Calabi--Yau Manifolds I : The Local Model](https://arxiv.org/abs/2612.36741)
+- **日期：** 2026-12-22  |  **相关度：** 2  |  **分类：** math-ph, hep-th, math.AG, math.DG, math.QA
+- **作者：** Si Li, Minghao Wang
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** This is the first in a series of papers in which we construct a canonical quantization of BCOV theory on Calabi--Yau manifolds and the corresponding higher-genus $B$-model in the framework developed by Costello and the first author \cite{CL}. Mirror symmetry conjecturally identifies this $B$-model with the Gromov--Witten theory of the mirror Calabi--Yau manifold.
+
+## [Maslov dequantization of the Bogomolny equations](https://arxiv.org/abs/2612.36619)
+- **日期：** 2026-12-22  |  **相关度：** 2  |  **分类：** hep-th, math.AG, math.CO, math.DG
+- **作者：** Nick Early
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We compute the Maslov dequantization of the $U(k)$ Bogomolny equations: near a line of Dirac singularities, a solution becomes a honeycomb. We prove that, for $N$ singularities on the line, the dequantization of each component of the monopole moduli space is a piecewise linear convex function $F$ on the $k$th dilate of the coordinate simplex, and that the charges are recovered from its slopes along the boundary.
+
+## [Projectivity of Bridgeland moduli spaces](https://arxiv.org/abs/2612.36353)
+- **日期：** 2026-12-22  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Yuki Mizuno, Tomoki Yoshida
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $X$ be a projective scheme over $\mathbb{C}$. For every stability condition in the distinguished component of the stability manifold $\mathrm{Stab}(X)$, we prove that the Bayer--Macrì divisor is ample on each nonempty good moduli space of semistable objects of a fixed numerical class.
+
+## [Recovering plane trees from quasiplatonic curves](https://arxiv.org/abs/2612.36175)
+- **日期：** 2026-12-22  |  **相关度：** 1  |  **分类：** math.NT, math.AG, math.GR
+- **作者：** Ernesto Girondo
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** Given a number field $K$, we construct a plane tree $T$ with field of moduli $K$. Its regular covering is the quotient of a quasiplatonic curve $X$ by its full automorphism group, and both the covering and $X$ also have field of moduli $K$.
+
+## [Gromov-Witten invariants with weighted twisted stable maps](https://arxiv.org/abs/2612.36009)
+- **日期：** 2026-12-21  |  **相关度：** 11  |  **分类：** math.AG
+- **作者：** Rachel Webb
+- **匹配主题：** moduli, moduli space, stable map, stable maps, gromov-witten
+- **概述（原摘要节选）：** For a smooth proper tame Deligne-Mumford stack $X$ with projective coarse moduli space, we define twisted Gromov-Witten invariants of $X$ with respect to weight data $ (a_1, \ldots, a_n) \in (0, 1]^n$, using the theory of generalized log twisted curves and stable maps developed by Olsson and the author. Unlike the projective case, weighted twisted invariants depend on the value of $(a_1, \ldots, a_n)$ in general.
+
+## [Analytic Good Moduli Spaces](https://arxiv.org/abs/2612.35767)
+- **日期：** 2026-12-21  |  **相关度：** 12  |  **分类：** math.AG, math.CV
+- **作者：** Yung-Chen Li
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change. For quotient stacks, we identify them with analytic Hilbert quotients.
+
+## [Ramond correlators and the spinor-valued superstring measure](https://arxiv.org/abs/2612.35607)
+- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** hep-th, math.AG
+- **作者：** Ron Donagi
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We compare the geometric spinor-valued superstring measure with the paired fixed-spin Ramond-Neveu-Schwarz block in flat ten-dimensional spacetime. In genus $g\geq 1$, we take $2r\geq 2$ Ramond-Ramond ground states at zero external momenta and integrate the common loop momentum.
 
 ## [Bundles with non-reductive structure group and Hitchin-Kobayashi correspondence](https://arxiv.org/abs/2612.35430)
 - **日期：** 2026-12-21  |  **相关度：** 1  |  **分类：** math.DG, math.AG
@@ -115,66 +181,6 @@
 - **作者：** Nadia Ott
 - **匹配主题：** moduli, moduli space
 - **概述（原摘要节选）：** Let $\mathfrak{M}$ be supermoduli space of genus $g$ super Riemann surfaces with $2r$ Ramond punctures, where $r \geq 2$. We give a short construction (Theorem 3.1) of a family $μ_{f,t_0,t_1}$ of $\mathrm{Spin}(10)$-invariant global sections of $ω_{\mathcal{H}} \otimes \mathcal{E}$, where $\mathcal{H}$ is an étale cover of $\mathfrak{M} \times \overline{\mathfrak{M}}$ and $\mathcal{E}$ is a vector bundle on $\mathcal{H}$ with a $\mathrm{Spin}(10)$-action.
-
-## [From Hermitian Line Bundle Connections to Elliptic Curves via Closed Curves](https://arxiv.org/abs/2612.27618)
-- **日期：** 2026-12-16  |  **相关度：** 2  |  **分类：** math.DG, math.AG, math.CV
-- **作者：** Leonardo A. Cano G
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We study a geometrically inspired map $Ψ_c$ from the space of $U(1)$-connections on principal circle bundles over compact surfaces to the moduli space of elliptic curves, parameterized by a closed curve $c$. By analyzing the interplay between the curvature of the connection and the topology of the curve, we establish a sharp dichotomy between the homologically trivial and non-trivial regimes.
-
-## [Integrability and quantization of decorated quiver varieties](https://arxiv.org/abs/2612.27025)
-- **日期：** 2026-12-16  |  **相关度：** 1  |  **分类：** math.SG, math.AG, math.RT
-- **作者：** Yassine Ait Mohamed
-- **匹配主题：** quiver variety
-- **概述（原摘要节选）：** We introduce decorated quiver varieties as holomorphic Poisson manifolds obtained by reducing stable representations of doubled quivers along invariant embedded complex submanifolds, and describe their underlying real Poisson structures via reduction along $1$-shifted coisotropics. We determine the monodromy groups of all decorated quiver varieties in terms of coadjoint stabilizers and the boundary maps of principal bundles over their symplectic leaves, and exhibit a…
-
-## [Supports for Moduli Spaces of Curves of Genus 1](https://arxiv.org/abs/2612.26965)
-- **日期：** 2026-12-16  |  **相关度：** 12  |  **分类：** math.AG
-- **作者：** Shend Zhjeqi
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** Let $f_{m,n}: \overline{\mathcal M}_{1,m}\rightarrow \overline{\mathcal M}_{1,n}$ be the morphism forgetting the last $m-n$ markings, where $n\geq1$. We determine exactly which stable-graph strata occur as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module $f_{m,n,+}\mathbb{Q}_{\overline{\mathcal M}_{1,m}}[m]$.
-
-## [Hodge Modules, Decomposition Theorem, and Moduli of Curves](https://arxiv.org/abs/2612.26956)
-- **日期：** 2026-12-16  |  **相关度：** 9  |  **分类：** math.AG
-- **作者：** Shend Zhjeqi
-- **匹配主题：** moduli, moduli space, moduli stack, moduli stacks
-- **概述（原摘要节选）：** We consider the decomposition theorem, at the level of Hodge modules, for forgetful morphisms between moduli stacks of marked stable curves. We use a version of the decomposition theorem for stacks established recently by Davison, which follows from work of Achar and Bernstein--Lunts on equivariant Hodge modules.
-
-## [Bivariant Chow groups of algebraic stacks](https://arxiv.org/abs/2612.26845)
-- **日期：** 2026-12-16  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Alessio Cela, Aitor Iribar López
-- **匹配主题：** moduli, moduli stack, moduli stacks
-- **概述（原摘要节选）：** We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. Using Kresch's Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincaré duality for smooth targets stratified by global quotients.
-
-## [Lorentzian polynomials from tautological intersections on moduli spaces of curves](https://arxiv.org/abs/2612.26722)
-- **日期：** 2026-12-16  |  **相关度：** 12  |  **分类：** math.AG, math.CO
-- **作者：** Baran Hashemi
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We prove that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on $\overline{\mathcal{M}}_{g,n}$ are Lorentzian. Transferring degree one unit at a time between any two classes gives a log-concave sequence of intersection numbers, which we call a Tautological seesaw.
-
-## [Belyi maps with bounded ramification and universal curves](https://arxiv.org/abs/2612.27302)
-- **日期：** 2026-12-16  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Federico Buonerba
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We prove that every smooth projective connected curve over $\overline{\mathbb{Q}}$ admits a Belyi map with ramification indices in $\{1,2,3,4,6\}$, answering a question of Bogomolov and Tschinkel. For a curve defined over a number field $K$, we construct a Belyi map over $K$ with index three above $0$ and $1$ and indices in $\{1,2,3,4,12\}$ above $\infty$.
-
-## [Kuznetsov's conjecture on jumping lines for $V_5$: minimal counterexample charge and families of counterexamples](https://arxiv.org/abs/2612.26560)
-- **日期：** 2026-12-16  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Qi Sun
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Kuznetsov's conjecture predicts that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We show that the minimal counterexample charge on the quintic del Pezzo threefold $V_5$ is $7$: the conjecture holds for all charges $2 \le n \le 6$ and fails at charge $7$.
-
-## [Twisted Beauville-Voisin class is Beauville-Voisin](https://arxiv.org/abs/2612.26214)
-- **日期：** 2026-12-16  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Shenxu Li, Zhiyuan Li
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We prove that for every complex projective K3 surface $X$ and every Brauer class $α$, the twisted Beauville-Voisin class constructed in Chen-Li-Zhang-Zhang equals the classical Beauville-Voisin class of $X$ in $\text{CH}_0(X)_{\mathbb{Q}}$. The proof uses elementary modifications of stable twisted bundles and Chow relations for isotropic divisors to show that the discriminant of a suitable bundle is a multiple of the classical class.
-
-## [Functorial divisor rules and moduli of polarised varieties](https://arxiv.org/abs/2612.25799)
-- **日期：** 2026-12-16  |  **相关度：** 8  |  **分类：** math.AG
-- **作者：** Caucher Birkar
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We study the problem of canonically choosing effective divisors from the geometry of a polarised variety, with the aim of constructing moduli morphisms and compactifications. We introduce functorial divisor rules, which assign effective divisors compatibly with families, allowing us to transform certain classes of polarised varieties into stable minimal models.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
