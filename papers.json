@@ -1,11 +1,77 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-23T19:00:55.887135+00:00",
+  "generated_at": "2026-12-24T18:46:03.726518+00:00",
   "period": {
-    "start": "2026-12-17",
-    "end": "2026-12-23"
+    "start": "2026-12-18",
+    "end": "2026-12-24"
   },
   "papers": [
+    {
+      "id": "2612.39645",
+      "url": "https://arxiv.org/abs/2612.39645",
+      "title": "The classification of Enriques manifolds of $\\mathrm{K3}^{[n]}$-type",
+      "abstract": "We show that an Enriques manifold whose universal covering is a hyper-Kähler manifold of $\\mathrm{K3}^{[n]}$-type is always associated to an Enriques surface. More precisely, we show that a group of automorphisms of prime order on a hyper-Kähler manifold $X$ of $\\mathrm{K3}^{[n]}$-type has always fixed points, unless the order is 2, $X$ is isomorphic to a moduli space of Bridgeland stable twisted complexes on a K3 surface $S$, and the involution is induced from a fixed point free involution on $S$ preserving all numerical data.",
+      "authors": [
+        "Emanuele Macrì",
+        "Giovanni Mongardi"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.39199",
+      "url": "https://arxiv.org/abs/2612.39199",
+      "title": "K3 Surfaces from Tetrahedral Volume",
+      "abstract": "Fixing four face areas leaves a two-dimensional tetrahedral shape space whose Gram determinant is the fourth power of Euclidean volume. We complexify this geometry, distinguish the unoriented Gram quotient from its orientation double cover, and construct from the zero-volume cubic and its marked line an order-four cyclic K3 surface. For a very general member, $\\operatorname{NS}(X_B)\\cong U\\oplus D_4(-1)^{\\oplus3}$, and the Gaussian transcendental periods form a complex three-ball. We prove a cyclic-cover Torelli theorem identifying the moduli of smooth genus-one curves with a reduced unordered degree-three divisor with an arithmetic ball-quotient arrangement complement, and determine its explicit weighted-degree-twelve boundary. The same K3 carries the tetrahedral volume fibration, three line-pencil channel fibrations and their Jacobians, and a saturated $D_4^{\\oplus3}$ fibration organizing all three opposite-edge channels. The degree-three reconstruction is the $W(B_4)\\subset W(F_4)$ quotient, with triality on its three sheets; its Vinberg realization links the construction to four-qubit invariant theory. Further comparisons place the tetrahedral cubic in the Painlevé VI normal cone and in the Albert--Freudenthal exceptional invariant hierarchy, while the real chambers retain the motivating quantum-tetrahedral interpretation.",
+      "authors": [
+        "Santanu Antu",
+        "Charles F. Doran",
+        "Hal M. Haggard",
+        "Eric Pichon-Pharabod"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "math.AG",
+        "gr-qc"
+      ]
+    },
+    {
+      "id": "2612.38950",
+      "url": "https://arxiv.org/abs/2612.38950",
+      "title": "A proof of Nekrasov's magnificent four conjecture via the degeneration formula",
+      "abstract": "We give a new proof of Nekrasov's magnificent four conjecture via a degeneration formula and a quantum difference equation. We also compute the zero-dimensional $K$-theoretic Donaldson-Thomas invariants for local curves and surfaces.",
+      "authors": [
+        "Xiaolong Liu"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "math.AG",
+        "hep-th",
+        "math-ph"
+      ]
+    },
+    {
+      "id": "2612.38690",
+      "url": "https://arxiv.org/abs/2612.38690",
+      "title": "All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds",
+      "abstract": "We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data. Using localization for the logarithmic gauged linear sigma model, we identify the contributions of the two theories graph by graph in a polynomial ring on nine generators. We then use the holomorphic anomaly equations to show that the four extra generators cancel in the non-equivariant limit of the full graph sum.",
+      "authors": [
+        "Shuai Guo",
+        "Felix Janda",
+        "Yongbin Ruan"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "math.AG",
+        "math-ph"
+      ]
+    },
     {
       "id": "2612.37680",
       "url": "https://arxiv.org/abs/2612.37680",
@@ -16,7 +82,7 @@
         "Amir-Kian Kashani-Poor"
       ],
       "published": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "categories": [
         "hep-th",
         "math.AG"
@@ -206,6 +272,22 @@
       ],
       "published": "2026-12-21",
       "updated": "2026-12-21",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.35375",
+      "url": "https://arxiv.org/abs/2612.35375",
+      "title": "The all-genus LG/CY correspondence for Fermat hypersurfaces and diagonal quotients",
+      "abstract": "For the Fermat quintic, we prove the CY/LG correspondence in all genera. The key to the proof is that CY/LG analytic continuation is intrinsic to the geometry of the moduli space of mixed-spin-$P$ (MSP) fields and is encoded in its $R$-matrices. We also state the all-genus correspondence for weighted Fermat Calabi--Yau hypersurfaces without quadratic terms and their diagonal quotients. The correspondence includes the primitive sectors.",
+      "authors": [
+        "Huai-Liang Chang",
+        "Qian Chao",
+        "Huijun Fan"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-23",
       "categories": [
         "math.AG"
       ]
@@ -409,67 +491,6 @@
       ],
       "published": "2026-12-18",
       "updated": "2026-12-18",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.28902",
-      "url": "https://arxiv.org/abs/2612.28902",
-      "title": "The rational cohomology of A_4 and A_5",
-      "abstract": "We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan.",
-      "authors": [
-        "Caleb Ji",
-        "Sam Payne"
-      ],
-      "published": "2026-12-17",
-      "updated": "2026-12-17",
-      "categories": [
-        "math.AG",
-        "math.NT"
-      ]
-    },
-    {
-      "id": "2612.28636",
-      "url": "https://arxiv.org/abs/2612.28636",
-      "title": "Elliptic GKLO homomorphism: unshifted case",
-      "abstract": "In this paper, we introduce a homomorphism from the elliptic quantum group of a simple Lie algebra to the algebra of difference operators, an elliptic version of the Gerasimov-Kharchev-Lebedev-Oblezin map for Yangians and quantum affine algebras. We relate its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on bundles on elliptic curves.",
-      "authors": [
-        "Artem Kalmykov"
-      ],
-      "published": "2026-12-17",
-      "updated": "2026-12-17",
-      "categories": [
-        "math.QA",
-        "math.AG",
-        "math.RT"
-      ]
-    },
-    {
-      "id": "2612.28277",
-      "url": "https://arxiv.org/abs/2612.28277",
-      "title": "Non-Gorenstein singularities of the smoothable component of the Hilbert scheme",
-      "abstract": "We prove that the smoothable component of the Hilbert scheme of finte subschemes of an affine space may have non-Gorenstein singularities.",
-      "authors": [
-        "Maciej Gałązka",
-        "Mateusz Michałek"
-      ],
-      "published": "2026-12-17",
-      "updated": "2026-12-17",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.28049",
-      "url": "https://arxiv.org/abs/2612.28049",
-      "title": "A Direct Construction of Spinor-Valued Measures on Supermoduli with Ramond Punctures",
-      "abstract": "Let $\\mathfrak{M}$ be supermoduli space of genus $g$ super Riemann surfaces with $2r$ Ramond punctures, where $r \\geq 2$. We give a short construction (Theorem 3.1) of a family $μ_{f,t_0,t_1}$ of $\\mathrm{Spin}(10)$-invariant global sections of $ω_{\\mathcal{H}} \\otimes \\mathcal{E}$, where $\\mathcal{H}$ is an étale cover of $\\mathfrak{M} \\times \\overline{\\mathfrak{M}}$ and $\\mathcal{E}$ is a vector bundle on $\\mathcal{H}$ with a $\\mathrm{Spin}(10)$-action. The construction uses the super Mumford isomorphism, the super period map, and the natural pairing on its target. For a particular choice of parameters, we recover (Theorem 3.2) the measure recently constructed by Donagi (arXiv:2612.13909). In the appendix, we prove that the measure constructed by Donagi and Ott (arXiv:2410.12912) extends to a finite étale cover of the quasi-diagonal.",
-      "authors": [
-        "Nadia Ott"
-      ],
-      "published": "2026-12-17",
-      "updated": "2026-12-17",
       "categories": [
         "math.AG"
       ]

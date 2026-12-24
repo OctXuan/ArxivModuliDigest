@@ -1,6 +1,30 @@
-# arXiv 代数几何模空间周报 (2026-12-17 至 2026-12-23)
+# arXiv 代数几何模空间周报 (2026-12-18 至 2026-12-24)
 
-共找到 **30** 篇候选论文。
+共找到 **31** 篇候选论文。
+
+## [The classification of Enriques manifolds of $\mathrm{K3}^{[n]}$-type](https://arxiv.org/abs/2612.39645)
+- **日期：** 2026-12-23  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Emanuele Macrì, Giovanni Mongardi
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We show that an Enriques manifold whose universal covering is a hyper-Kähler manifold of $\mathrm{K3}^{[n]}$-type is always associated to an Enriques surface. More precisely, we show that a group of automorphisms of prime order on a hyper-Kähler manifold $X$ of $\mathrm{K3}^{[n]}$-type has always fixed points, unless the order is 2, $X$ is isomorphic to a moduli space of Bridgeland stable twisted complexes on a K3 surface $S$, and the involution is induced from a fixed…
+
+## [K3 Surfaces from Tetrahedral Volume](https://arxiv.org/abs/2612.39199)
+- **日期：** 2026-12-23  |  **相关度：** 1  |  **分类：** math.AG, gr-qc
+- **作者：** Santanu Antu, Charles F. Doran, Hal M. Haggard, Eric Pichon-Pharabod
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** Fixing four face areas leaves a two-dimensional tetrahedral shape space whose Gram determinant is the fourth power of Euclidean volume. We complexify this geometry, distinguish the unoriented Gram quotient from its orientation double cover, and construct from the zero-volume cubic and its marked line an order-four cyclic K3 surface.
+
+## [A proof of Nekrasov's magnificent four conjecture via the degeneration formula](https://arxiv.org/abs/2612.38950)
+- **日期：** 2026-12-23  |  **相关度：** 1  |  **分类：** math.AG, hep-th, math-ph
+- **作者：** Xiaolong Liu
+- **匹配主题：** donaldson-thomas
+- **概述（原摘要节选）：** We give a new proof of Nekrasov's magnificent four conjecture via a degeneration formula and a quantum difference equation. We also compute the zero-dimensional $K$-theoretic Donaldson-Thomas invariants for local curves and surfaces.
+
+## [All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds](https://arxiv.org/abs/2612.38690)
+- **日期：** 2026-12-23  |  **相关度：** 1  |  **分类：** math.AG, math-ph
+- **作者：** Shuai Guo, Felix Janda, Yongbin Ruan
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data.
 
 ## [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](https://arxiv.org/abs/2612.37680)
 - **日期：** 2026-12-22  |  **相关度：** 2  |  **分类：** hep-th, math.AG
@@ -80,6 +104,12 @@
 - **匹配主题：** moduli, moduli space, moduli spaces, moduli stack
 - **概述（原摘要节选）：** Let $S$ be a smooth projective minimal complex surface of Kodaira dimension zero, $α$ a Brauer class on $S$ and $v$ a numerical class of positive square for the negative Euler pairing. We study moduli spaces of Bridgeland semistable objects on an actual $v$-wall in the distinguished component.
 
+## [The all-genus LG/CY correspondence for Fermat hypersurfaces and diagonal quotients](https://arxiv.org/abs/2612.35375)
+- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Huai-Liang Chang, Qian Chao, Huijun Fan
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** For the Fermat quintic, we prove the CY/LG correspondence in all genera. The key to the proof is that CY/LG analytic continuation is intrinsic to the geometry of the moduli space of mixed-spin-$P$ (MSP) fields and is encoded in its $R$-matrices.
+
 ## [Projectivity of Bridgeland Moduli Spaces on Twisted Varieties](https://arxiv.org/abs/2612.35369)
 - **日期：** 2026-12-21  |  **相关度：** 12  |  **分类：** math.AG
 - **作者：** Howard Nuer, Tuomas Tajakka, Sofia Tirabassi
@@ -157,30 +187,6 @@
 - **作者：** Laurent Manivel, André Hirschowitz
 - **匹配主题：** moduli
 - **概述（原摘要节选）：** We classify equivariant vector bundles on $\mathbf{P}^n$ of rank at most $\binom{n}{3}$, and show that up to twists by line bundles, there are only finitely many. We also construct several families of non-isomorphic indecomposable equivariant bundles of rank $r_n=O(n^4)$.
-
-## [The rational cohomology of A_4 and A_5](https://arxiv.org/abs/2612.28902)
-- **日期：** 2026-12-17  |  **相关度：** 2  |  **分类：** math.AG, math.NT
-- **作者：** Caleb Ji, Sam Payne
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5).
-
-## [Elliptic GKLO homomorphism: unshifted case](https://arxiv.org/abs/2612.28636)
-- **日期：** 2026-12-17  |  **相关度：** 3  |  **分类：** math.QA, math.AG, math.RT
-- **作者：** Artem Kalmykov
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** In this paper, we introduce a homomorphism from the elliptic quantum group of a simple Lie algebra to the algebra of difference operators, an elliptic version of the Gerasimov-Kharchev-Lebedev-Oblezin map for Yangians and quantum affine algebras. We relate its classical limit to the Poisson structure on Feigin-Odesskii moduli spaces of Borel structures on bundles on elliptic curves.
-
-## [Non-Gorenstein singularities of the smoothable component of the Hilbert scheme](https://arxiv.org/abs/2612.28277)
-- **日期：** 2026-12-17  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Maciej Gałązka, Mateusz Michałek
-- **匹配主题：** hilbert scheme
-- **概述（原摘要节选）：** We prove that the smoothable component of the Hilbert scheme of finte subschemes of an affine space may have non-Gorenstein singularities.
-
-## [A Direct Construction of Spinor-Valued Measures on Supermoduli with Ramond Punctures](https://arxiv.org/abs/2612.28049)
-- **日期：** 2026-12-17  |  **相关度：** 7  |  **分类：** math.AG
-- **作者：** Nadia Ott
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Let $\mathfrak{M}$ be supermoduli space of genus $g$ super Riemann surfaces with $2r$ Ramond punctures, where $r \geq 2$. We give a short construction (Theorem 3.1) of a family $μ_{f,t_0,t_1}$ of $\mathrm{Spin}(10)$-invariant global sections of $ω_{\mathcal{H}} \otimes \mathcal{E}$, where $\mathcal{H}$ is an étale cover of $\mathfrak{M} \times \overline{\mathfrak{M}}$ and $\mathcal{E}$ is a vector bundle on $\mathcal{H}$ with a $\mathrm{Spin}(10)$-action.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
