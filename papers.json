@@ -1,11 +1,120 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-24T18:46:03.726518+00:00",
+  "generated_at": "2026-12-25T18:44:23.040723+00:00",
   "period": {
-    "start": "2026-12-18",
-    "end": "2026-12-24"
+    "start": "2026-12-19",
+    "end": "2026-12-25"
   },
   "papers": [
+    {
+      "id": "2612.41353",
+      "url": "https://arxiv.org/abs/2612.41353",
+      "title": "On Numerically Flat Bundles on GIT Quotients",
+      "abstract": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty. In arbitrary characteristic, we construct a fully faithful exact tensor functor from the category of numerically flat vector bundles on $X/\\!\\!/{G}$ to that on $X$, and show that the induced homomorphism of $S$--fundamental group-schemes is faithfully flat. When $\\rm{Char}(k) = 0$, we show that this functor is an equivalence of categories, and hence the $S$--fundamental group-schemes of $X$ and $X/\\!\\!/{G}$ are isomorphic. As an application, we determine the $S$--fundamental group-schemes of the moduli spaces of semistable principal $G$--bundles on a smooth complex projective curve of genus at least $2$.",
+      "authors": [
+        "Arjun Paul"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.41177",
+      "url": "https://arxiv.org/abs/2612.41177",
+      "title": "Birational equivalence of non-rectifiable lines",
+      "abstract": "We study non-rectifiable lines in the affine plane, over a field of positive characteristic. We show that two such curves are birationally equivalent if and only if they are equivalent, and give the description of equivalences between two given lines. We also provide moduli of arbitrarily large dimension of non-rectifiable lines which are pairwise non-equivalent to each other. This implies that for each $d \\geqslant 3$, there are moduli of arbitrarily large dimension of pairwise non-isomorphic $d$-dimensional Asanuma varieties which are counterexamples to the Zariski Cancellation problem.",
+      "authors": [
+        "Jérémy Blanc",
+        "Parnashree Ghosh"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.41117",
+      "url": "https://arxiv.org/abs/2612.41117",
+      "title": "Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules",
+      "abstract": "We count equivalence classes of optimal rank-metric codes with rank-locality obtained by evaluating linearized polynomials at torsion points of Drinfeld modules. Fix the coefficient ring, characteristic, rank $R$, and $\\ell\\geqslant2$ distinct degree-one primes defining the repair groups. For locality $(r,R-r+1)$ and dimension $1\\leqslant k<\\ell r$, a ray class determines an integer $c_*$ such that the prescribed torsion can be rational over $\\F_{q^M}$ only if $c_*\\mid M$. Every sufficiently large multiple of $c_*$ occurs. Along these multiples the number of equivalence classes is $Θ(q^{M(R-1)}/M)$. The proportion of classes that have scalar right idealizer and contain no representative from a specified family of projective interpolation codes tends to one. The exceptional proportion is $O(Mq^{-M})$ for $R=2$ and $O(q^{-M})$ for $R\\geqslant3$. We characterize equivalence in terms of the span of the evaluation points and the space of linearized polynomials. We recover the evaluation points up to a common scalar and prove that the resulting morphism on the moduli scheme has uniformly bounded fibers on a dense open subset. Counting Frobenius orbits on a closed subset of smaller dimension gives the estimates for the exceptional classes. We also determine the right idealizer after replacing the Frobenius operator by a power and obtain arbitrarily many inequivalent codes with common parameters and right idealizers of distinct orders.",
+      "authors": [
+        "Haojie Chen",
+        "Chuangqiang Hu",
+        "Guorui Ma"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "cs.IT",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.40945",
+      "url": "https://arxiv.org/abs/2612.40945",
+      "title": "A Torelli theorem for the moduli space of framed Higgs bundles",
+      "abstract": "Let $X$ be a smooth complex projective curve of genus at least two and let $D$ be a non-zero reduced effective divisor on $X$. We prove that, in any degree, the moduli space of stable $K_X(D)$-twisted Higgs bundles of rank $r\\geq2$ framed along $D$ determines $r$ and the pair $(X,D)$. We describe the affinisation in terms of the Hitchin map, the framed residues and the group of principal divisors supported on $D$.",
+      "authors": [
+        "Sudarshan Gurjar",
+        "Marina Logares"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.40928",
+      "url": "https://arxiv.org/abs/2612.40928",
+      "title": "Skein modules via perverse sheaves",
+      "abstract": "In cohomological Donaldson-Thomas theory a central role is played by critical cohomology of moduli stacks. In this paper we relate the critical cohomology of the G-character stack of a closed oriented 3-manifold M, where G is a connected reductive group, to the G-skein module of M. As a particular case, for G = SL_2(C) we identify the zeroth framed complexified instanton Floer homology of Abouzaid-Manolescu with the completed generic Kauffman bracket skein module. These identifications allow us to define a Hall multiplication on completed generic skein modules and provide new estimates on the dimensions of generic skein modules for finite character stacks.",
+      "authors": [
+        "Sam Gunningham",
+        "Pavel Safronov"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "math.QA",
+        "math.AG",
+        "math.GT"
+      ]
+    },
+    {
+      "id": "2612.40665",
+      "url": "https://arxiv.org/abs/2612.40665",
+      "title": "Geometric Separation of Variables for Hodge Moduli",
+      "abstract": "We give a geometric realization of the separation of variables pioneered by Sklyanin and developed for Hitchin systems by Gorsky, Nekrasov, and Rubtsov. For a smooth projective complex curve of genus at least two, we construct relative Lagrangian correspondences between Hodge moduli spaces and Calogero-Moser spaces over the Hodge line. Motivated by work of Dinh, Teschner, Dimakis, and the second author, we construct these correspondences using moduli of $λ$-connections equipped with generically cyclic line inclusions. Beyond generic cyclicity, no further restrictions are imposed; in particular, our construction allows arbitrary defect divisors and, on the Higgs side, arbitrary spectral curves. The associated Baker-Akhiezer subschemes and distilled parameters encode the Hecke modifications relating Higgs bundles and connections to points of the Hitchin section and meromorphic opers, respectively. We identify Calogero-Moser spaces as moduli spaces of distilled parameters. We give five equivalent descriptions, including those via scalar differential equations, Hecke modifications, and truncated connections. In particular, the symplectic identification of the moduli spaces of truncated connections with Calogero-Moser spaces generalizes the separation-of-variables map of Dinh and Teschner to arbitrary rank and nonreduced defect divisors. Our approach to defining these invariants is purely algebraic, treats Higgs bundles and connections uniformly in families over the Hodge line, and applies to arbitrary dominant coweights. We discuss the quantization of these correspondences and its relation to quantum integrable systems and geometric Langlands, including the Drinfeld-Laumon construction and geometric Whittaker theory. We also explore possible links to Liouville and Toda conformal field theories, gauge theory via the extended Bogomolny equations, and Fukaya categories.",
+      "authors": [
+        "Daebeom Choi",
+        "Shengjing Xu"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "math.AG",
+        "math-ph",
+        "math.SG"
+      ]
+    },
+    {
+      "id": "2612.40463",
+      "url": "https://arxiv.org/abs/2612.40463",
+      "title": "Stability of syzygy bundles of Gieseker stable sheaves on surfaces",
+      "abstract": "Let $E$ be a torsion-free sheaf on a smooth complex projective surface with an ample divisor $H$. We prove that the syzygy bundle of $E(m)$ is slope (semi)stable for all large $m$ if and only if $E$ is Gieseker (semi)stable. For large $m$ this gives a closed immersion of moduli spaces of stable sheaves. We also give counterexamples to a theorem of Misra and Ray.",
+      "authors": [
+        "Soham Mondal"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.39645",
       "url": "https://arxiv.org/abs/2612.39645",
@@ -416,81 +525,6 @@
       ],
       "published": "2026-12-19",
       "updated": "2026-12-19",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.31252",
-      "url": "https://arxiv.org/abs/2612.31252",
-      "title": "Finiteness of logarithmic Hitchin systems of fixed dimension",
-      "abstract": "A Hitchin system is a symplectic leaf of the moduli space of logarithmic $G$-Higgs pairs on a pointed curve, together with its Hitchin map. We ask how many leaves of dimension $2r$ occur, up to isomorphism, over all classical groups $G$ and all nilpotent residues. We prove that on a fixed pointed curve there are finitely many such varieties, except for $SL(n)$ in genus $g \\ge 1$, where each leaf is an abelian cover of one of finitely many varieties. The proof rests on a necessary condition for the existence of a stable pair on $\\mathbb{P}^1$, which extends a condition of Crawley-Boevey to all classical groups and all bundles of degree $0$. The bounds are explicit: a stable pair with $G\\subset GL(n)$ whose leaf has dimension $2r>0$ has $n \\le 40r+721$, $g\\le r+1$, and at most $2n+4r$ poles. Every other leaf is assembled from stable pairs for smaller groups. Leaves of dimension zero are the exception: they occur for infinitely many groups. Their residue data lie in $37$ sporadic cases and seven infinite families, and every datum of one family is realized.",
-      "authors": [
-        "Victor Alekseev"
-      ],
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "categories": [
-        "math.AG",
-        "math-ph"
-      ]
-    },
-    {
-      "id": "2612.31212",
-      "url": "https://arxiv.org/abs/2612.31212",
-      "title": "Automorphisms and Torelli theorems for Hilbert squares and cubes",
-      "abstract": "For a smooth projective variety $X$ of dimension $\\geq 3$ and a positive integer $n$, the Hilbert scheme of points $X^{[n]}$ is a smooth projective variety if and only if $n\\leq 3$. We show that in this case any automorphism of $X^{[n]}$ preserves the big diagonal. Using this we show that any automorphism of $X^{[n]}$ is natural for a large class of varieties $X$. We also obtain a Torelli-type theorem: $X$ can be recovered from $X^{[n]}$ for each $n\\leq 3$. As an intermediate result, we characterize when $X^{[2]}$ is Fano for a threefold $X$, and when $X^{[3]}$ is Fano for any $X$ of dimension $\\geq 3$.",
-      "authors": [
-        "Supravat Sarkar"
-      ],
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.31187",
-      "url": "https://arxiv.org/abs/2612.31187",
-      "title": "Spinor measures and the geometry of odd moduli",
-      "abstract": "We study how the geometry of odd moduli governs the structure of the spinor-valued measure on supermoduli spaces with Ramond punctures. By relating infinitesimal periods to multiplication of sections on spin curves, we determine the charge sectors that occur and their generic orders of vanishing in the odd directions. We also identify the obstruction to spin invariance of the balanced sector. A Lagrangian presentation of the derived period complex establishes the Ward identities for arbitrary Ramond counts, including components with empty good locus. The geometry of the cohomology jump locus is captured by an intrinsic Pfaffian ideal whose tenth power defines the vanishing scheme of the measure. We obtain refined vanishing estimates and prove that, in the absence of Ramond punctures, the measure vanishes identically for opposite spin parities in every genus.",
-      "authors": [
-        "Mauricio Corrêa",
-        "Ron Donagi",
-        "Simone Noja"
-      ],
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "categories": [
-        "math.AG",
-        "hep-th"
-      ]
-    },
-    {
-      "id": "2612.31087",
-      "url": "https://arxiv.org/abs/2612.31087",
-      "title": "On some non-basic moduli spaces of $p$-adic Shtukas",
-      "abstract": "For $[b], [b'] \\in B(G)$, we study the non-empty Newton stratum $\\Gr_{G,\\le μ,b}^{[b']}$ in the $\\Bpdr$-affine Grassmannian under the Hodge-Newton decomposable condition. We show that this non-basic Newton stratum $\\Gr_{G,\\le μ,b}^{[b']}$ is a parabolic induction. From this, we can show a Shtuka analogue of Boyer's trick. As an application, we remove the minuscule condition in \\cite[Theorem 1.1]{Ham} and \\cite[Theorem 4.13]{HI}.",
-      "authors": [
-        "Junwei Wu"
-      ],
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.30692",
-      "url": "https://arxiv.org/abs/2612.30692",
-      "title": "Equivariant vector bundles with and without moduli",
-      "abstract": "We classify equivariant vector bundles on $\\mathbf{P}^n$ of rank at most $\\binom{n}{3}$, and show that up to twists by line bundles, there are only finitely many. We also construct several families of non-isomorphic indecomposable equivariant bundles of rank $r_n=O(n^4)$. Our study relies on the standard description of equivariant bundles as representations of an infinite quiver with relations. We use the theory of quiver representations to construct a large number of either locally rigid equivariant bundles, or families of arbitrarily large complexity.",
-      "authors": [
-        "Laurent Manivel",
-        "André Hirschowitz"
-      ],
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
       "categories": [
         "math.AG"
       ]

@@ -1,6 +1,48 @@
-# arXiv 代数几何模空间周报 (2026-12-18 至 2026-12-24)
+# arXiv 代数几何模空间周报 (2026-12-19 至 2026-12-25)
 
-共找到 **31** 篇候选论文。
+共找到 **33** 篇候选论文。
+
+## [On Numerically Flat Bundles on GIT Quotients](https://arxiv.org/abs/2612.41353)
+- **日期：** 2026-12-24  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Arjun Paul
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\!\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty.
+
+## [Birational equivalence of non-rectifiable lines](https://arxiv.org/abs/2612.41177)
+- **日期：** 2026-12-24  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Jérémy Blanc, Parnashree Ghosh
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We study non-rectifiable lines in the affine plane, over a field of positive characteristic. We show that two such curves are birationally equivalent if and only if they are equivalent, and give the description of equivalences between two given lines.
+
+## [Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules](https://arxiv.org/abs/2612.41117)
+- **日期：** 2026-12-24  |  **相关度：** 1  |  **分类：** cs.IT, math.AG
+- **作者：** Haojie Chen, Chuangqiang Hu, Guorui Ma
+- **匹配主题：** moduli
+- **概述（原摘要节选）：** We count equivalence classes of optimal rank-metric codes with rank-locality obtained by evaluating linearized polynomials at torsion points of Drinfeld modules. Fix the coefficient ring, characteristic, rank $R$, and $\ell\geqslant2$ distinct degree-one primes defining the repair groups.
+
+## [A Torelli theorem for the moduli space of framed Higgs bundles](https://arxiv.org/abs/2612.40945)
+- **日期：** 2026-12-24  |  **相关度：** 9  |  **分类：** math.AG
+- **作者：** Sudarshan Gurjar, Marina Logares
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** Let $X$ be a smooth complex projective curve of genus at least two and let $D$ be a non-zero reduced effective divisor on $X$. We prove that, in any degree, the moduli space of stable $K_X(D)$-twisted Higgs bundles of rank $r\geq2$ framed along $D$ determines $r$ and the pair $(X,D)$.
+
+## [Skein modules via perverse sheaves](https://arxiv.org/abs/2612.40928)
+- **日期：** 2026-12-24  |  **相关度：** 4  |  **分类：** math.QA, math.AG, math.GT
+- **作者：** Sam Gunningham, Pavel Safronov
+- **匹配主题：** moduli, moduli stack, moduli stacks, donaldson-thomas
+- **概述（原摘要节选）：** In cohomological Donaldson-Thomas theory a central role is played by critical cohomology of moduli stacks. In this paper we relate the critical cohomology of the G-character stack of a closed oriented 3-manifold M, where G is a connected reductive group, to the G-skein module of M.
+
+## [Geometric Separation of Variables for Hodge Moduli](https://arxiv.org/abs/2612.40665)
+- **日期：** 2026-12-24  |  **相关度：** 8  |  **分类：** math.AG, math-ph, math.SG
+- **作者：** Daebeom Choi, Shengjing Xu
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We give a geometric realization of the separation of variables pioneered by Sklyanin and developed for Hitchin systems by Gorsky, Nekrasov, and Rubtsov. For a smooth projective complex curve of genus at least two, we construct relative Lagrangian correspondences between Hodge moduli spaces and Calogero-Moser spaces over the Hodge line.
+
+## [Stability of syzygy bundles of Gieseker stable sheaves on surfaces](https://arxiv.org/abs/2612.40463)
+- **日期：** 2026-12-24  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Soham Mondal
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $E$ be a torsion-free sheaf on a smooth complex projective surface with an ample divisor $H$. We prove that the syzygy bundle of $E(m)$ is slope (semi)stable for all large $m$ if and only if $E$ is Gieseker (semi)stable.
 
 ## [The classification of Enriques manifolds of $\mathrm{K3}^{[n]}$-type](https://arxiv.org/abs/2612.39645)
 - **日期：** 2026-12-23  |  **相关度：** 2  |  **分类：** math.AG
@@ -157,36 +199,6 @@
 - **作者：** Junwu Tu
 - **匹配主题：** moduli, moduli space
 - **概述（原摘要节选）：** Let $\widetilde{M}$ be a miniversal moduli space of pairs $(X,Ω)$ consisting of a simply connected smooth projective Calabi-Yau threefold and a nowhere-vanishing holomorphic volume form on it. Following Witten's interpretation of Bershadsky-Cecotti-Ooguri-Vafa's holomorphic anomaly equation, Costello conjectured that the generating function of categorical enumerative invariants is a projectively flat section of a certain Fock bundle over $\widetilde{M}$.
-
-## [Finiteness of logarithmic Hitchin systems of fixed dimension](https://arxiv.org/abs/2612.31252)
-- **日期：** 2026-12-18  |  **相关度：** 2  |  **分类：** math.AG, math-ph
-- **作者：** Victor Alekseev
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** A Hitchin system is a symplectic leaf of the moduli space of logarithmic $G$-Higgs pairs on a pointed curve, together with its Hitchin map. We ask how many leaves of dimension $2r$ occur, up to isomorphism, over all classical groups $G$ and all nilpotent residues.
-
-## [Automorphisms and Torelli theorems for Hilbert squares and cubes](https://arxiv.org/abs/2612.31212)
-- **日期：** 2026-12-18  |  **相关度：** 1  |  **分类：** math.AG
-- **作者：** Supravat Sarkar
-- **匹配主题：** hilbert scheme
-- **概述（原摘要节选）：** For a smooth projective variety $X$ of dimension $\geq 3$ and a positive integer $n$, the Hilbert scheme of points $X^{[n]}$ is a smooth projective variety if and only if $n\leq 3$. We show that in this case any automorphism of $X^{[n]}$ preserves the big diagonal.
-
-## [Spinor measures and the geometry of odd moduli](https://arxiv.org/abs/2612.31187)
-- **日期：** 2026-12-18  |  **相关度：** 8  |  **分类：** math.AG, hep-th
-- **作者：** Mauricio Corrêa, Ron Donagi, Simone Noja
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We study how the geometry of odd moduli governs the structure of the spinor-valued measure on supermoduli spaces with Ramond punctures. By relating infinitesimal periods to multiplication of sections on spin curves, we determine the charge sectors that occur and their generic orders of vanishing in the odd directions.
-
-## [On some non-basic moduli spaces of $p$-adic Shtukas](https://arxiv.org/abs/2612.31087)
-- **日期：** 2026-12-18  |  **相关度：** 12  |  **分类：** math.AG
-- **作者：** Junwei Wu
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** For $[b], [b'] \in B(G)$, we study the non-empty Newton stratum $\Gr_{G,\le μ,b}^{[b']}$ in the $\Bpdr$-affine Grassmannian under the Hodge-Newton decomposable condition. We show that this non-basic Newton stratum $\Gr_{G,\le μ,b}^{[b']}$ is a parabolic induction.
-
-## [Equivariant vector bundles with and without moduli](https://arxiv.org/abs/2612.30692)
-- **日期：** 2026-12-18  |  **相关度：** 6  |  **分类：** math.AG
-- **作者：** Laurent Manivel, André Hirschowitz
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We classify equivariant vector bundles on $\mathbf{P}^n$ of rank at most $\binom{n}{3}$, and show that up to twists by line bundles, there are only finitely many. We also construct several families of non-isomorphic indecomposable equivariant bundles of rank $r_n=O(n^4)$.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
