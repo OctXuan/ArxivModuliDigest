@@ -1,9 +1,9 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-25T18:44:23.040723+00:00",
+  "generated_at": "2026-12-26T17:41:26.102646+00:00",
   "period": {
-    "start": "2026-12-19",
-    "end": "2026-12-25"
+    "start": "2026-12-20",
+    "end": "2026-12-26"
   },
   "papers": [
     {
@@ -511,20 +511,6 @@
       ],
       "published": "2026-12-20",
       "updated": "2026-12-20",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.31896",
-      "url": "https://arxiv.org/abs/2612.31896",
-      "title": "Geometry from B-model categorical enumerative invariants",
-      "abstract": "Let $\\widetilde{M}$ be a miniversal moduli space of pairs $(X,Ω)$ consisting of a simply connected smooth projective Calabi-Yau threefold and a nowhere-vanishing holomorphic volume form on it. Following Witten's interpretation of Bershadsky-Cecotti-Ooguri-Vafa's holomorphic anomaly equation, Costello conjectured that the generating function of categorical enumerative invariants is a projectively flat section of a certain Fock bundle over $\\widetilde{M}$. In this paper, we prove Costello's conjecture. A similar consideration using holomorphic polarizations yields a canonical quantization of $\\widetilde{M}$ in the sense of Kontsevich-Soibelman. Finally, we consider the moduli space $\\mathcal{P}$ of extended Calabi-Yau structures consisting of triples $(X,Ω,s)$ where $s$ is a splitting of the Hodge filtration. The space $\\mathcal{P}$ forms a principal $G$-bundle over $\\widetilde{M}$, whose geometry provides a natural framework to study the holomorphic anomaly equation and the finite generation property of Yamaguchi-Yau.",
-      "authors": [
-        "Junwu Tu"
-      ],
-      "published": "2026-12-19",
-      "updated": "2026-12-19",
       "categories": [
         "math.AG"
       ]

@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-12-19 至 2026-12-25)
+# arXiv 代数几何模空间周报 (2026-12-20 至 2026-12-26)
 
-共找到 **33** 篇候选论文。
+共找到 **32** 篇候选论文。
 
 ## [On Numerically Flat Bundles on GIT Quotients](https://arxiv.org/abs/2612.41353)
 - **日期：** 2026-12-24  |  **相关度：** 3  |  **分类：** math.AG
@@ -193,12 +193,6 @@
 - **作者：** Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections.
-
-## [Geometry from B-model categorical enumerative invariants](https://arxiv.org/abs/2612.31896)
-- **日期：** 2026-12-19  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Junwu Tu
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Let $\widetilde{M}$ be a miniversal moduli space of pairs $(X,Ω)$ consisting of a simply connected smooth projective Calabi-Yau threefold and a nowhere-vanishing holomorphic volume form on it. Following Witten's interpretation of Bershadsky-Cecotti-Ooguri-Vafa's holomorphic anomaly equation, Costello conjectured that the generating function of categorical enumerative invariants is a projectively flat section of a certain Fock bundle over $\widetilde{M}$.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
