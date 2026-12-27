@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-12-20 至 2026-12-26)
+# arXiv 代数几何模空间周报 (2026-12-21 至 2026-12-27)
 
-共找到 **32** 篇候选论文。
+共找到 **30** 篇候选论文。
 
 ## [On Numerically Flat Bundles on GIT Quotients](https://arxiv.org/abs/2612.41353)
 - **日期：** 2026-12-24  |  **相关度：** 3  |  **分类：** math.AG
@@ -181,18 +181,6 @@
 - **作者：** Boris Botvinnik, Alexander I. Suciu
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** Let $M_\ell(S^n)$ be the space of $\ell$ distinct labeled points on $S^n$ modulo the full Möbius group. For $n\le\ell-2$ it is a rank-truncated slice of the positive semidefinite (PSD) cone minus a union of exposed faces, hence contractible in the stable range $n\ge\ell-2$; for $n=\ell-3$ its rational $H^*_c$ is $Q^{(\ell-2)!}$ in degree $\ell-3$ and $Q$ in top degree.
-
-## [Moduli spaces of semistable sheaves on primitive symplectic surfaces](https://arxiv.org/abs/2612.33188)
-- **日期：** 2026-12-20  |  **相关度：** 12  |  **分类：** math.AG
-- **作者：** Filippo Papallo
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** A primitive symplectic surface is a compact surface $Σ$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves. In this paper, we study moduli spaces of Gieseker semistable sheaves on a projective such $Σ$ and show that, under suitable numerical conditions, their normalisations are primitive symplectic varieties (PSVs), i.e. the singular analogues of hyperkähler manifolds.
-
-## [Boomerangs, elliptic curves and del Pezzo surfaces](https://arxiv.org/abs/2612.33046)
-- **日期：** 2026-12-20  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

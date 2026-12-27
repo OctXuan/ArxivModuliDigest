@@ -1,9 +1,9 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-26T17:41:26.102646+00:00",
+  "generated_at": "2026-12-27T18:05:35.300726+00:00",
   "period": {
-    "start": "2026-12-20",
-    "end": "2026-12-26"
+    "start": "2026-12-21",
+    "end": "2026-12-27"
   },
   "papers": [
     {
@@ -483,36 +483,6 @@
         "math.AG",
         "math.CO",
         "math.DG"
-      ]
-    },
-    {
-      "id": "2612.33188",
-      "url": "https://arxiv.org/abs/2612.33188",
-      "title": "Moduli spaces of semistable sheaves on primitive symplectic surfaces",
-      "abstract": "A primitive symplectic surface is a compact surface $Σ$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves. In this paper, we study moduli spaces of Gieseker semistable sheaves on a projective such $Σ$ and show that, under suitable numerical conditions, their normalisations are primitive symplectic varieties (PSVs), i.e. the singular analogues of hyperkähler manifolds. The main idea of the proof is to compare various moduli spaces via the minimal resolution $π: S\\toΣ$: indeed, each such normalisation is the contraction of a moduli space of twisted semistable perverse coherent sheaves on $S$, which is a hyperkähler manifold of $\\mathrm{K3}^{[n]}$-type.",
-      "authors": [
-        "Filippo Papallo"
-      ],
-      "published": "2026-12-20",
-      "updated": "2026-12-20",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.33046",
-      "url": "https://arxiv.org/abs/2612.33046",
-      "title": "Boomerangs, elliptic curves and del Pezzo surfaces",
-      "abstract": "We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections. They also parameterise what we call boomerangs: filtrations of the zero object in $D^b\\mathrm{Coh}(C)$ with semistable factors of ascending phase. Our main result relates moduli spaces of boomerangs with certain fixed numerical types to complements of embeddings of $C$ as an anti-canonical divisor in a del Pezzo surface.",
-      "authors": [
-        "Pierrick Bousseau",
-        "Tom Bridgeland",
-        "Luca Giovenzana"
-      ],
-      "published": "2026-12-20",
-      "updated": "2026-12-20",
-      "categories": [
-        "math.AG"
       ]
     }
   ]
