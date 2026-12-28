@@ -1,6 +1,6 @@
-# arXiv 代数几何模空间周报 (2026-12-21 至 2026-12-27)
+# arXiv 代数几何模空间周报 (2026-12-22 至 2026-12-28)
 
-共找到 **30** 篇候选论文。
+共找到 **19** 篇候选论文。
 
 ## [On Numerically Flat Bundles on GIT Quotients](https://arxiv.org/abs/2612.41353)
 - **日期：** 2026-12-24  |  **相关度：** 3  |  **分类：** math.AG
@@ -115,72 +115,6 @@
 - **作者：** Ernesto Girondo
 - **匹配主题：** moduli
 - **概述（原摘要节选）：** Given a number field $K$, we construct a plane tree $T$ with field of moduli $K$. Its regular covering is the quotient of a quasiplatonic curve $X$ by its full automorphism group, and both the covering and $X$ also have field of moduli $K$.
-
-## [Gromov-Witten invariants with weighted twisted stable maps](https://arxiv.org/abs/2612.36009)
-- **日期：** 2026-12-21  |  **相关度：** 11  |  **分类：** math.AG
-- **作者：** Rachel Webb
-- **匹配主题：** moduli, moduli space, stable map, stable maps, gromov-witten
-- **概述（原摘要节选）：** For a smooth proper tame Deligne-Mumford stack $X$ with projective coarse moduli space, we define twisted Gromov-Witten invariants of $X$ with respect to weight data $ (a_1, \ldots, a_n) \in (0, 1]^n$, using the theory of generalized log twisted curves and stable maps developed by Olsson and the author. Unlike the projective case, weighted twisted invariants depend on the value of $(a_1, \ldots, a_n)$ in general.
-
-## [Analytic Good Moduli Spaces](https://arxiv.org/abs/2612.35767)
-- **日期：** 2026-12-21  |  **相关度：** 12  |  **分类：** math.AG, math.CV
-- **作者：** Yung-Chen Li
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change. For quotient stacks, we identify them with analytic Hilbert quotients.
-
-## [Ramond correlators and the spinor-valued superstring measure](https://arxiv.org/abs/2612.35607)
-- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** hep-th, math.AG
-- **作者：** Ron Donagi
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We compare the geometric spinor-valued superstring measure with the paired fixed-spin Ramond-Neveu-Schwarz block in flat ten-dimensional spacetime. In genus $g\geq 1$, we take $2r\geq 2$ Ramond-Ramond ground states at zero external momenta and integrate the common loop momentum.
-
-## [Bundles with non-reductive structure group and Hitchin-Kobayashi correspondence](https://arxiv.org/abs/2612.35430)
-- **日期：** 2026-12-21  |  **相关度：** 1  |  **分类：** math.DG, math.AG
-- **作者：** Oscar García-Prada, Diego Ruiz-Cases
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We propose a gauge-theoretical approach to the moduli problem of classifying holomorphic principal bundles with a connected complex non-reductive structure group over a compact Kähler manifold and prove a Hitchin-Kobayashi correspondence when the structure group is a parabolic subgroup of a connected reductive group. To do this, we first study holomorphic structures on bundles with a connected complex non-reductive structure group and use this to generalize the Chern-Singer…
-
-## [Fourier-Mukai Realizations of Walls on Twisted Surfaces](https://arxiv.org/abs/2612.35394)
-- **日期：** 2026-12-21  |  **相关度：** 4  |  **分类：** math.AG
-- **作者：** Howard Nuer, Tuomas Tajakka, Sofia Tirabassi
-- **匹配主题：** moduli, moduli space, moduli spaces, moduli stack
-- **概述（原摘要节选）：** Let $S$ be a smooth projective minimal complex surface of Kodaira dimension zero, $α$ a Brauer class on $S$ and $v$ a numerical class of positive square for the negative Euler pairing. We study moduli spaces of Bridgeland semistable objects on an actual $v$-wall in the distinguished component.
-
-## [The all-genus LG/CY correspondence for Fermat hypersurfaces and diagonal quotients](https://arxiv.org/abs/2612.35375)
-- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Huai-Liang Chang, Qian Chao, Huijun Fan
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** For the Fermat quintic, we prove the CY/LG correspondence in all genera. The key to the proof is that CY/LG analytic continuation is intrinsic to the geometry of the moduli space of mixed-spin-$P$ (MSP) fields and is encoded in its $R$-matrices.
-
-## [Projectivity of Bridgeland Moduli Spaces on Twisted Varieties](https://arxiv.org/abs/2612.35369)
-- **日期：** 2026-12-21  |  **相关度：** 12  |  **分类：** math.AG
-- **作者：** Howard Nuer, Tuomas Tajakka, Sofia Tirabassi
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** Let $X$ be a smooth projective complex variety, $α$ a Brauer class on $X$ and $σ$ a Bridgeland stability condition on the bounded derived category of $α$-twisted coherent sheaves. We give a criterion for the projectivity of the good moduli spaces of $σ$-semistable objects of fixed numerical class and phase.
-
-## [The Noether--Lefschetz conjecture and effective cones of orthogonal modular varieties](https://arxiv.org/abs/2612.35358)
-- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Shi He
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** For the moduli space $\mathcal{F}_{2d}$ of quasi-polarized K3 surfaces of degree $2d$, we prove that the Noether--Lefschetz (NL) cone is strictly contained in the effective cone for all $d\geq 183$ and many smaller values of $d$. More generally, for the orthogonal modular variety $\mathcal{F}_Λ=\mathcal{D}_Λ/Γ$ associated with an even lattice $Λ$ of signature $(2,n)$ with $n\geq 3$ that splits off two hyperbolic planes, these two cones differ whenever $n$ or the…
-
-## [Positivity in equivariant quantum $K$-theory of $G/P$](https://arxiv.org/abs/2612.35179)
-- **日期：** 2026-12-21  |  **相关度：** 3  |  **分类：** math.AG
-- **作者：** Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin
-- **匹配主题：** moduli, moduli space, gromov-witten
-- **概述（原摘要节选）：** We prove a positivity result for the structure constants in products of Schubert classes in the torus-equivariant quantum $K$-theory of a generalized flag manifold $G/P$. The proof uses a variant of the Kawamata--Viehweg vanishing theorem applied to a divisor on a resolution of a Gromov-Witten subvariety of the Kontsevich moduli space.
-
-## [Lorentzian polynomiality and a local limit theorem for super intersection numbers](https://arxiv.org/abs/2612.34947)
-- **日期：** 2026-12-21  |  **相关度：** 2  |  **分类：** math.AG, math-ph, math.DG
-- **作者：** Xuanyu Huang, Kefeng Liu, Hao Xu, Yanhui Zhi
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Hashemi~\cite{H} proved that the exponential generating polynomials for mixed intersections of $ψ$-, $κ$- and $λ$-classes on the moduli space of stable curves are Lorentzian, thereby settling the balancing conjecture of Liu and Xu. We generalize Hashemi's work to super intersection numbers and prove the corresponding balancing inequalities.
-
-## [Topology of the moduli spaces $M_{\ell}(S^n)$ and $\overline{M}_{\ell}(S^n)$](https://arxiv.org/abs/2612.34627)
-- **日期：** 2026-12-21  |  **相关度：** 12  |  **分类：** math.AT, math.AG, math.CO, math.DG
-- **作者：** Boris Botvinnik, Alexander I. Suciu
-- **匹配主题：** moduli, moduli space, moduli spaces
-- **概述（原摘要节选）：** Let $M_\ell(S^n)$ be the space of $\ell$ distinct labeled points on $S^n$ modulo the full Möbius group. For $n\le\ell-2$ it is a rank-truncated slice of the positive semidefinite (PSD) cone minus a union of exposed faces, hence contractible in the stable range $n\ge\ell-2$; for $n=\ell-3$ its rational $H^*_c$ is $Q^{(\ell-2)!}$ in degree $\ell-3$ and $Q$ in top degree.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
