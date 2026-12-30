@@ -1,6 +1,54 @@
-# arXiv 代数几何模空间周报 (2026-12-23 至 2026-12-29)
+# arXiv 代数几何模空间周报 (2026-12-24 至 2026-12-30)
 
-共找到 **25** 篇候选论文。
+共找到 **29** 篇候选论文。
+
+## [Derivation of the Painlevé VI Equation and the Garnier System via Kodaira--Spencer Theory](https://arxiv.org/abs/2612.47079)
+- **日期：** 2026-12-29  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Arata Komyo
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We present a direct algebro-geometric derivation of Okamoto's Hamiltonian form of the Garnier system from the viewpoint of isomonodromic deformations. Using the deformation theory of quasi-parabolic connections developed by Inaba--Iwasaki--Saito and Inaba, together with the Kodaira--Spencer theory for $(\mathbb{P}^1, D(\mathbf{t}))$, we intrinsically formulate the isomonodromic deformation as a splitting of the tangent bundle over the moduli space of connections.
+
+## [Linear bounds for generalized theta functions](https://arxiv.org/abs/2612.46892)
+- **日期：** 2026-12-29  |  **相关度：** 3  |  **分类：** math.AG
+- **作者：** Xucheng Zhang
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve. For every integer $m \geq 2$, the $m$-th tensor power is globally generated when $r \leq 2m+1$ on fixed-determinant moduli and when $r<2m$ on the full moduli space, in every degree.
+
+## [The Göttsche-Mellit Conjecture via Wall-Crossing](https://arxiv.org/abs/2612.46717)
+- **日期：** 2026-12-29  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Wei-Ping Li, Wanmin Liu, Zhongyi Shi
+- **匹配主题：** hilbert scheme, hilbert schemes
+- **概述（原摘要节选）：** We prove Göttsche and Mellit's conjectural product formula for the universal series associated with $K_S^2$ in the refined Verlinde and Segre formulas for Hilbert schemes of points on a surface $S$. We use wall-crossing for perverse coherent sheaves to compute the blowup factor for the generating series of tautological Chern integrals.
+
+## [On the rational simple connectedness of horospherical varieties](https://arxiv.org/abs/2612.46535)
+- **日期：** 2026-12-29  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Junhui Zhu
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We prove that every smooth projective horospherical variety of Picard number one over $\mathbb{C}$ is strongly rationally simply connected. More precisely, for every such variety $X$, there exist constants $a_X\geq 1$ and $b_X\geq 0$ such that, for all integers $m\geq 2$ and $d\geq a_Xm+b_X$, the evaluation morphism $\operatorname{ev}_{d,m}\colon M_{d,m}\to X^m$ from the canonical irreducible component $M_{d,m}$ of the Kontsevich moduli space $\overline{M}_{0,m}(X,d)$ is…
+
+## [BV-algebras on stable graphs and the gluing identities of cohomological field theories](https://arxiv.org/abs/2612.46324)
+- **日期：** 2026-12-29  |  **相关度：** 3  |  **分类：** math.AG, hep-th
+- **作者：** Wu-yen Chuang, Yi-Jing Tseng
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Differential forms representing the cycle classes of a Chow-valued cohomological field theory need not satisfy the gluing identities exactly. For an ungraded state space over $\mathbb C$, we construct a differential graded Batalin--Vilkovisky algebra on stable graphs and correct these discrepancies on products of moduli spaces of stable curves.
+
+## [Stable perverse coherent sheaves on the blow-up, quantum toroidal gl_{1|1} algebra and O(-mC)-twist](https://arxiv.org/abs/2612.46245)
+- **日期：** 2026-12-29  |  **相关度：** 3  |  **分类：** math.AG, hep-th, math-ph, math.QA
+- **作者：** Hiroaki Kanno, Ryo Ohkawa, Jun'ichi Shiraishi
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We employ the quiver description of the moduli space of the perverse coherent sheaves E on the blow-up \widehat{P}^2 to construct a representation of the shifted quantum toroidal algebra U_{q,t}(\widehat{\widehat{gl}}_{1|1}) by the correspondence. In the quiver description the space of stability parameters is decomposed into the chambers C_m.
+
+## [Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations](https://arxiv.org/abs/2612.45979)
+- **日期：** 2026-12-29  |  **相关度：** 1  |  **分类：** math.AG
+- **作者：** Bohan Fang, Chiu-Chu Melissa Liu, Song Yu, Zhengyu Zong
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** We prove two structural results on the higher-genus Gromov-Witten theory of toric Calabi-Yau 3-orbifolds: the all-genus Crepant Transformation Conjecture and the Bershadsky-Cecotti-Ooguri-Vafa holomorphic anomaly equations. We establish both results for the closed theory, the primary theory, the equivariant descendant theory with integral structures, and the open theory relative to Aganagic-Vafa branes.
+
+## [Cohomological Hall algebra of affine four-space](https://arxiv.org/abs/2612.45757)
+- **日期：** 2026-12-29  |  **相关度：** 6  |  **分类：** math.AG, hep-th, math-ph, math.RT
+- **作者：** Yalong Cao
+- **匹配主题：** moduli, moduli space, moduli spaces, moduli stack, hilbert scheme, hilbert schemes
+- **概述（原摘要节选）：** We consider the cohomology of a two-periodic complex of coherent sheaves on the moduli stack of zero dimensional sheaves on $\mathbb{C}^4$. We construct an associative Hall product on this cohomology by pull-push along the attracting correspondence.
 
 ## [Non-abelian Brill-Noether divisors and the Kodaira dimension of M_{19} and M_{20}](https://arxiv.org/abs/2612.45211)
 - **日期：** 2026-12-28  |  **相关度：** 2  |  **分类：** math.AG
@@ -32,11 +80,11 @@
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** We show that the existence of tilting bundles is preserved under blowups when the ambient variety and the center both admit tilting bundles. Let $Y$ be a smooth connected projective scheme over a field and $Z$ a nonempty smooth connected closed subscheme of codimension at least two.
 
-## [The P = C Conjecture for Del Pezzo Surfaces](https://arxiv.org/abs/2612.43144)
+## [The $P = C$ Conjecture for Del Pezzo Surfaces](https://arxiv.org/abs/2612.43144)
 - **日期：** 2026-12-27  |  **相关度：** 2  |  **分类：** math.AG
 - **作者：** Lutian Zhao
 - **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** Let $H$ and $β$ be ample integral divisor classes on a smooth complex del Pezzo surface, and let $χ$ be coprime to $H\cdotβ$. On the moduli space $M$ of $H$-stable pure one-dimensional sheaves of class $(β,χ)$, we prove that the perverse filtration of the Hilbert--Chow morphism coincides with the Chern filtration in all degrees.
+- **概述（原摘要节选）：** Given a smooth complex del Pezzo surface $S$, we consider the moduli space $M$ of $H$-stable pure one-dimensional sheaves on $S$ with first Chern class $β$ and Euler characteristic $χ$. Here $H$ and $β$ are ample integral divisor classes and $χ$ is coprime to $H\cdotβ$.
 
 ## [Analytic geometry of moduli of curves and bundles](https://arxiv.org/abs/2612.43121)
 - **日期：** 2026-12-27  |  **相关度：** 8  |  **分类：** math.AG, hep-th
@@ -127,30 +175,6 @@
 - **作者：** Soham Mondal
 - **匹配主题：** moduli, moduli space, moduli spaces
 - **概述（原摘要节选）：** Let $X$ be a smooth projective surface over an algebraically closed field of arbitrary characteristic. Let $H$ be ample and let $E$ be a nonzero torsion-free sheaf on $X$.
-
-## [The classification of Enriques manifolds of $\mathrm{K3}^{[n]}$-type](https://arxiv.org/abs/2612.39645)
-- **日期：** 2026-12-23  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Emanuele Macrì, Giovanni Mongardi
-- **匹配主题：** moduli, moduli space
-- **概述（原摘要节选）：** We show that an Enriques manifold whose universal covering is a hyper-Kähler manifold of $\mathrm{K3}^{[n]}$-type is always associated to an Enriques surface. More precisely, we show that a group of automorphisms of prime order on a hyper-Kähler manifold $X$ of $\mathrm{K3}^{[n]}$-type has always fixed points, unless the order is 2, $X$ is isomorphic to a moduli space of Bridgeland stable twisted complexes on a K3 surface $S$, and the involution is induced from a fixed…
-
-## [K3 Surfaces from Tetrahedral Volume](https://arxiv.org/abs/2612.39199)
-- **日期：** 2026-12-23  |  **相关度：** 1  |  **分类：** math.AG, gr-qc
-- **作者：** Santanu Antu, Charles F. Doran, Hal M. Haggard, Eric Pichon-Pharabod
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** Fixing four face areas leaves a two-dimensional tetrahedral shape space whose Gram determinant is the fourth power of Euclidean volume. We complexify this geometry, distinguish the unoriented Gram quotient from its orientation double cover, and construct from the zero-volume cubic and its marked line an order-four cyclic K3 surface.
-
-## [A proof of Nekrasov's magnificent four conjecture via the degeneration formula](https://arxiv.org/abs/2612.38950)
-- **日期：** 2026-12-23  |  **相关度：** 1  |  **分类：** math.AG, hep-th, math-ph
-- **作者：** Xiaolong Liu
-- **匹配主题：** donaldson-thomas
-- **概述（原摘要节选）：** We give a new proof of Nekrasov's magnificent four conjecture via a degeneration formula and a quantum difference equation. We also compute the zero-dimensional $K$-theoretic Donaldson-Thomas invariants for local curves and surfaces.
-
-## [All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds](https://arxiv.org/abs/2612.38690)
-- **日期：** 2026-12-23  |  **相关度：** 1  |  **分类：** math.AG, math-ph
-- **作者：** Shuai Guo, Felix Janda, Yongbin Ruan
-- **匹配主题：** gromov-witten
-- **概述（原摘要节选）：** We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。

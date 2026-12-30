@@ -1,11 +1,138 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-29T19:59:29.366077+00:00",
+  "generated_at": "2026-12-30T23:35:04.050315+00:00",
   "period": {
-    "start": "2026-12-23",
-    "end": "2026-12-29"
+    "start": "2026-12-24",
+    "end": "2026-12-30"
   },
   "papers": [
+    {
+      "id": "2612.47079",
+      "url": "https://arxiv.org/abs/2612.47079",
+      "title": "Derivation of the Painlevé VI Equation and the Garnier System via Kodaira--Spencer Theory",
+      "abstract": "We present a direct algebro-geometric derivation of Okamoto's Hamiltonian form of the Garnier system from the viewpoint of isomonodromic deformations. Using the deformation theory of quasi-parabolic connections developed by Inaba--Iwasaki--Saito and Inaba, together with the Kodaira--Spencer theory for $(\\mathbb{P}^1, D(\\mathbf{t}))$, we intrinsically formulate the isomonodromic deformation as a splitting of the tangent bundle over the moduli space of connections. By applying the companion normal form and constructing a universal family of quasi-parabolic connections parametrized by the apparent singularities and accessory parameters, we explicitly compute the Kodaira--Spencer map, infinitesimal deformations, and the corresponding isomonodromic 2-form. This computation naturally yields Darboux coordinates and recovers Okamoto's Hamiltonians $K_i$ for the Garnier system. Unlike previous approaches that rely on the residue-trace formula, our framework directly connects isomonodromic deformations with Kodaira--Spencer classes, providing a conceptual basis that is expected to be applicable to future studies of Painlevé-type equations on curves of genus $g \\geq 1$.",
+      "authors": [
+        "Arata Komyo"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.46892",
+      "url": "https://arxiv.org/abs/2612.46892",
+      "title": "Linear bounds for generalized theta functions",
+      "abstract": "We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve. For every integer $m \\geq 2$, the $m$-th tensor power is globally generated when $r \\leq 2m+1$ on fixed-determinant moduli and when $r<2m$ on the full moduli space, in every degree. This proves the base point freeness assertions in two conjectures of Popa.",
+      "authors": [
+        "Xucheng Zhang"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.46717",
+      "url": "https://arxiv.org/abs/2612.46717",
+      "title": "The Göttsche-Mellit Conjecture via Wall-Crossing",
+      "abstract": "We prove Göttsche and Mellit's conjectural product formula for the universal series associated with $K_S^2$ in the refined Verlinde and Segre formulas for Hilbert schemes of points on a surface $S$. We use wall-crossing for perverse coherent sheaves to compute the blowup factor for the generating series of tautological Chern integrals.",
+      "authors": [
+        "Wei-Ping Li",
+        "Wanmin Liu",
+        "Zhongyi Shi"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.46535",
+      "url": "https://arxiv.org/abs/2612.46535",
+      "title": "On the rational simple connectedness of horospherical varieties",
+      "abstract": "We prove that every smooth projective horospherical variety of Picard number one over $\\mathbb{C}$ is strongly rationally simply connected. More precisely, for every such variety $X$, there exist constants $a_X\\geq 1$ and $b_X\\geq 0$ such that, for all integers $m\\geq 2$ and $d\\geq a_Xm+b_X$, the evaluation morphism $\\operatorname{ev}_{d,m}\\colon M_{d,m}\\to X^m$ from the canonical irreducible component $M_{d,m}$ of the Kontsevich moduli space $\\overline{M}_{0,m}(X,d)$ is dominant and has a rationally connected general fiber. In particular, we recover the strong rational simple connectedness of rational homogeneous spaces of Picard number one.",
+      "authors": [
+        "Junhui Zhu"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.46324",
+      "url": "https://arxiv.org/abs/2612.46324",
+      "title": "BV-algebras on stable graphs and the gluing identities of cohomological field theories",
+      "abstract": "Differential forms representing the cycle classes of a Chow-valued cohomological field theory need not satisfy the gluing identities exactly. For an ungraded state space over $\\mathbb C$, we construct a differential graded Batalin--Vilkovisky algebra on stable graphs and correct these discrepancies on products of moduli spaces of stable curves. For representatives closed under $d$ and $d^c$, we solve the quantum master equation by induction on edges using the $dd^c$-lemma. The $d^c$-exact corrections are unique up to gauge transformations fixing the representatives. This extends to Gromov--Witten theory for smooth projective complex targets. For constant maps to the projective line, a choice of metric forces a nonzero one-edge correction. Interior markings yield Bousseau's refined tropical summands at arbitrary cycle rank. Logarithmic comparison and a genus-two Hodge relation recover elliptic plane counts recursively from refined rational counts and their fourth derivatives with respect to $\\log q$, both evaluated at $q=1$.",
+      "authors": [
+        "Wu-yen Chuang",
+        "Yi-Jing Tseng"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG",
+        "hep-th"
+      ]
+    },
+    {
+      "id": "2612.46245",
+      "url": "https://arxiv.org/abs/2612.46245",
+      "title": "Stable perverse coherent sheaves on the blow-up, quantum toroidal gl_{1|1} algebra and O(-mC)-twist",
+      "abstract": "We employ the quiver description of the moduli space of the perverse coherent sheaves E on the blow-up \\widehat{P}^2 to construct a representation of the shifted quantum toroidal algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) by the correspondence. In the quiver description the space of stability parameters is decomposed into the chambers C_m. The algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) acts on the equivariant K-theory group of the moduli space in the zero-chamber C_0, where the fixed points of the torus action are labeled by the super partitions. In the general chamber C_m, the fixed points are mapped to the super partitions by the twist operation E -> E \\otimes O(-mC), where C is the exceptional divisor. The twist operation gives isomorphisms among the moduli spaces in the different chambers. We derive the transformation law of the equivariant characters of the quiver data under the twist and describe the fixed points in terms of the weighted bipartite tree graphs which allow the core-chain decomposition.",
+      "authors": [
+        "Hiroaki Kanno",
+        "Ryo Ohkawa",
+        "Jun'ichi Shiraishi"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG",
+        "hep-th",
+        "math-ph",
+        "math.QA"
+      ]
+    },
+    {
+      "id": "2612.45979",
+      "url": "https://arxiv.org/abs/2612.45979",
+      "title": "Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations",
+      "abstract": "We prove two structural results on the higher-genus Gromov-Witten theory of toric Calabi-Yau 3-orbifolds: the all-genus Crepant Transformation Conjecture and the Bershadsky-Cecotti-Ooguri-Vafa holomorphic anomaly equations. We establish both results for the closed theory, the primary theory, the equivariant descendant theory with integral structures, and the open theory relative to Aganagic-Vafa branes. Our proofs are based on the all-genus mirror symmetry for the different types of Gromov-Witten theories via the higher-genus B-model provided by the Chekhov-Eynard-Orantin topological recursion on the mirror curve. Along the way, we formulate and prove the all-genus primary mirror theorem that relates the Gromov-Witten potentials with primary insertions to period integrals of the topological recursion invariants.",
+      "authors": [
+        "Bohan Fang",
+        "Chiu-Chu Melissa Liu",
+        "Song Yu",
+        "Zhengyu Zong"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.45757",
+      "url": "https://arxiv.org/abs/2612.45757",
+      "title": "Cohomological Hall algebra of affine four-space",
+      "abstract": "We consider the cohomology of a two-periodic complex of coherent sheaves on the moduli stack of zero dimensional sheaves on $\\mathbb{C}^4$. We construct an associative Hall product on this cohomology by pull-push along the attracting correspondence. We define coherent BPS sheaves and prove a PBW type theorem. We show that this cohomological Hall algebra acts on the coherent cohomology of Hilbert schemes of points on $\\mathbb{C}^4$ with tautological insertions. As an application, we give a new proof of Nekrasov's magnificent four conjecture. Finally, we outline how the same cohomological Hall algebra acts on the coherent cohomology of moduli spaces of spiked instantons.",
+      "authors": [
+        "Yalong Cao"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG",
+        "hep-th",
+        "math-ph",
+        "math.RT"
+      ]
+    },
     {
       "id": "2612.45211",
       "url": "https://arxiv.org/abs/2612.45211",
@@ -86,13 +213,13 @@
     {
       "id": "2612.43144",
       "url": "https://arxiv.org/abs/2612.43144",
-      "title": "The P = C Conjecture for Del Pezzo Surfaces",
-      "abstract": "Let $H$ and $β$ be ample integral divisor classes on a smooth complex del Pezzo surface, and let $χ$ be coprime to $H\\cdotβ$. On the moduli space $M$ of $H$-stable pure one-dimensional sheaves of class $(β,χ)$, we prove that the perverse filtration of the Hilbert--Chow morphism coincides with the Chern filtration in all degrees. The inclusion $C\\subseteq P$ follows from the geometry of length-one quotients, whereas the reverse inclusion relies on a divisibility theorem for Quot schemes on an elliptic curve that places the diagonal of $M$ in Chern degree at most $2p_a(β)$.",
+      "title": "The $P = C$ Conjecture for Del Pezzo Surfaces",
+      "abstract": "Given a smooth complex del Pezzo surface $S$, we consider the moduli space $M$ of $H$-stable pure one-dimensional sheaves on $S$ with first Chern class $β$ and Euler characteristic $χ$. Here $H$ and $β$ are ample integral divisor classes and $χ$ is coprime to $H\\cdotβ$. In this paper we prove that the perverse filtration $P$ associated to the Hilbert--Chow morphism coincides with the Chern filtration $C$ on $H^*(M,\\mathbb Q)$. We prove $C\\subseteq P$ by considering quotients of length one of the universal sheaf. For the other inclusion we deduce from a divisibility result for Quot schemes on an elliptic curve that the class of the diagonal of $M$ has Chern degree at most $2p_a(β)$.",
       "authors": [
         "Lutian Zhao"
       ],
       "published": "2026-12-27",
-      "updated": "2026-12-27",
+      "updated": "2026-12-29",
       "categories": [
         "math.AG"
       ]
@@ -331,72 +458,6 @@
       "updated": "2026-12-26",
       "categories": [
         "math.AG"
-      ]
-    },
-    {
-      "id": "2612.39645",
-      "url": "https://arxiv.org/abs/2612.39645",
-      "title": "The classification of Enriques manifolds of $\\mathrm{K3}^{[n]}$-type",
-      "abstract": "We show that an Enriques manifold whose universal covering is a hyper-Kähler manifold of $\\mathrm{K3}^{[n]}$-type is always associated to an Enriques surface. More precisely, we show that a group of automorphisms of prime order on a hyper-Kähler manifold $X$ of $\\mathrm{K3}^{[n]}$-type has always fixed points, unless the order is 2, $X$ is isomorphic to a moduli space of Bridgeland stable twisted complexes on a K3 surface $S$, and the involution is induced from a fixed point free involution on $S$ preserving all numerical data.",
-      "authors": [
-        "Emanuele Macrì",
-        "Giovanni Mongardi"
-      ],
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.39199",
-      "url": "https://arxiv.org/abs/2612.39199",
-      "title": "K3 Surfaces from Tetrahedral Volume",
-      "abstract": "Fixing four face areas leaves a two-dimensional tetrahedral shape space whose Gram determinant is the fourth power of Euclidean volume. We complexify this geometry, distinguish the unoriented Gram quotient from its orientation double cover, and construct from the zero-volume cubic and its marked line an order-four cyclic K3 surface. For a very general member, $\\operatorname{NS}(X_B)\\cong U\\oplus D_4(-1)^{\\oplus3}$, and the Gaussian transcendental periods form a complex three-ball. We prove a cyclic-cover Torelli theorem identifying the moduli of smooth genus-one curves with a reduced unordered degree-three divisor with an arithmetic ball-quotient arrangement complement, and determine its explicit weighted-degree-twelve boundary. The same K3 carries the tetrahedral volume fibration, three line-pencil channel fibrations and their Jacobians, and a saturated $D_4^{\\oplus3}$ fibration organizing all three opposite-edge channels. The degree-three reconstruction is the $W(B_4)\\subset W(F_4)$ quotient, with triality on its three sheets; its Vinberg realization links the construction to four-qubit invariant theory. Further comparisons place the tetrahedral cubic in the Painlevé VI normal cone and in the Albert--Freudenthal exceptional invariant hierarchy, while the real chambers retain the motivating quantum-tetrahedral interpretation.",
-      "authors": [
-        "Santanu Antu",
-        "Charles F. Doran",
-        "Hal M. Haggard",
-        "Eric Pichon-Pharabod"
-      ],
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "categories": [
-        "math.AG",
-        "gr-qc"
-      ]
-    },
-    {
-      "id": "2612.38950",
-      "url": "https://arxiv.org/abs/2612.38950",
-      "title": "A proof of Nekrasov's magnificent four conjecture via the degeneration formula",
-      "abstract": "We give a new proof of Nekrasov's magnificent four conjecture via a degeneration formula and a quantum difference equation. We also compute the zero-dimensional $K$-theoretic Donaldson-Thomas invariants for local curves and surfaces.",
-      "authors": [
-        "Xiaolong Liu"
-      ],
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "categories": [
-        "math.AG",
-        "hep-th",
-        "math-ph"
-      ]
-    },
-    {
-      "id": "2612.38690",
-      "url": "https://arxiv.org/abs/2612.38690",
-      "title": "All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds",
-      "abstract": "We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data. Using localization for the logarithmic gauged linear sigma model, we identify the contributions of the two theories graph by graph in a polynomial ring on nine generators. We then use the holomorphic anomaly equations to show that the four extra generators cancel in the non-equivariant limit of the full graph sum.",
-      "authors": [
-        "Shuai Guo",
-        "Felix Janda",
-        "Yongbin Ruan"
-      ],
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "categories": [
-        "math.AG",
-        "math-ph"
       ]
     }
   ]
