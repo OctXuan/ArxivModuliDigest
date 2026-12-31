@@ -1,11 +1,145 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-30T23:35:04.050315+00:00",
+  "generated_at": "2026-12-31T19:52:58.632861+00:00",
   "period": {
-    "start": "2026-12-24",
-    "end": "2026-12-30"
+    "start": "2026-12-25",
+    "end": "2026-12-31"
   },
   "papers": [
+    {
+      "id": "2612.48598",
+      "url": "https://arxiv.org/abs/2612.48598",
+      "title": "Beauville--Mukai systems and crystals",
+      "abstract": "Let $S$ be a projective K3 surface containing an ADE configuration of smooth rational curves. A Beauville--Mukai system is a Lagrangian fibration given by the Fitting support map on a moduli space of stable pure dimension one sheaves on $S$. We study the irreducible components of the Lagrangian fibers of a collection of Beauville--Mukai systems over a common base. Over each point of the base, we show that these irreducible components naturally form a Kashiwara crystal. To study how these crystals vary over the base, we refine the Lie algebra action of Nakajima and Yoshioka to an action on the relative Chow motives of the Beauville--Mukai systems. The two constructions are related through a natural perfect basis in the top cohomology of the fibers. We then determine the loci over which the highest weight crystal occurs and show that they also appear as supports in the BBDG decomposition of the Beauville--Mukai systems.",
+      "authors": [
+        "Jia Choon Lee"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.AG",
+        "math.RT"
+      ]
+    },
+    {
+      "id": "2612.48094",
+      "url": "https://arxiv.org/abs/2612.48094",
+      "title": "Frobenius-trivial bundles and variation of the local fundamental group schemes of curves in characteristic two",
+      "abstract": "We construct parameter stacks of stable bundles with trivial determinant whose pullbacks under an iterate of Frobenius are trivial in every characteristic $p>0$ and for every rank $r\\ge 2$. These stacks are of finite type, and their images in the moduli stack $\\mathcal M_g$ of curves of genus $g\\ge 2$ form an increasing sequence of constructible loci. In the case where $p=r=2$, we prove that these loci give rise to closed subsets of the moduli space of curves. We also establish that the least finite trivialization level is unbounded among ordinary genus-two curves over $\\overline{\\mathbb F}_2$.",
+      "authors": [
+        "Lingguang Li",
+        "Shusuke Otabe",
+        "Lei Zhang"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.47682",
+      "url": "https://arxiv.org/abs/2612.47682",
+      "title": "Moduli spaces of $G$-constellations and birational geometry of quotient surfaces",
+      "abstract": "We prove Ishii's conjecture, a non-crepant analogue of the Craw-Ishii conjecture, for every finite subgroup $G \\subset GL_2(\\mathbb{C})$: a resolution of $\\mathbb{C}^2/G$ is a moduli space of stable $G$-constellations if and only if it is dominated by the maximal resolution of the quotient pair $(\\mathbb{C}^2/G,B)$, where $B$ is the boundary divisor determined by the quotient map. More generally, we prove that a normal surface projective and birational over $\\mathbb{C}^2/G$ is the normalized coherent component of a moduli space of semistable $G$-constellations if and only if it is dominated by the maximal resolution. We also realize birational contractions of these resolutions by variation of geometric invariant theory.",
+      "authors": [
+        "Shu Nimura"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.47678",
+      "url": "https://arxiv.org/abs/2612.47678",
+      "title": "The moduli space for Drinfeld modules on the projective line with a degree-two point removed",
+      "abstract": "Let $\\A$ be the coordinate ring of the projective line over $\\Fq$ with a closed point of degree two removed. We study rank-$r$ Drinfeld $\\A$-modules in generic characteristic. On each leading-coefficient branch, a unique alternating factorization of a $2\\times2$ matrix attached to the motive yields an explicit parametrization by ordered sequences of twisted polynomials. The degrees of these polynomials define a stratification of the coarse moduli space indexed by compositions of $r$ into odd parts. The stratum of type $(1,\\ldots,1)$ is a dense open torus of dimension $r-1$. The closure of each stratum consists precisely of the strata obtained by merging consecutive parts in groups of odd size. The ordered factors determine and are determined by the isomorphism class of the associated periodic chain of vector bundles with Frobenius and distinguished generator.",
+      "authors": [
+        "Chuangqiang Hu Ze-Dong Huang Lishan Yu"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.NT",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.47624",
+      "url": "https://arxiv.org/abs/2612.47624",
+      "title": "Algebraic Krichever correspondence",
+      "abstract": "We establish the general algebraic Krichever correspondence over an arbitrary base ring in the form of equivalences of fpqc stacks. This correspondence relates certain geometric data to certain points of the Sato Grassmannian functor. We also define the latter through the notion of a discrete lattice in a Tate $R$-module, where $R$ is an arbitrary commutative ring. We prove that the Sato Grassmannian is represented by a separated algebraic space and, for an elementary Tate $R$-module, by a separated scheme. Combining the Krichever correspondence with these representability results, we prove that the moduli functors of triplets and quintets are represented by separated schemes. Finally, using the Krichever correspondence, we construct actions of certain ind-schemes on the moduli schemes of triplets and quintets.",
+      "authors": [
+        "Dmitry Badulin",
+        "Vladislav Levashev"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.AG",
+        "math.RT"
+      ]
+    },
+    {
+      "id": "2612.47565",
+      "url": "https://arxiv.org/abs/2612.47565",
+      "title": "Construction of monodromy elements in Hurwitz--Brill--Noether theory",
+      "abstract": "Hurwitz--Brill--Noether loci parameterize special line bundles on curves which are degree $k$ covers of $\\mathbb{P}^1$. When the universal Hurwitz--Brill--Noether loci are generically finite covers of the moduli space of degree $k$ covers of $\\mathbb{P}^1$, we prove that their monodromy groups contain a subgroup of permutations generated by certain combinatorially natural operations on $k$-core tableaux.",
+      "authors": [
+        "Hannah Larson",
+        "Isabel Vogt"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.47367",
+      "url": "https://arxiv.org/abs/2612.47367",
+      "title": "Multipermutohedral Chow Rings",
+      "abstract": "The multipermutohedral Chow ring was introduced in a series of papers by Clader, Damiolini, Eur, Huang, Li, and Ramadas to study moduli spaces with cyclic symmetry. It is analogous to the Chow ring of a type $A$ permutohedral variety and generalizes those of type $B$. In this work, we establish the combinatorial structure of the multipermutohedral Chow ring through an explicit Gröbner basis, yielding a Feichtner-Yuzvinsky-type monomial basis. From this basis we derive a formula for the Hilbert series in terms of derangement polynomials and deduce $γ$-positivity. We compute equivariant Hilbert series under two natural group actions and construct combinatorial and equivariant maps establishing palindromicity and unimodality.",
+      "authors": [
+        "Anastasia Nathanson"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.CO",
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.47294",
+      "url": "https://arxiv.org/abs/2612.47294",
+      "title": "Finiteness of good moduli spaces of graded points",
+      "abstract": "We give a brief, conceptual proof that, given a quasi-compact algebraic stack $\\mathcal X$ with good moduli space $X$, the good moduli space of every quasi-compact connected component of $\\mathrm{Grad}(\\mathcal X)$ is finite over $X$. Our main intermediate result states that if a stack $\\mathcal Y$ is a $Θ$-action retract onto a stack $\\mathcal Z$ with good moduli space $Z$, then $Z$ is a categorical moduli space for $\\mathcal Y$.",
+      "authors": [
+        "Andrés Ibáñez Núñez"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.47257",
+      "url": "https://arxiv.org/abs/2612.47257",
+      "title": "Special Low Codimension Loci in Moduli of Degree $d$ Surfaces",
+      "abstract": "We show that there are only finitely many Noether-Lefschetz loci in the moduli of degree 5 surfaces in $\\mathbb{P}^3_{\\mathbb{C}}$ on which the generic Picard rank is larger than 2. We also show that the same is true for degree 6 surfaces, and moreover that there are only finitely many Noether-Lefschetz components of codimension less than $h^{2,0}$. The key inputs are recent developments in the field of atypical intersections developed by Baldi, Klingler, and Ullmo, as well as a key technical result on Mumford-Tate groups of Hodge structures which have indecomposable IVHS.",
+      "authors": [
+        "Vidhu Adhihetty"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "math.AG"
+      ]
+    },
     {
       "id": "2612.47079",
       "url": "https://arxiv.org/abs/2612.47079",
@@ -91,7 +225,7 @@
         "Jun'ichi Shiraishi"
       ],
       "published": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "categories": [
         "math.AG",
         "hep-th",
@@ -331,133 +465,6 @@
         "math.AG",
         "math.CO",
         "nlin.SI"
-      ]
-    },
-    {
-      "id": "2612.41353",
-      "url": "https://arxiv.org/abs/2612.41353",
-      "title": "On Numerically Flat Bundles on GIT Quotients",
-      "abstract": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty. In arbitrary characteristic, we construct a fully faithful exact tensor functor from the category of numerically flat vector bundles on $X/\\!\\!/{G}$ to that on $X$, and show that the induced homomorphism of $S$--fundamental group-schemes is faithfully flat. When $\\rm{Char}(k) = 0$, we show that this functor is an equivalence of categories, and hence the $S$--fundamental group-schemes of $X$ and $X/\\!\\!/{G}$ are isomorphic. As an application, we determine the $S$--fundamental group-schemes of the moduli spaces of semistable principal $G$--bundles on a smooth complex projective curve of genus at least $2$.",
-      "authors": [
-        "Arjun Paul"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.41177",
-      "url": "https://arxiv.org/abs/2612.41177",
-      "title": "Birational equivalence of non-rectifiable lines",
-      "abstract": "We study non-rectifiable lines in the affine plane, over a field of positive characteristic. We show that two such curves are birationally equivalent if and only if they are equivalent, and give the description of equivalences between two given lines. We also provide moduli of arbitrarily large dimension of non-rectifiable lines which are pairwise non-equivalent to each other. This implies that for each $d \\geqslant 3$, there are moduli of arbitrarily large dimension of pairwise non-isomorphic $d$-dimensional Asanuma varieties which are counterexamples to the Zariski Cancellation problem.",
-      "authors": [
-        "Jérémy Blanc",
-        "Parnashree Ghosh"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.41117",
-      "url": "https://arxiv.org/abs/2612.41117",
-      "title": "Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules",
-      "abstract": "We count equivalence classes of optimal rank-metric codes with rank-locality obtained by evaluating linearized polynomials at torsion points of Drinfeld modules. Fix the coefficient ring, characteristic, rank $R$, and $\\ell\\geqslant2$ distinct degree-one primes defining the repair groups. For locality $(r,R-r+1)$ and dimension $1\\leqslant k<\\ell r$, a ray class determines an integer $c_*$ such that the prescribed torsion can be rational over $\\F_{q^M}$ only if $c_*\\mid M$. Every sufficiently large multiple of $c_*$ occurs. Along these multiples the number of equivalence classes is $Θ(q^{M(R-1)}/M)$. The proportion of classes that have scalar right idealizer and contain no representative from a specified family of projective interpolation codes tends to one. The exceptional proportion is $O(Mq^{-M})$ for $R=2$ and $O(q^{-M})$ for $R\\geqslant3$. We characterize equivalence in terms of the span of the evaluation points and the space of linearized polynomials. We recover the evaluation points up to a common scalar and prove that the resulting morphism on the moduli scheme has uniformly bounded fibers on a dense open subset. Counting Frobenius orbits on a closed subset of smaller dimension gives the estimates for the exceptional classes. We also determine the right idealizer after replacing the Frobenius operator by a power and obtain arbitrarily many inequivalent codes with common parameters and right idealizers of distinct orders.",
-      "authors": [
-        "Haojie Chen",
-        "Chuangqiang Hu",
-        "Guorui Ma"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "categories": [
-        "cs.IT",
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.41021",
-      "url": "https://arxiv.org/abs/2612.41021",
-      "title": "Jantzen filtrations and local Lefschetz theory for quantum loop algebras",
-      "abstract": "We give a geometric realization of the Jantzen filtration on standard modules over quantum loop algebras of arbitrary finite type. The quantum parameter $q$ may be any complex number of infinite multiplicative order. For pairwise distinct deformation slopes, we identify the integral shuffle lattice with the equivariant costalk cohomology of vanishing cycles on quiver moduli spaces. Under this identification the residue form, viewed as a map to the dual lattice, becomes the natural map from the costalk to the stalk. For generic slopes, the correspondence action and local hard Lefschetz theorem give semisimple Jantzen layers and determine the graded multiplicities of their simple constituents. We compute the maximal order of a representative of each prescribed class in a quotient of a layer. This proves Negut's composition-series and purity conjectures and identifies the intrinsic shuffle characters with the canonical refined characters. For distinct slopes we characterize purity by a finite set of local Lefschetz conditions.In type $A_1$ we exhibit irreducible hypersurfaces of arbitrarily large degree on which both purity and semisimplicity fail.",
-      "authors": [
-        "Haibo Chen",
-        "Yucai Su",
-        "Ying Xu"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-26",
-      "categories": [
-        "math.QA",
-        "math.AG",
-        "math.RT"
-      ]
-    },
-    {
-      "id": "2612.40945",
-      "url": "https://arxiv.org/abs/2612.40945",
-      "title": "A Torelli theorem for the moduli space of framed Higgs bundles",
-      "abstract": "Let $X$ be a smooth complex projective curve of genus at least two and let $D$ be a non-zero reduced effective divisor on $X$. We prove that, in any degree, the moduli space of stable $K_X(D)$-twisted Higgs bundles of rank $r\\geq2$ framed along $D$ determines $r$ and the pair $(X,D)$. We describe the affinisation in terms of the Hitchin map, the framed residues and the group of principal divisors supported on $D$.",
-      "authors": [
-        "Sudarshan Gurjar",
-        "Marina Logares"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.40928",
-      "url": "https://arxiv.org/abs/2612.40928",
-      "title": "Skein modules via perverse sheaves",
-      "abstract": "In cohomological Donaldson-Thomas theory a central role is played by critical cohomology of moduli stacks. In this paper we relate the critical cohomology of the G-character stack of a closed oriented 3-manifold M, where G is a connected reductive group, to the G-skein module of M. As a particular case, for G = SL_2(C) we identify the zeroth framed complexified instanton Floer homology of Abouzaid-Manolescu with the completed generic Kauffman bracket skein module. These identifications allow us to define a Hall multiplication on completed generic skein modules and provide new estimates on the dimensions of generic skein modules for finite character stacks.",
-      "authors": [
-        "Sam Gunningham",
-        "Pavel Safronov"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "categories": [
-        "math.QA",
-        "math.AG",
-        "math.GT"
-      ]
-    },
-    {
-      "id": "2612.40665",
-      "url": "https://arxiv.org/abs/2612.40665",
-      "title": "Geometric Separation of Variables for Hodge Moduli",
-      "abstract": "We give a geometric realization of the separation of variables pioneered by Sklyanin and developed for Hitchin systems by Gorsky, Nekrasov, and Rubtsov. For a smooth projective complex curve of genus at least two, we construct relative Lagrangian correspondences between Hodge moduli spaces and Calogero-Moser spaces over the Hodge line. Motivated by work of Dinh, Teschner, Dimakis, and the second author, we construct these correspondences using moduli of $λ$-connections equipped with generically cyclic line inclusions. Beyond generic cyclicity, no further restrictions are imposed; in particular, our construction allows arbitrary defect divisors and, on the Higgs side, arbitrary spectral curves. The associated Baker-Akhiezer subschemes and distilled parameters encode the Hecke modifications relating Higgs bundles and connections to points of the Hitchin section and meromorphic opers, respectively. We identify Calogero-Moser spaces as moduli spaces of distilled parameters. We give five equivalent descriptions, including those via scalar differential equations, Hecke modifications, and truncated connections. In particular, the symplectic identification of the moduli spaces of truncated connections with Calogero-Moser spaces generalizes the separation-of-variables map of Dinh and Teschner to arbitrary rank and nonreduced defect divisors. Our approach to defining these invariants is purely algebraic, treats Higgs bundles and connections uniformly in families over the Hodge line, and applies to arbitrary dominant coweights. We discuss the quantization of these correspondences and its relation to quantum integrable systems and geometric Langlands, including the Drinfeld-Laumon construction and geometric Whittaker theory. We also explore possible links to Liouville and Toda conformal field theories, gauge theory via the extended Bogomolny equations, and Fukaya categories.",
-      "authors": [
-        "Daebeom Choi",
-        "Shengjing Xu"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "categories": [
-        "math.AG",
-        "math-ph",
-        "math.SG"
-      ]
-    },
-    {
-      "id": "2612.40463",
-      "url": "https://arxiv.org/abs/2612.40463",
-      "title": "Stability of syzygy bundles of Gieseker stable sheaves on surfaces",
-      "abstract": "Let $X$ be a smooth projective surface over an algebraically closed field of arbitrary characteristic. Let $H$ be ample and let $E$ be a nonzero torsion-free sheaf on $X$. We prove that $E$ is Gieseker stable if and only if the syzygy bundle of $E(mH)$ is slope stable for all sufficiently large $m$. The same holds for semistability. One bound works for all Gieseker semistable sheaves with a fixed Hilbert polynomial. This gives a finite morphism between projective moduli spaces. Its restriction to the stable locus is a closed immersion into the slope-stable locus. We also construct globally generated, simple, slope-semistable bundles whose syzygy bundles are unstable after every nonnegative twist.",
-      "authors": [
-        "Soham Mondal"
-      ],
-      "published": "2026-12-24",
-      "updated": "2026-12-26",
-      "categories": [
-        "math.AG"
       ]
     }
   ]
