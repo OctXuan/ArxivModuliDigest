@@ -1,11 +1,124 @@
 {
   "version": "1.3",
-  "generated_at": "2026-12-31T19:52:58.632861+00:00",
+  "generated_at": "2027-01-01T19:54:06.264242+00:00",
   "period": {
-    "start": "2026-12-25",
-    "end": "2026-12-31"
+    "start": "2026-12-26",
+    "end": "2027-01-01"
   },
   "papers": [
+    {
+      "id": "2612.50888",
+      "url": "https://arxiv.org/abs/2612.50888",
+      "title": "Hyperbolicity of moduli spaces of $K$-trivial varieties in positive characteristic",
+      "abstract": "We show that any smooth projective family $f \\colon X \\to Y$ of varieties with trivial canonical bundle over a smooth projective base $Y$ over an algebraically closed field of positive characteristic is isotrivial, provided that there exists a fiber $X_y$ satisfying $H^{\\mathrm{dim}(X_y)}(X_y, W\\mathcal{O}_{X_y, \\mathbb{Q}}) \\neq 0$, and either $Y$ has virtually solvable fundamental group, or satisfies $μ_{\\max}(Ω^1_Y) \\leq 0$. This result is sharp in the sense that, for example, the excluded loci in the moduli spaces of principally polarized abelian varieties are covered by $\\mathbb{P}^1$'s, which give non-isotrivial families even after forgetting the polarization (and there is a similar result for K3 surfaces too). Also, the assumptions on the base are close to some of the best known results in characteristic zero, and hence believed to be close to optimal. During the proof, we also show that any $F$-isocrystal over a smooth projective variety $Y$ with $μ_{\\max}(Ω^1_Y) \\leq 0$ has constant slopes, generalizing results of Tsuzuki and d'Addezio on abelian varieties.",
+      "authors": [
+        "Jefferson Baudin",
+        "Zsolt Patakfalvi",
+        "Yang Zhang"
+      ],
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.50756",
+      "url": "https://arxiv.org/abs/2612.50756",
+      "title": "Boundaries of subvarieties of ${\\mathcal A}_g$, and vanishing theta gradient loci",
+      "abstract": "We prove that for any Hodge generic subvariety $Y$ of the moduli space ${\\mathcal A}_g$ of complex principally polarized abelian varieties (ppav), the dimension of $Y$ is at most $g$ plus the dimension of its boundary $Y^*$ in the Satake compactification ${\\mathcal A}_g^*$. In particular, we use this to prove the conjecture of Salvati Manni and the first author that every irreducible component of the locus of ppav with a vanishing odd theta gradient has codimension equal to $g$ (and not less), and our stronger version including the statement that this locus is reduced.",
+      "authors": [
+        "Samuel Grushevsky",
+        "Klaus Hulek"
+      ],
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.50676",
+      "url": "https://arxiv.org/abs/2612.50676",
+      "title": "Rationality of Quiver Moduli spaces, their Galois descents and Hurwitz spaces",
+      "abstract": "Let $k$ be an arbitrary field with separable closure $\\ks$ and $\\Gal=\\Gal(\\ks/k)$. For a finite quiver $Q$, a dimension vector $d$ and a stability parameter $θ$, King's moduli space $\\cM^{θ\\text{-}ss}_{Q,d}$ of semistable representations acquires $k$-forms from two independent sources: a Galois action permuting the vertices and arrows of $Q$, and a Galois twist of the coefficients by a Brauer class, as studied by Hoskins and Schaffhauser. We assemble both into a single twisting group $\\sA=\\Gbar_{Q,d}\\rtimes\\Aut(Q,d,θ)$ and prove that for \\emph{every} twist $c\\in Z^1(\\Gal,\\sA(\\ks))$ with nonempty semistable locus the $k$-form $M_c$ is $k$-unirational. We then bound the Brauer class of the generic $\\Gbar_c$-torsor, and show that $M_c$ is stably $k$-rational when that torsor is split. Over the rational function field $k=t(x)$ the quiver twists become branched covers of $\\bbP^1_t$, parametrised by a Hurwitz space, and specialisation at a rational point of $\\bbP^1_t$ recovers the forms of pure quiver type over $t$. For the $n$-subspace quiver with $d=(m,\\dots,m;r)$ the moduli space is the GIT quotient $M(m,r,n)=\\Gr(m,r)^n/\\!\\!/\\PGL_r$ of configurations of points in $\\bbP^{r-1}$, and for $(m,r)=(1,2)$ the space $\\overline{M}_{0,n}$ of Florence--Reichstein.",
+      "authors": [
+        "Jaya NN Iyer"
+      ],
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.50491",
+      "url": "https://arxiv.org/abs/2612.50491",
+      "title": "Nonperturbative topological recursion, all flux topological vertex, and ADKMV conjecture for toric Calabi-Yau 3-orbifolds",
+      "abstract": "We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes. As an application, we prove the ADKMV integrability conjecture for toric Calabi-Yau 3-orbifolds by relating the partition function of the open Gromov-Witten invariants with the all-flux total partition function of its crepant resolution. In this process, one important ingredient is the Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds.",
+      "authors": [
+        "Jinghao Yu",
+        "Zhengyu Zong"
+      ],
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "categories": [
+        "math.AG",
+        "math-ph"
+      ]
+    },
+    {
+      "id": "2612.49442",
+      "url": "https://arxiv.org/abs/2612.49442",
+      "title": "K-stability of moduli spaces of rank-two bundles over curves",
+      "abstract": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree. We prove that the moduli space $X=SU_C(2,L)$ of stable rank-two vector bundles on $C$ with determinant $L$ is K-stable.",
+      "authors": [
+        "Ivan Cheltsov",
+        "Julius Ross"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.AG"
+      ]
+    },
+    {
+      "id": "2612.49281",
+      "url": "https://arxiv.org/abs/2612.49281",
+      "title": "A counterexample to the Oblomkov-Rasmussen-Shende conjecture",
+      "abstract": "We disprove the conjecture of Oblomkov, Rasmussen and Shende relating Khovanov-Rozansky homology to the weight polynomials of nested punctual Hilbert schemes. For the plane branch $x=u^{32}$, $y=u^{56}+u^{115}$, the link coefficient in Hochschild degree zero at $t=1$ exceeds the predicted coefficient by at least $58\\,140$ in every colength $r\\ge2118$. Cutting the braid along eight strands gives a derived intersection on a product of Hilbert schemes of points. Its expected dimension is $31$. A component of dimension $32$ yields, by duality, at least $29\\,070$ odd classes in the reduced bottom row. Each contributes two to the discrepancy. These classes also disprove the KhR-vs-Quot conjecture of Kivinen and Trinh for this branch.",
+      "authors": [
+        "Tao Su"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "math.AG",
+        "math-ph",
+        "math.GT",
+        "math.RT"
+      ]
+    },
+    {
+      "id": "2612.49190",
+      "url": "https://arxiv.org/abs/2612.49190",
+      "title": "Integrable Spin-Chain Models for General Riemann Surfaces: The Case of Cotangent Lie Algebras",
+      "abstract": "We construct integrable spin chains whose spectral parameters lie on a general compact Riemann surface $C$ of arbitrary genus $g$ and whose $r$-matrix coefficients take values in $T^*\\mathfrak{g}$, the cotangent Lie algebra of a simple Lie algebra $\\mathfrak{g}$. Dynamical parameters are supplied by local coordinates on the regularly stable locus of the moduli space of holomorphic $G$-bundles on $C$, where $\\mathfrak{g}=\\mathrm{Lie}(G)$. They thus evade the Belavin--Drinfeld and Etingof--Varchenko classifications. Mathematically, we describe the Čech construction of spectral classical dynamical $r$-matrices and develop a Dolbeault construction from splittings of the deformation sequence of a holomorphic $G$-bundle. Kernels of the projected inverse of the Dolbeault operator are defined at distinct spectral points for each bundle in a local family, obeying a generalized classical dynamical Yang--Baxter equation. We also describe formal quantization of the Čech construction via dynamical twisting of the $T^*\\mathfrak{g}$ Yangian and examine singularities in Dolbeault quantization. We next provide the physical counterpart of the story, where we study four-dimensional holomorphic-topological (HT) BF theory on $Σ\\times C$ with gauge algebra $T^*\\mathfrak{g}$. We construct line defects carrying $T^*\\mathfrak{g}$ representations, including lines with holomorphic derivative couplings, and compute their order-$\\hbar$ crossing on a fixed holomorphic $G$-bundle background in terms of the kernel of the projected inverse of the Dolbeault operator. Computing this kernel explicitly for trivial and nontrivial bundles yields classical dynamical $r$-matrices. We also comment on the quantum $R$-matrix. Finally, we construct the classical Batalin--Vilkovisky (BV) master action of Kapustin's $β''$ twist of the pure $\\mathscr{N}=2$ vector multiplet and reduce it to that of 4d HT BF theory.",
+      "authors": [
+        "Raschid Abedin",
+        "Seyed Faroogh Moosavian",
+        "Wenjun Niu"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "hep-th",
+        "math-ph",
+        "math.AG",
+        "math.QA",
+        "math.RT"
+      ]
+    },
     {
       "id": "2612.48598",
       "url": "https://arxiv.org/abs/2612.48598",
@@ -57,10 +170,12 @@
       "title": "The moduli space for Drinfeld modules on the projective line with a degree-two point removed",
       "abstract": "Let $\\A$ be the coordinate ring of the projective line over $\\Fq$ with a closed point of degree two removed. We study rank-$r$ Drinfeld $\\A$-modules in generic characteristic. On each leading-coefficient branch, a unique alternating factorization of a $2\\times2$ matrix attached to the motive yields an explicit parametrization by ordered sequences of twisted polynomials. The degrees of these polynomials define a stratification of the coarse moduli space indexed by compositions of $r$ into odd parts. The stratum of type $(1,\\ldots,1)$ is a dense open torus of dimension $r-1$. The closure of each stratum consists precisely of the strata obtained by merging consecutive parts in groups of odd size. The ordered factors determine and are determined by the isomorphism class of the associated periodic chain of vector bundles with Frobenius and distinguished generator.",
       "authors": [
-        "Chuangqiang Hu Ze-Dong Huang Lishan Yu"
+        "Chuangqiang Hu",
+        "Ze-Dong Huang",
+        "Lishan Yu"
       ],
       "published": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "categories": [
         "math.NT",
         "math.AG"
@@ -401,70 +516,6 @@
       "updated": "2026-12-26",
       "categories": [
         "math.AG"
-      ]
-    },
-    {
-      "id": "2612.42418",
-      "url": "https://arxiv.org/abs/2612.42418",
-      "title": "Equivariant Vector Bundles and Twisted Higgs Fields on the Projective Line",
-      "abstract": "Over an algebraically closed field of characteristic zero, we review the equivalence between equivariant vector bundles on a homogeneous space and representations of an isotropy subgroup, and work it out for $\\PP^1=\\SL_2/B$. We describe indecomposable equivariant bundles, their moduli stack and first-order deformations, algebraic connections, invariant Higgs fields, and the relation between ordinary and equivariant stability. We then study $\\OO(\\ell)$-twisted Higgs fields. In rank two we give an explicit description of the stable locus and its geometric quotient by the effective automorphism group. We distinguish this geometric quotient from the affine invariant-theoretic quotient. In the special case $(δ,\\ell)=(1,2)$ we give a separate computation of the polynomial invariant ring. In higher rank we establish a finiteness result under a combinatorial codimension hypothesis, and record computational evidence and a conjecture.",
-      "authors": [
-        "Hossein Kheiri"
-      ],
-      "published": "2026-12-25",
-      "updated": "2026-12-25",
-      "categories": [
-        "math.AG"
-      ]
-    },
-    {
-      "id": "2612.42376",
-      "url": "https://arxiv.org/abs/2612.42376",
-      "title": "Rank-three D4-D2-D0 invariants on the decantic threefold",
-      "abstract": "We determine the generating function of D4-D2-D0 indices (also called rank 0 Donaldson-Thomas or MSW invariants) with three units of D4-brane charge on the degree 10 hypersurface in weighted projective space $\\mathbb{P}_{11125}$. As predicted by S-duality, we find that the generating function $h_3$ is a mock modular form of weight $-3/2$ and depth two, thus providing the first test of depth-two mock modularity on a compact Calabi-Yau threefold. This result is achieved by deriving a wall-crossing identity for rank $-1$ Donaldson-Thomas invariants and MSW invariants of arbitrary D4-brane charge. This identity allows us to compute all polar terms of $h_3$ from Gopakumar-Vafa invariants of sufficiently large genus. Combined with an explicit solution of the modular anomaly, constructed from the generating functions of rank 1 and rank 2 MSW invariants, and of the $SU(2)$ and $SU(3)$ Vafa-Witten invariants of $\\mathbb{P}^2$, this uniquely fixes $h_3$. Non-polar coefficients obtained independently by wall-crossing confirm its expansion and provide a stringent test of the result.",
-      "authors": [
-        "Sergei Alexandrov",
-        "Albrecht Klemm",
-        "Boris Pioline for the CYCLOPS collaboration"
-      ],
-      "published": "2026-12-25",
-      "updated": "2026-12-25",
-      "categories": [
-        "hep-th",
-        "math.AG",
-        "math.NT"
-      ]
-    },
-    {
-      "id": "2612.42371",
-      "url": "https://arxiv.org/abs/2612.42371",
-      "title": "Wild metaplectic covering of Witt vector loop groups",
-      "abstract": "We amplify Bhatt-Scholze's K-theoretic construction of the determinant line bundle on the Witt vector affine Grassmannian to yield the full metaplectic covering of SL_d, including the wild part. We achieve this in an unexpected way: Decorating the affine Grassmannian to represent a finer lattice moduli problem, the universal determinant functor on its (decorated) lattice quotients lands in a richer Picard stack than mere Z-graded lines: It acquires a graded W_n/(F-1)W_n-torsor summand. Forming the central extension incorporating the rescaling in its G_m + W_n/(F-1)W_n fibers recovers a cocycle of \"Witt vector Contou-Carrere\" type. This generalizes the Kubota-Matsumoto-Moore central extension from the p-adic setting to Witt vector loop groups.",
-      "authors": [
-        "Oliver Braunling",
-        "Fei Ren"
-      ],
-      "published": "2026-12-25",
-      "updated": "2026-12-25",
-      "categories": [
-        "math.AG",
-        "math.KT"
-      ]
-    },
-    {
-      "id": "2612.42197",
-      "url": "https://arxiv.org/abs/2612.42197",
-      "title": "Counting colored plane partitions via T-systems",
-      "abstract": "We obtain a characterization, using T-systems, of the generating series of compactly-supported Euler characteristics of the Hilbert scheme of points on $\\mathbb{C}^3/\\mathsf{G}$ for arbitrary finite subgroups $\\mathsf{G} \\subset \\mathrm{SL}_3(\\mathbb{C})$ whose action on $\\mathbb{C}^3$ has an invariant line. This includes all abelian subgroups $\\mathsf{G}$, for which the generating series counts $\\mathsf{G}$-colored plane partitions. The main ingredient is a system of difference equations satisfied by a certain \"loop-nilpotent\" contribution to the motivic Donaldson-Thomas refinement of such a generating series. The resulting T-system can then be studied independently. As an example application, we prove an \"equidistribution\" theorem for colored plane partitions.",
-      "authors": [
-        "Henry Liu"
-      ],
-      "published": "2026-12-25",
-      "updated": "2026-12-25",
-      "categories": [
-        "math.AG",
-        "math.CO",
-        "nlin.SI"
       ]
     }
   ]

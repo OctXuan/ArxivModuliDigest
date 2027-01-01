@@ -1,6 +1,48 @@
-# arXiv 代数几何模空间周报 (2026-12-25 至 2026-12-31)
+# arXiv 代数几何模空间周报 (2026-12-26 至 2027-01-01)
 
-共找到 **30** 篇候选论文。
+共找到 **33** 篇候选论文。
+
+## [Hyperbolicity of moduli spaces of $K$-trivial varieties in positive characteristic](https://arxiv.org/abs/2612.50888)
+- **日期：** 2026-12-31  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Jefferson Baudin, Zsolt Patakfalvi, Yang Zhang
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** We show that any smooth projective family $f \colon X \to Y$ of varieties with trivial canonical bundle over a smooth projective base $Y$ over an algebraically closed field of positive characteristic is isotrivial, provided that there exists a fiber $X_y$ satisfying $H^{\mathrm{dim}(X_y)}(X_y, W\mathcal{O}_{X_y, \mathbb{Q}}) \neq 0$, and either $Y$ has virtually solvable fundamental group, or satisfies $μ_{\max}(Ω^1_Y) \leq 0$. This result is sharp in the sense that, for…
+
+## [Boundaries of subvarieties of ${\mathcal A}_g$, and vanishing theta gradient loci](https://arxiv.org/abs/2612.50756)
+- **日期：** 2026-12-31  |  **相关度：** 2  |  **分类：** math.AG
+- **作者：** Samuel Grushevsky, Klaus Hulek
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We prove that for any Hodge generic subvariety $Y$ of the moduli space ${\mathcal A}_g$ of complex principally polarized abelian varieties (ppav), the dimension of $Y$ is at most $g$ plus the dimension of its boundary $Y^*$ in the Satake compactification ${\mathcal A}_g^*$. In particular, we use this to prove the conjecture of Salvati Manni and the first author that every irreducible component of the locus of ppav with a vanishing odd theta gradient has codimension equal to…
+
+## [Rationality of Quiver Moduli spaces, their Galois descents and Hurwitz spaces](https://arxiv.org/abs/2612.50676)
+- **日期：** 2026-12-31  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Jaya NN Iyer
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $k$ be an arbitrary field with separable closure $\ks$ and $\Gal=\Gal(\ks/k)$. For a finite quiver $Q$, a dimension vector $d$ and a stability parameter $θ$, King's moduli space $\cM^{θ\text{-}ss}_{Q,d}$ of semistable representations acquires $k$-forms from two independent sources: a Galois action permuting the vertices and arrows of $Q$, and a Galois twist of the coefficients by a Brauer class, as studied by Hoskins and Schaffhauser.
+
+## [Nonperturbative topological recursion, all flux topological vertex, and ADKMV conjecture for toric Calabi-Yau 3-orbifolds](https://arxiv.org/abs/2612.50491)
+- **日期：** 2026-12-31  |  **相关度：** 1  |  **分类：** math.AG, math-ph
+- **作者：** Jinghao Yu, Zhengyu Zong
+- **匹配主题：** gromov-witten
+- **概述（原摘要节选）：** We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes. As an application, we prove the ADKMV integrability conjecture for toric Calabi-Yau 3-orbifolds by relating the partition function of the open Gromov-Witten invariants with the all-flux total partition function of its crepant resolution.
+
+## [K-stability of moduli spaces of rank-two bundles over curves](https://arxiv.org/abs/2612.49442)
+- **日期：** 2026-12-30  |  **相关度：** 12  |  **分类：** math.AG
+- **作者：** Ivan Cheltsov, Julius Ross
+- **匹配主题：** moduli, moduli space, moduli spaces
+- **概述（原摘要节选）：** Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree. We prove that the moduli space $X=SU_C(2,L)$ of stable rank-two vector bundles on $C$ with determinant $L$ is K-stable.
+
+## [A counterexample to the Oblomkov-Rasmussen-Shende conjecture](https://arxiv.org/abs/2612.49281)
+- **日期：** 2026-12-30  |  **相关度：** 2  |  **分类：** math.AG, math-ph, math.GT, math.RT
+- **作者：** Tao Su
+- **匹配主题：** hilbert scheme, hilbert schemes
+- **概述（原摘要节选）：** We disprove the conjecture of Oblomkov, Rasmussen and Shende relating Khovanov-Rozansky homology to the weight polynomials of nested punctual Hilbert schemes. For the plane branch $x=u^{32}$, $y=u^{56}+u^{115}$, the link coefficient in Hochschild degree zero at $t=1$ exceeds the predicted coefficient by at least $58\,140$ in every colength $r\ge2118$.
+
+## [Integrable Spin-Chain Models for General Riemann Surfaces: The Case of Cotangent Lie Algebras](https://arxiv.org/abs/2612.49190)
+- **日期：** 2026-12-30  |  **相关度：** 2  |  **分类：** hep-th, math-ph, math.AG, math.QA, math.RT
+- **作者：** Raschid Abedin, Seyed Faroogh Moosavian, Wenjun Niu
+- **匹配主题：** moduli, moduli space
+- **概述（原摘要节选）：** We construct integrable spin chains whose spectral parameters lie on a general compact Riemann surface $C$ of arbitrary genus $g$ and whose $r$-matrix coefficients take values in $T^*\mathfrak{g}$, the cotangent Lie algebra of a simple Lie algebra $\mathfrak{g}$. Dynamical parameters are supplied by local coordinates on the regularly stable locus of the moduli space of holomorphic $G$-bundles on $C$, where $\mathfrak{g}=\mathrm{Lie}(G)$.
 
 ## [Beauville--Mukai systems and crystals](https://arxiv.org/abs/2612.48598)
 - **日期：** 2026-12-30  |  **相关度：** 2  |  **分类：** math.AG, math.RT
@@ -22,7 +64,7 @@
 
 ## [The moduli space for Drinfeld modules on the projective line with a degree-two point removed](https://arxiv.org/abs/2612.47678)
 - **日期：** 2026-12-30  |  **相关度：** 9  |  **分类：** math.NT, math.AG
-- **作者：** Chuangqiang Hu Ze-Dong Huang Lishan Yu
+- **作者：** Chuangqiang Hu, Ze-Dong Huang, Lishan Yu
 - **匹配主题：** moduli, moduli space
 - **概述（原摘要节选）：** Let $\A$ be the coordinate ring of the projective line over $\Fq$ with a closed point of degree two removed. We study rank-$r$ Drinfeld $\A$-modules in generic characteristic.
 
@@ -157,30 +199,6 @@
 - **作者：** Samuel Grushevsky, David Holmes, Martin Möller
 - **匹配主题：** moduli, moduli stack
 - **概述（原摘要节选）：** We construct a proper moduli stack containing the strata of abelian differentials on curves, defined in every characteristic, in which the strata are dense away from an explicit finite set of primes. In characteristic zero it coincides with the multi-scale compactification of [BCGGM3].
-
-## [Equivariant Vector Bundles and Twisted Higgs Fields on the Projective Line](https://arxiv.org/abs/2612.42418)
-- **日期：** 2026-12-25  |  **相关度：** 2  |  **分类：** math.AG
-- **作者：** Hossein Kheiri
-- **匹配主题：** moduli, moduli stack
-- **概述（原摘要节选）：** Over an algebraically closed field of characteristic zero, we review the equivalence between equivariant vector bundles on a homogeneous space and representations of an isotropy subgroup, and work it out for $\PP^1=\SL_2/B$. We describe indecomposable equivariant bundles, their moduli stack and first-order deformations, algebraic connections, invariant Higgs fields, and the relation between ordinary and equivariant stability.
-
-## [Rank-three D4-D2-D0 invariants on the decantic threefold](https://arxiv.org/abs/2612.42376)
-- **日期：** 2026-12-25  |  **相关度：** 1  |  **分类：** hep-th, math.AG, math.NT
-- **作者：** Sergei Alexandrov, Albrecht Klemm, Boris Pioline for the CYCLOPS collaboration
-- **匹配主题：** donaldson-thomas
-- **概述（原摘要节选）：** We determine the generating function of D4-D2-D0 indices (also called rank 0 Donaldson-Thomas or MSW invariants) with three units of D4-brane charge on the degree 10 hypersurface in weighted projective space $\mathbb{P}_{11125}$. As predicted by S-duality, we find that the generating function $h_3$ is a mock modular form of weight $-3/2$ and depth two, thus providing the first test of depth-two mock modularity on a compact Calabi-Yau threefold.
-
-## [Wild metaplectic covering of Witt vector loop groups](https://arxiv.org/abs/2612.42371)
-- **日期：** 2026-12-25  |  **相关度：** 1  |  **分类：** math.AG, math.KT
-- **作者：** Oliver Braunling, Fei Ren
-- **匹配主题：** moduli
-- **概述（原摘要节选）：** We amplify Bhatt-Scholze's K-theoretic construction of the determinant line bundle on the Witt vector affine Grassmannian to yield the full metaplectic covering of SL_d, including the wild part. We achieve this in an unexpected way: Decorating the affine Grassmannian to represent a finer lattice moduli problem, the universal determinant functor on its (decorated) lattice quotients lands in a richer Picard stack than mere Z-graded lines: It acquires a graded…
-
-## [Counting colored plane partitions via T-systems](https://arxiv.org/abs/2612.42197)
-- **日期：** 2026-12-25  |  **相关度：** 2  |  **分类：** math.AG, math.CO, nlin.SI
-- **作者：** Henry Liu
-- **匹配主题：** hilbert scheme, donaldson-thomas
-- **概述（原摘要节选）：** We obtain a characterization, using T-systems, of the generating series of compactly-supported Euler characteristics of the Hilbert scheme of points on $\mathbb{C}^3/\mathsf{G}$ for arbitrary finite subgroups $\mathsf{G} \subset \mathrm{SL}_3(\mathbb{C})$ whose action on $\mathbb{C}^3$ has an invariant line. This includes all abelian subgroups $\mathsf{G}$, for which the generating series counts $\mathsf{G}$-colored plane partitions.
 
 ---
 概述取自论文原摘要前两句，未使用生成式模型；建议点击标题查看原文及完整摘要。
